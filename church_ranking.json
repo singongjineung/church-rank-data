@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "count": 100,
   "churches": [
     {
@@ -7,33 +7,33 @@
       "name": "Charity Baptist Church",
       "channelId": "UC-qEqMeTaSnmy3kdoN-rF4w",
       "subscribers": 607000,
-      "views": 254597241,
+      "views": 254682387,
       "conversionRate": 2.38,
       "rankChange": 0,
       "rankChangeViews": 0,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 0,
-      "viewsGrowth7d": 746816,
-      "conversionRateChange7d": -0.01,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2012-05-29",
-      "videoCount": 10375,
+      "videoCount": 10382,
       "description": "사랑침례교회",
       "recentVideos": [
         {
-          "videoId": "6AFVyluXnho",
-          "title": "예레미야 애가 전체 1장ㅡ5장, 킹제임스 흠정역 마제스티 성경 | 김기현 성우, 정동수 목사, 사랑침례교회",
-          "publishedAt": "2026-12-20"
+          "videoId": "UeVeg8QT8BA",
+          "title": "킹제임스 흠정역 성경 구매 및 무료 PDF 책들 다운받기 : 정동수 목사",
+          "publishedAt": "2026-12-22"
         },
         {
-          "videoId": "qi-hFDCG02o",
-          "title": "크리스마스 이야기: 여관에는 방이 없었다! 주님께 내 방을 드릴 수 있는가? | 정동수 목사, [주일오전예배 설교]",
-          "publishedAt": "2026-12-20"
+          "videoId": "CDoWPKvYu-8",
+          "title": "헨델의 \"메시아\"에 나타난 예수님의 초림과 재림, 구원과 심판의 메시지 #정동수 목사",
+          "publishedAt": "2026-12-21"
         },
         {
-          "videoId": "dAIbj88Dr-g",
-          "title": "크리스마스 이야기: 여관에는 방이 없었다! 주님께 내 방을 드릴 수 있는가? | 정동수 목사, [주일오전예배 Live]",
-          "publishedAt": "2026-12-20"
+          "videoId": "lGmWBeXgXQQ",
+          "title": "미국에서 인류 역사 최고의 성경인 킹제임스 흠정역 한영대역 스터디 바이블 구매 안내",
+          "publishedAt": "2026-12-21"
         }
       ]
     },
@@ -42,19 +42,24 @@
       "name": "분당우리교회",
       "channelId": "UCBh3Qv-rKu6ZDxEcrio70Hw",
       "subscribers": 386000,
-      "views": 150895746,
+      "views": 151029511,
       "conversionRate": 2.56,
       "rankChange": 0,
       "rankChangeViews": 0,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 0,
-      "viewsGrowth7d": 433668,
-      "conversionRateChange7d": -0.01,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2010-08-23",
-      "videoCount": 7825,
+      "videoCount": 7826,
       "description": "분당우리교회에서 운영하는 유튜브 공식 채널 입니다.\n주일예배, 수요예배, 금요기도회, 새벽기도회 등의 설교와 실시간 예배를 온라인으로 드릴 수 있습니다.",
       "recentVideos": [
+        {
+          "videoId": "OGatSiij-B8",
+          "title": "2026-12-22 (화) | 교회의 머리, 예수 그리스도 | 골로새서 1장 18절 | 이찬영 목사 | 분당우리교회 새벽기도회",
+          "publishedAt": "2026-12-21"
+        },
         {
           "videoId": "DoABAzxW6lA",
           "title": "2026-12-21 (월) | 신랑을 맞이합시다 | 고린도후서 11장 2-3절 | 이찬영 목사 | 분당우리교회 새벽기도회",
@@ -64,11 +69,6 @@
           "videoId": "sE91F-hgB1g",
           "title": "두려움이 나를 끌고 가지 못하도록 | 이찬수 목사 | 분당우리교회 주일설교 | 2026-12-20",
           "publishedAt": "2026-12-20"
-        },
-        {
-          "videoId": "9QpaaZiX9kY",
-          "title": "2026-12-19 (토) | 죄를 이길 수 있는 힘 | 요한일서 2장 1-2절 | 한형우 목사 | 분당우리교회 새벽기도회",
-          "publishedAt": "2026-12-18"
         }
       ]
     },
@@ -76,34 +76,34 @@
       "rank": 3,
       "name": "김학중 목사_꿈의교회 미디어교회",
       "channelId": "UCaNoaz05HCffa_61Jf_9Qng",
-      "subscribers": 323000,
-      "views": 75947664,
-      "conversionRate": 4.25,
+      "subscribers": 325000,
+      "views": 76012302,
+      "conversionRate": 4.28,
       "rankChange": 0,
       "rankChangeViews": 0,
-      "rankChangeConversion": 0,
+      "rankChangeConversion": 1,
       "isNew": false,
-      "subscribersGrowth7d": 3000,
-      "viewsGrowth7d": 236709,
-      "conversionRateChange7d": 0.02,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2013-01-10",
-      "videoCount": 12476,
+      "videoCount": 12481,
       "description": "삶의 희망을 주는 꿈의교회(김학중 목사) 공식채널입니다.\n\n ✔ 꿈의교회 미디어예배 주소\n  - 유튜브 : https://www.youtube.com/c/dreamchurch10\n  - 교회홈페이지 : https://www.dream10.org\n  - 인스타그램: https://instagram.com/dreamchurch_official\n  - 카카오 채널 : https://pf.kakao.com/_lMnExb\n  - 페이스북 : https://www.facebook.com/dream10official\n\n✔ C2C미디어교회\n  - 홈페이지: https://c2cmedia.org\n  - 인스타그램: https://instagram.com/c2cmediachurch_official",
       "recentVideos": [
         {
-          "videoId": "qv-mkJ58g9o",
-          "title": "「고요한 밤」을 처음 연주한 기타가 소금 광산에 숨겨진 이유 | 신비한성경사전",
-          "publishedAt": "2026-12-20"
+          "videoId": "41LMXqLnxZQ",
+          "title": "2026/12/20(주일) 꿈의교회, 희망의 찬양대_O Holy night",
+          "publishedAt": "2026-12-22"
         },
         {
-          "videoId": "P4-JaW13hZ8",
-          "title": "[매일성경]으로 하루를 시작하며 듣는 '아침의 말씀' _ 천고덕 목사 | 2026/12/21",
-          "publishedAt": "2026-12-20"
+          "videoId": "RyFki8u70Og",
+          "title": "2026/12/20(주일) 꿈의교회, 기드온 콰이어_곧 오소서 임마누엘",
+          "publishedAt": "2026-12-22"
         },
         {
-          "videoId": "qCZsARJSmiE",
-          "title": "[LIVE] W워십ㅣ꿈의교회 성탄전야제 \"크리스마스 대항해 - 빛나는 별을 따라서\"ㅣ꿈의교회 _ 2026년 12월 20일",
-          "publishedAt": "2026-12-20"
+          "videoId": "As_-HFRWxRE",
+          "title": "2026/12/20(주일) 꿈의교회, 사랑의 찬양대_할렐루야",
+          "publishedAt": "2026-12-22"
         }
       ]
     },
@@ -112,33 +112,33 @@
       "name": "사랑의교회",
       "channelId": "UCceXHeKTEwpcA7MmDvScXNQ",
       "subscribers": 268000,
-      "views": 111171017,
+      "views": 111260486,
       "conversionRate": 2.41,
       "rankChange": 0,
       "rankChangeViews": 0,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 0,
-      "viewsGrowth7d": 422809,
-      "conversionRateChange7d": -0.01,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2010-05-03",
-      "videoCount": 12689,
+      "videoCount": 12698,
       "description": "사랑의교회 SaRang ON",
       "recentVideos": [
         {
-          "videoId": "kPbxgK2BAm8",
-          "title": "[사랑공동체 성경읽기] 베드로전서 1~5장",
-          "publishedAt": "2026-12-20"
+          "videoId": "oD3qWzXlzAM",
+          "title": "[사랑공동체 성경읽기] 베드로후서 1~3장",
+          "publishedAt": "2026-12-21"
         },
         {
-          "videoId": "M0vTYKL6ARo",
-          "title": "[사랑의교회] 주가 오심같이 - 윤대혁 후임목사",
-          "publishedAt": "2026-12-20"
+          "videoId": "5MC1L7OWPZY",
+          "title": "[사랑의교회] 크리스마스 페스티벌(A Christmas Festival)",
+          "publishedAt": "2026-12-21"
         },
         {
-          "videoId": "QmH4hFL86sE",
-          "title": "[사랑의교회] 주의 사랑 안에서",
-          "publishedAt": "2026-12-20"
+          "videoId": "d-e67MXtSa4",
+          "title": "[사랑의교회] 라데츠키 행진곡(Radetzky March)",
+          "publishedAt": "2026-12-21"
         }
       ]
     },
@@ -147,32 +147,32 @@
       "name": "선한목자교회",
       "channelId": "UCjXMsndMsc538jppd4zqnCg",
       "subscribers": 253000,
-      "views": 99593195,
+      "views": 99630439,
       "conversionRate": 2.54,
       "rankChange": 0,
       "rankChangeViews": 0,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 0,
-      "viewsGrowth7d": 145580,
-      "conversionRateChange7d": 0.0,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2012-02-25",
-      "videoCount": 7383,
+      "videoCount": 7384,
       "description": "http://www.gsmch.org/",
       "recentVideos": [
         {
+          "videoId": "u1twdA8xdM0",
+          "title": "[선한목자교회] 화요중보기도회 LIVE | 아빠를 닮고 싶어요 - 신나단 목사 [신명기 16:1-22]",
+          "publishedAt": "2026-12-21"
+        },
+        {
+          "videoId": "nxV-7rULHIk",
+          "title": "돋보기를 벗고, 멀리 보며 따라갑시다! | 마가복음 10:32-52 · 임호삼 목사",
+          "publishedAt": "2026-12-21"
+        },
+        {
           "videoId": "-f9tJu6PukQ",
-          "title": "[선한목자교회] 성탄절맞이 새벽기도회 LIVE",
-          "publishedAt": "2026-12-20"
-        },
-        {
-          "videoId": "F-ii-tuejUU",
-          "title": "좋은 소식을 기다리다 한 해가 갔습니다 | 누가복음 2:1-20 · 김다위 목사",
-          "publishedAt": "2026-12-20"
-        },
-        {
-          "videoId": "jFNIDBEZge4",
-          "title": "좋은 소식을 기다리다 한 해가 갔습니다 | 누가복음 2:1-20 · 김다위 목사",
+          "title": "주님의 품에 안긴 사람이 다시 품을 수 있습니다 | 마가복음 10:1-31 · 임호삼 목사",
           "publishedAt": "2026-12-20"
         }
       ]
@@ -181,34 +181,34 @@
       "rank": 6,
       "name": "두레김진홍",
       "channelId": "UCeqd4-XcxdxES08-5Im8oZg",
-      "subscribers": 239000,
-      "views": 157164719,
-      "conversionRate": 1.52,
+      "subscribers": 240000,
+      "views": 157274524,
+      "conversionRate": 1.53,
       "rankChange": 0,
       "rankChangeViews": 0,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 0,
-      "viewsGrowth7d": 454274,
-      "conversionRateChange7d": -0.01,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2017-03-13",
-      "videoCount": 8331,
+      "videoCount": 8335,
       "description": "동두천 두레마을의 김진홍 목사 채널입니다.\n주일 설교, 성경 공부, 두레마을 소식 등을 전합니다.\n동두천 두레마을을 방문하기 원하시는 분은 031-859-6200으로 문의하시기 바랍니다.\n\n\n2017/09/30 김진홍의 아침묵상 \"나는 이렇게 설교한다\"\n\n\n기독교를 일컬어 말씀의 종교라 하고, 크리스천의 신앙을 말씀의 신앙이라 한다. 그런데 말씀에는 3가지가 있다.\n\n첫째는 육신이 된 말씀 곧 예수 그리스도이다.\n\n\"말씀이 육신이 되어 우리 가운데 거하시매 우리가 그의 영광을 보니 아버지의 독생자의 영광이요 은혜와 진리가 충만하더라\"(요한복음 1장 14절)\n\n둘째는 기록된 말씀 곧 성경이다.\n\n\"모든 성경은 하나님의 감동으로 된 것으로 교훈과 책망과 바르게 함과 의로 교육하기에 유익하니라\"(디모데후서 3장 16절)\n\n셋째는 선포되어지는 말씀 곧 설교이다.\n\n그래서 설교자의 책임과 영광은 거의 무한대에 이른다. 설교자는 하나님의 뜻을 선포하는 나팔수요 교회를 지키는 파수꾼이요 크리스천들의 삶을 이끌어 주는 길 안내자이다.\n\n그래서 설교자는 먼저 자신이 변화되어 다른 사람들을 변화시키고 세상을 변화시켜 나가야 한다. 그것이 설교자들의 의무요 사명이요 축복이다. 왜 설교에 힘이 없는가? 복음은 힘 곧 하나님의 능력인데, 설교자들에게 힘이 없다. 왜 그럴까? 자신이 복음의 능력 안에서 변화되었던 체험이 없기 때문이다.\n\n그러기에 설교자들이 항상 염두에 두어야 할 명제가 있다.\n\n\"변화 받아 변화 시키자\"는 명제이다. 나는 설교자로서 이 명제를 항상 염두에 두고 설교를 준비하고 행한다. 말씀으로 변화된 체험의 사람들이, 이웃을 변화시키고 교회를 변화시키고 나아가 세상을 변화시킨다.",
       "recentVideos": [
         {
-          "videoId": "ja3MK_MNiyY",
-          "title": "두레수도원 2026-12-21 새벽예배 박성규 목사 설교 방송입니다.",
-          "publishedAt": "2026-12-20"
+          "videoId": "B8eGQtKF2xA",
+          "title": "두레수도원 2026-12-22 오전예배 이명완 목사 설교 방송입니다.",
+          "publishedAt": "2026-12-22"
         },
         {
-          "videoId": "IWblzj0r5wc",
-          "title": "[오전예배] 김진홍 목사 설교 2026/12/21",
-          "publishedAt": "2026-12-20"
+          "videoId": "iqa68D-1_80",
+          "title": "[새벽예배] 거룩한 씨 2026/12/22",
+          "publishedAt": "2026-12-21"
         },
         {
-          "videoId": "r8YEOlxLkCM",
-          "title": "2026-12-20 신광두레교회 주일2부예배  김진홍 목사 설교방송입니다.(전체예배 편집본)",
-          "publishedAt": "2026-12-20"
+          "videoId": "e_cWBmgnS6s",
+          "title": "두레수도원 2026-12-21 저녁예배 박성규 목사 설교 방송입니다.",
+          "publishedAt": "2026-12-21"
         }
       ]
     },
@@ -217,19 +217,24 @@
       "name": "베이직교회",
       "channelId": "UCGrMG52egZF3j0CUv9c5FUA",
       "subscribers": 227000,
-      "views": 129220371,
+      "views": 129297084,
       "conversionRate": 1.76,
       "rankChange": 0,
       "rankChangeViews": 0,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 0,
-      "viewsGrowth7d": 454366,
-      "conversionRateChange7d": 0.0,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2013-09-01",
-      "videoCount": 5285,
+      "videoCount": 5286,
       "description": "BASIC COMMUNITY CHURCH\nBack to BASIC\nBrothers And Sisters In Christ\n\nhttp://www.basicchurch.or.kr​\n* 이 채널은 베이직교회 공식 채널입니다.\n* '베이직교회'와 '조정민 목사'의 모든 콘텐츠에 대한 저작권은 베이직교회에 있습니다. 따라서 사전 동의가 없이 편집 및 재배포 된 영상과 음성은 별도의 안내 없이 저작권 신고 및 삭제처리 되며, 해당 채널에 패널티가 부여됩니다.\n* 영상 속 찬양의 저작권과 유튜브의 인기 동영상 선정으로 인해 광고가 강제적으로 삽입됩니다. 설교 중간에 임의로 광고가 뜨는 것을 방지하기 위해 부득이 영상 시작과 끝에 광고가 보이도록 조치하였으니 이점 양해 부탁드립니다.",
       "recentVideos": [
+        {
+          "videoId": "CizeV7_rWLk",
+          "title": "[아침예배] 어디에서 구원받나? (미 4:6-5:1)_베이직교회_조정민 목사_20261222",
+          "publishedAt": "2026-12-21"
+        },
         {
           "videoId": "RINdDacQkfg",
           "title": "[아침예배] 실패하지 않습니다 (미 4:1-5)_베이직교회_이원석 목사_20261221",
@@ -239,11 +244,6 @@
           "videoId": "tSmAxxcV__U",
           "title": "[주일예배] 끝까지 인내하라 (약 5:7-12)_베이직교회_윤준 목사_20261220",
           "publishedAt": "2026-12-20"
-        },
-        {
-          "videoId": "A9LAQsR3CZw",
-          "title": "[주일예배] 끝까지 인내하라 (약 5:7-12)_베이직교회_조정민 목사_20261220",
-          "publishedAt": "2026-12-20"
         }
       ]
     },
@@ -252,19 +252,24 @@
       "name": "제자광성교회",
       "channelId": "UCh3BRUypgg56_4KFXUn3UaQ",
       "subscribers": 210000,
-      "views": 134003345,
+      "views": 134079669,
       "conversionRate": 1.57,
       "rankChange": 0,
       "rankChangeViews": 0,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 1000,
-      "viewsGrowth7d": 369402,
-      "conversionRateChange7d": 0.01,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2013-12-15",
-      "videoCount": 3537,
+      "videoCount": 3538,
       "description": "다음 세대를 준비하는 제자광성교회 공식 유튜브 채널입니다.\n구독하시면 박한수 목사님의 최신 설교를 볼 수 있습니다.\n\n대한예수교 장로회 제자광성교회\nJejakwangsung presbyterian Church\n\n본성전 - 하늘마을\n경기도 고양시 일산동구 하늘마을1로 72\n\n아둘람센터 - 하늘마을\n경기도 고양시 일산동구 고양대로838번길 11\n\n비전센터 - 밤가시마을\n경기도 고양시 일산동구 일산로 462 (정발산동 1140)\n\n* 제자광성교회 홈페이지를 참고하시기 바랍니다.\n\n전화번호 : 031-976-7272    FAX : 070-8277-2525\n헌금계좌 : 301-0170-1798-71 (농협, 제자광성교회)",
       "recentVideos": [
+        {
+          "videoId": "Pdp6C1d6nl8",
+          "title": "2026-12-22 새벽예배 (다니엘 강해 - 다니엘 12장) - 손주헌 목사",
+          "publishedAt": "2026-12-21"
+        },
         {
           "videoId": "_GORiKB3mls",
           "title": "2026-12-21 새벽예배 (다니엘 강해 - 다니엘 11장) - 신상운 목사",
@@ -274,11 +279,6 @@
           "videoId": "yKhIR5bbEHA",
           "title": "사도들의 가르침(39) - 예수님의 마음, 겸손! / 빌립보서 2:1-11 (2026-12-20 주일예배) - 박한수 목사",
           "publishedAt": "2026-12-20"
-        },
-        {
-          "videoId": "8kMBPq2Pri4",
-          "title": "너는 부르짖으라(191) - 기도 냄새 / 골로새서 4:2-3 (2026-12-18 금요성령집회) - 박한수 목사",
-          "publishedAt": "2026-12-18"
         }
       ]
     },
@@ -286,34 +286,34 @@
       "rank": 9,
       "name": "운정참존교회",
       "channelId": "UCkOkgVhksDPR3vdCjflq2aQ",
-      "subscribers": 199000,
-      "views": 26963256,
-      "conversionRate": 7.38,
+      "subscribers": 200000,
+      "views": 27051181,
+      "conversionRate": 7.39,
       "rankChange": 0,
       "rankChangeViews": 0,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 1000,
-      "viewsGrowth7d": 921597,
-      "conversionRateChange7d": -0.22,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2017-09-03",
-      "videoCount": 518,
+      "videoCount": 522,
       "description": "운정참존교회는 \nNCCK,WCC,WEA를 탈퇴한 교회로 공산사회주사파,카톨릭주의,종교다원주의, 세속주의, 정욕주의, 기복주의를 거부합니다.\n\n운정참존교회는\n 예수님 만이 구원자 되심을 믿는 성경적인 교회로서\n오직 예수님,오직 성경,오직 믿음,오직 은혜,오직 하나님께 영광으로 진리를 사수합니다.\n\n운정참존교회는 \n한국교회와 다음세대 영적 엘리트를 세우며, \n이스라엘 평화를 지지하며 \n자유민주주의, 자유시장 경제체제, 한미동맹, 국보법 강화를 바라며 성경과 신앙에 반하는 모든 악법들을 반대합니다.\n\n\n☆☆ 예배시간 안내 ☆☆\n**주일예배** 오전 10시 30분    \n**수요ㆍ금요예배** 저녁 8시 \n**새벽예배** 월~금  5시 30분\n\n* 좋은 정보 제보해주세요  : goacts@nate.com\n* 교회전화    : 010 - 3381-1816\n\n-  온라인 헌금 계좌 -\n*  농협 351 - 1226 - 5448 - 43  참존교회    \n*  국민은행  445301 - 04 - 0888 - 51 참존교회    \n* 수협은행   0010 - 8982 - 8291 참존교회                                     \n* IBMS 신앙공동체 후원계좌*\n  . 국민은행 517101 - 01 - 361353\n  . 예금주 : 고병찬 (경기다니엘교육컨설팅)\n\n*외화 헌금계좌\n [은행명]    NONGHYUP BANK\n [농협본점주소] 120,TONGILRO,JUNG-GU,SEOUL,KOREA \n [SWIFT CODE] NACFKRSEXXX\n [송금 계좌번호] 452-0022-6157-11\n [송금 계좌이름] CHAMZON CHURCH\n [송금 주소] 119,Sannai-ro,Paju-si,Gyeonggi-do Republic of Korea \n [송금인연락처]8210-3381-1816  \n                                        \n- 주소 : 경기도 파주시 산내로 119 \n*구독과 좋아요는 선교에 큰 힘이 됩니다!",
       "recentVideos": [
         {
-          "videoId": "ETArJzJiQ0Q",
-          "title": "[주일] 예수님께서 인정하시는 교회, 참된 신앙인ㅣ계2:8~11ㅣ26.12.20ㅣ운정참존교회 고병찬 목사",
-          "publishedAt": "2026-12-20"
+          "videoId": "jEpf3QF0YGs",
+          "title": "연세대 총학생회 명연설",
+          "publishedAt": "2026-12-22"
         },
         {
-          "videoId": "I37mvWibb28",
-          "title": "[광화문 LIVE] 12.19 매서운 한파속 광화문 국민대회 실시간",
-          "publishedAt": "2026-12-19"
+          "videoId": "kmKvDMr0gaQ",
+          "title": "이 나라가 무장하면 전쟁이 일어납니다",
+          "publishedAt": "2026-12-21"
         },
         {
-          "videoId": "vkk1hYCxxjY",
-          "title": "모스탄 대사 소식 이제 정말 큰일났네",
-          "publishedAt": "2026-12-19"
+          "videoId": "wZzn42EzEVw",
+          "title": "[연세대 LIVE] 12월 22일 연대학생총회 실시간 라이브",
+          "publishedAt": "2026-12-21"
         }
       ]
     },
@@ -322,19 +322,24 @@
       "name": "순복음위드교회 ( Full Gospel WITH Church )",
       "channelId": "UCbudCsgOPoJfLMxz4hXZ83Q",
       "subscribers": 198000,
-      "views": 50671510,
+      "views": 50695789,
       "conversionRate": 3.91,
       "rankChange": 0,
       "rankChangeViews": 0,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 0,
-      "viewsGrowth7d": 16181,
-      "conversionRateChange7d": 0.0,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2016-03-29",
-      "videoCount": 2594,
+      "videoCount": 2595,
       "description": "그리스도의 복음을 알리고 전파하는 순복음위드교회입니다.",
       "recentVideos": [
+        {
+          "videoId": "ahjV5-4D4dc",
+          "title": "조용기 목사님 레전드 설교 - 감각이냐 믿음이냐 ▶ 히 11:1~3 #조용기목사님레전드설교 #조용기목사님 #주일설교 #여의도순복음교회 #명설교 #말씀묵상",
+          "publishedAt": "2026-12-21"
+        },
         {
           "videoId": "ckBXt0YrMoM",
           "title": "조용기 목사님 레전드 설교 - 예비하시는 하나님 ( 2008 년 ) ▶ 고전 2:9 #조용기목사님레전드설교 #조용기목사님 #주일설교 #여의도순복음교회 #명설교 #말씀묵상",
@@ -344,11 +349,6 @@
           "videoId": "vYkplZaEULY",
           "title": "순복음위드교회 2026년 12월 20일 주일예배 써머리 - 예수님에게 하듯 하세요 ▶ 전 9:11 #순복음위드교회 #신원기목사 #주일예배 #절대긍정 #절대감사 #설렁탕 #예수님",
           "publishedAt": "2026-12-20"
-        },
-        {
-          "videoId": "JOlxncayU-I",
-          "title": "2026년 12월 20일 주일예배 ▶ 이영훈 목사님의 써머리바이블 - 임마누엘로 오신 예수님 ▶ 마 1:21~23 #여의도순복음교회 #순복음위드교회 #조용기목사 #임마누엘 #성탄절",
-          "publishedAt": "2026-12-20"
         }
       ]
     },
@@ -356,34 +356,34 @@
       "rank": 11,
       "name": "코뿔소TV 서울김포영광교회 (RhinoTV)",
       "channelId": "UC2Brddysh5qpf3zD2wrTbRg",
-      "subscribers": 184000,
-      "views": 130427291,
-      "conversionRate": 1.41,
+      "subscribers": 185000,
+      "views": 130508862,
+      "conversionRate": 1.42,
       "rankChange": 0,
       "rankChangeViews": 0,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 0,
-      "viewsGrowth7d": 756528,
-      "conversionRateChange7d": -0.01,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2013-03-11",
-      "videoCount": 25282,
+      "videoCount": 25311,
       "description": "서울김포영광교회는 대한예수교장로회 백석총회 황해노회 소속으로 WCC, WEA, NCCK에 가입되지 않은 건강한 교회입니다.\n코뿔소TV(RhinoTV)에서는 인터내셔널 필라델피아 서울김포영광교회(IPSGC)의 다양한 사역을 시청하실 수 있습니다. \n\n[ 박영민 목사 profile ]\n◽ 연세대학교 연합 신학대학원 졸업\n◽ 국제신학연구원 학장\n◽ USA 미국 코헨대학교 부총장\n◽ CTS TV. CBS TV. GOOD TV 방송 설교자\n◽ 극동방송 프로그램 진행 \n◽ 아프리카 이스라엘 순회 선교사\n◽ 이스라엘 쥬이시에이전시 어드바이저\n◽ 이스라엘 외교부장관 임명 이스라엘 친선대사\n◽ 대한예수교 장로회(백석) 서울김포영광교회 담임목사 \n📔 '코뿔소 용사들이 온다' 책 저자\n📔 '예수님의 웃음초대' 책 저자\n\n📔 '코뿔소 용사들이 온다' 책 구매: \nhttps://mall.godpeople.com/?G=9788965...\n\n📔'예수님의 웃음초대' 책 구매:\nhttps://mall.godpeople.com/?G=9788977...\n\n ☑️ 온라인 헌금 \n◽️ 우리은행 1005-503-369607 서울영광교회\n◽️ 신한은행 100-032-627623 서울영광교회\n\n▪︎ 후원계좌 안내 ▪︎\n\n☑️ 월드브릿지미션 후원 계좌\n◽️우리은행 1005 503 934515 월드브릿지미션(이스라엘 사역 후원) \n◽️ 신한은행 100 034 194334 월드브릿지미션(이스라엘 사역 후원)\n\n☑️ 코뿔소 사옥 마중물 후원 계좌\n◽️ 신한은행 100 035 680403 코뿔소 패밀리 선교회(방송후원 연말정산 가능계좌)\n\n☑️ 유튜브 사역 및 박영민목사 목회 후원 계좌\n◽️ 신한은행 110 017 877082 박영민(유튜브 사역 및 목회 후원)\n◽️ 우리은행 1002 861 207986 박영민(유튜브 사역 및 목회 후원)\n\n🦏 코뿔소TV 채널은 여러분의 후원으로 운영되고 있습니다. \n\n문의: http://pf.kakao.com/_fqEtb / ☎️교회 행정실: 010-2257-9767",
       "recentVideos": [
         {
-          "videoId": "2lFg27a98vE",
-          "title": "KING’S ARMY | 🤍 우리를 귀히 여기시는 하나님께 드리는 특송 #서울김포영광교회 #박영민목사 #코뿔소TV #성령의불 #휴거 #찬양",
-          "publishedAt": "2026-12-21"
+          "videoId": "oD4TbbJfHsU",
+          "title": "[생방송] 용사적 언어로 새해를 정복하라 (사무엘상 17장 45-47절) / 특전사 기도회",
+          "publishedAt": "2026-12-22"
         },
         {
-          "videoId": "mrufD7BsIzM",
-          "title": "주의사랑 가득한 4층카페 💒 #서울김포영광교회 #박영민목사 #코뿔소TV #성령의불 #휴거",
-          "publishedAt": "2026-12-21"
+          "videoId": "wwmkyG-qxow",
+          "title": "👑 His Kingdom Come! 주의 나라가 임하소서 #서울김포영광교회 #박영민목사 #코뿔소TV #성령의불 #휴거 #찬양",
+          "publishedAt": "2026-12-22"
         },
         {
-          "videoId": "thUAa4jtsFM",
-          "title": "[예수 사랑하심은] - 킹스아미 찬양단 🎹🎶  #서울김포영광교회 #박영민목사 #코뿔소TV #성령의불 #휴거 #찬양",
-          "publishedAt": "2026-12-21"
+          "videoId": "old3pDRUBes",
+          "title": "킹스아미청년부와 함께 찬양올리는 🎀김포유치부 #서울김포영광교회 #박영민목사 #코뿔소TV #성령의불 #휴거 #찬양",
+          "publishedAt": "2026-12-22"
         }
       ]
     },
@@ -391,33 +391,33 @@
       "rank": 12,
       "name": "세계로교회",
       "channelId": "UCdyL69IH7WHJHOGhtejC8bQ",
-      "subscribers": 181000,
-      "views": 59784262,
+      "subscribers": 182000,
+      "views": 59985429,
       "conversionRate": 3.03,
       "rankChange": 0,
-      "rankChangeViews": 0,
+      "rankChangeViews": 1,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 4000,
-      "viewsGrowth7d": 1194633,
-      "conversionRateChange7d": 0.01,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2010-12-21",
-      "videoCount": 4863,
+      "videoCount": 4864,
       "description": "좋은 이웃 감동을 주는 사람들 세계로교회!",
       "recentVideos": [
         {
+          "videoId": "IyKVSiPDWXo",
+          "title": "세계로 중등부 성탄발표 영상",
+          "publishedAt": "2026-12-21"
+        },
+        {
           "videoId": "IQ0PDz25ZS8",
-          "title": "조금 독재가 되고 있다고 생각합니다 #초등학생 #삼권분립 #세계로교회 #손현보목사 #손현보 #독재 #사법부",
+          "title": "헌재소장 보다 똑똑한 초등학생 #초등학생 #삼권분립 #세계로교회 #손현보목사 #손현보 #독재 #사법부",
           "publishedAt": "2026-12-21"
         },
         {
           "videoId": "Cur2k0oy0cA",
           "title": "2026-12-20 주일오후예배 실시간방송",
-          "publishedAt": "2026-12-20"
-        },
-        {
-          "videoId": "WTy05J1Rljg",
-          "title": "대법원장 탄핵 반대 서명 총력 집회",
           "publishedAt": "2026-12-20"
         }
       ]
@@ -427,33 +427,33 @@
       "name": "한성교회 Happy People",
       "channelId": "UCwg1mSaYYvY4zzxyCnjgo7A",
       "subscribers": 173000,
-      "views": 280621648,
+      "views": 280655276,
       "conversionRate": 0.62,
       "rankChange": 0,
       "rankChangeViews": 0,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 0,
-      "viewsGrowth7d": 264189,
-      "conversionRateChange7d": 0.0,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2015-06-18",
-      "videoCount": 7317,
+      "videoCount": 7322,
       "description": "한성교회 공식 유튜브 입니다.\n\n한성교회는 한국교회저작권협회를 통해 한국음악저작권협회(KOMCA)와 CCLI로부터\n교회저작권라이선스와 스트리밍 라이선스를 취득하였습니다.\n한성교회는 한국음악저작권협회(KOMCA)와 CCLI 교회 저작권 라이선스 및\n스트리밍 라이선스 규정에 따라 비영리 예배 목적으로 이용합니다.\n본 영상에 광고가 재생될 경우, 본 교회가 아닌 노래의 저작권자가 결정한 것으로\n수익은 교회가 아닌 노래의 저작권자에게 분배됩니다.\n본 교회의 라이선스 취득 사실을 한국음악저작권협회(KOMCA)와 CCLI에서 확인할 수 있습니다\n\n교회명 : 한성교회\nKCCA membership #0010113-0005\nCCLI License #552325\nCCLI Streaming License #118014\n\n공식 홈페이지 : http://www.hansungchurch.com/\n\n* Facebook : https://www.facebook.com/hansungchurch\n* Instagram : https://www.instagram.com/hansung_church\n* 카카오채널 : https://pf.kakao.com/_txldnxb",
       "recentVideos": [
         {
-          "videoId": "tmt-nhptMn4",
-          "title": "[ 26.12.21 새벽예배 ] 반드시 찾아오는 하나님의 회복 (미가 4:1-5) 조웅비 목사",
-          "publishedAt": "2026-12-20"
+          "videoId": "CartHDcgFQ0",
+          "title": "Celebrate the Light | 이지수 전도사  (2026.12.18)",
+          "publishedAt": "2026-12-22"
         },
         {
-          "videoId": "CocKez4kOKU",
-          "title": "[한성교회 주일예배 도원욱 목사 설교] 끝까지, 그 자리에_2026.12.20",
-          "publishedAt": "2026-12-20"
+          "videoId": "ZDBwvB7dvng",
+          "title": "말씀이 육신 되어, 기뻐하며 경배하세 | 이지수 전도사  (2026.12.18)",
+          "publishedAt": "2026-12-22"
         },
         {
-          "videoId": "98H6YeCfRuk",
-          "title": "[청년부 주일예배] 가득 찼는데, 왜 떠났을까? (누가복음 5:4-11)_나요셉 목사_2026.12.20",
-          "publishedAt": "2026-12-20"
+          "videoId": "16XMiqDLeKc",
+          "title": "[ 26.12.22 새벽예배 ] 저는 자를 남는 자로 (미가 4:6-10) 김지환 전도사",
+          "publishedAt": "2026-12-21"
         }
       ]
     },
@@ -462,33 +462,33 @@
       "name": "만나 미디어교회",
       "channelId": "UC0EweXMQqvbiTPYLXY0WFzA",
       "subscribers": 140000,
-      "views": 52501648,
-      "conversionRate": 2.67,
+      "views": 52555350,
+      "conversionRate": 2.66,
       "rankChange": 0,
       "rankChangeViews": 0,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 1000,
-      "viewsGrowth7d": 341528,
-      "conversionRateChange7d": 0.01,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2015-02-04",
-      "videoCount": 4819,
+      "videoCount": 4823,
       "description": "\"교회가 이 땅의 소망입니다!\"\n\n하나님의 임재를 경험한 예배자들이\n예수님의 말씀으로 훈련된 제자가 되어\n성령님의 능력으로 지역과 세상을 섬기는\n만나교회의 공식 채널에 오신 모든 분들을 \n주님의 이름으로 환영하고 축복합니다.",
       "recentVideos": [
         {
-          "videoId": "F62whOWWwxM",
-          "title": "가까운 사람에게 전도하기가 어려운 이유 | 만나교회 김병삼 목사 설교 shorts",
-          "publishedAt": "2026-12-20"
+          "videoId": "fXEU5t3-zu0",
+          "title": "친구가 “너희 하나님 좋은 분 아니다”라고 했습니다 | 만나교회 김병삼 목사 설교 shorts",
+          "publishedAt": "2026-12-21"
         },
         {
-          "videoId": "GsZya7pPs68",
-          "title": "만나교회 [주일예배]  9. 복음 전하는 사람 되기  - 김병삼 목사 | 히브리서 4:12-13",
-          "publishedAt": "2026-12-20"
+          "videoId": "9IJiHvY1GiU",
+          "title": "[만나교회] 샤론의 꽃 예수 - 결단팀",
+          "publishedAt": "2026-12-21"
         },
         {
-          "videoId": "3USFNfCkyM4",
-          "title": "만나교회 목요찬양집회 [2026.12.17] 내가 살 것이냐, 누군가를 살릴 것이냐｜예배실황(Official)",
-          "publishedAt": "2026-12-18"
+          "videoId": "EjKRHOz1yBA",
+          "title": "[만나교회] 거룩한 밤 - 아챔연합 오케스트라",
+          "publishedAt": "2026-12-21"
         }
       ]
     },
@@ -497,33 +497,33 @@
       "name": "온누리교회",
       "channelId": "UC-JbwIkZI1f3Bings3VO3Sg",
       "subscribers": 138000,
-      "views": 57337331,
-      "conversionRate": 2.41,
+      "views": 57383364,
+      "conversionRate": 2.4,
       "rankChange": 0,
       "rankChangeViews": 0,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 0,
-      "viewsGrowth7d": 200308,
-      "conversionRateChange7d": -0.01,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2013-01-25",
-      "videoCount": 11475,
+      "videoCount": 11482,
       "description": "온누리교회 공식 대표채널 \nOnnuri Church (Official)",
       "recentVideos": [
         {
-          "videoId": "2Q7PEonRMEU",
-          "title": "[오늘의 묵상] 평화의 왕 예수 그리스도",
-          "publishedAt": "2026-12-20"
+          "videoId": "chGbDtDmal4",
+          "title": "[오늘의 묵상] 남은 자를 통한 회복의 역사",
+          "publishedAt": "2026-12-21"
         },
         {
-          "videoId": "6wYdetwzOLE",
-          "title": "[서빙고 새벽기도회 2부] 미가 2-4장, 누가복음 15장 (355회차) | 2026.12.21",
-          "publishedAt": "2026-12-20"
+          "videoId": "CyWlGa-ZJBQ",
+          "title": "[서빙고 새벽기도회 2부] 미가 5-7, 누가복음 16장 (356회차) | 2026.12.22",
+          "publishedAt": "2026-12-21"
         },
         {
-          "videoId": "ZF3APuaaQzc",
-          "title": "[서빙고 새벽기도회] 평화를 주러 오신 메시야 (미가 4:1-5) | 2026.12.21",
-          "publishedAt": "2026-12-20"
+          "videoId": "01Ef3QJipYE",
+          "title": "[서빙고 열린새신자 예배] 이제는 마음에 평안을 얻고 싶습니다 (누가복음 2:25-32) | 박성은 목사 | 2026.12.20",
+          "publishedAt": "2026-12-21"
         }
       ]
     },
@@ -532,17 +532,17 @@
       "name": "연세중앙교회 Yonsei Central Church",
       "channelId": "UCxpCUGw1ESBlYWrI57RqoGg",
       "subscribers": 136000,
-      "views": 92582388,
+      "views": 92599626,
       "conversionRate": 1.47,
       "rankChange": 0,
       "rankChangeViews": 0,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 0,
-      "viewsGrowth7d": 178833,
-      "conversionRateChange7d": 0.0,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2013-07-17",
-      "videoCount": 8224,
+      "videoCount": 8227,
       "description": "연세중앙교회 예배 채널입니다. 글로벌 자막/더빙 영상과 각종 행사를 확인해 볼 수 있습니다.\n\n기독교 한국침례회 연세중앙교회는 성경말씀 중심의 교회로서 하나님을 섬기며, 성령의 역사를 통하여 주님의 명령을 수행하고자 오늘도 숨가쁘게 움직이고 있습니다",
       "recentVideos": [
         {
@@ -567,17 +567,17 @@
       "name": "마가의다락방교회",
       "channelId": "UCP2p32Gz20PLa1-5itufwqA",
       "subscribers": 135000,
-      "views": 29950285,
-      "conversionRate": 4.51,
+      "views": 29972174,
+      "conversionRate": 4.5,
       "rankChange": 0,
       "rankChangeViews": 0,
-      "rankChangeConversion": 1,
+      "rankChangeConversion": -1,
       "isNew": false,
-      "subscribersGrowth7d": 0,
-      "viewsGrowth7d": 121477,
-      "conversionRateChange7d": -0.02,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2015-01-11",
-      "videoCount": 1441,
+      "videoCount": 1439,
       "description": null,
       "recentVideos": [
         {
@@ -602,15 +602,15 @@
       "name": "오륜교회 oryunchurch",
       "channelId": "UCCATFGVyXoa361VN6lELz3w",
       "subscribers": 127000,
-      "views": 32376616,
+      "views": 32412063,
       "conversionRate": 3.92,
       "rankChange": 0,
       "rankChangeViews": 0,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 1000,
-      "viewsGrowth7d": 270759,
-      "conversionRateChange7d": 0.0,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2008-06-15",
       "videoCount": 4841,
       "description": "오륜교회 유튜브 공식계정입니다.\n오륜교회는..대한예수교장로회(합동) 수경노회 소속교회입니다.\n하나님의 임재가 충만한 예배 속에서 주님 오실 길을 예비하고 영향력 있는 사람을 세우고, 섬김과 나눔을 실천하며 다음세대를 준비하는 교회입니다.\n또한 하나님의 거룩한 백성, 믿음의 공동체, 빛과 소금의 역할을 감당합니다.\n\n주소 : 서울시 강동구 강동대로 235 (지하철 둔촌역-5호선, 올림픽공원역-5호선,9호선)\n전화 : 02-485-4004\n홈페이지 : https://oryun.org",
@@ -637,33 +637,33 @@
       "name": "여의도순복음교회(Yoido Full Gospel Church)",
       "channelId": "UCa-36V2wccHkTQ0SUziSn0A",
       "subscribers": 111000,
-      "views": 31557057,
-      "conversionRate": 3.52,
+      "views": 32027066,
+      "conversionRate": 3.47,
       "rankChange": 0,
       "rankChangeViews": 0,
-      "rankChangeConversion": 2,
+      "rankChangeConversion": -2,
       "isNew": false,
-      "subscribersGrowth7d": 0,
-      "viewsGrowth7d": -204094,
-      "conversionRateChange7d": 0.03,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2011-12-31",
-      "videoCount": 6729,
+      "videoCount": 6731,
       "description": "여의도순복음교회는 창립이래 계속해서 성령 운동을 전개해 왔습니다. 앞으로도 십자가 신앙을 중심으로 한 성령 운동과 오중복음, 삼중축복의 메시지를 통한 하나님의 나라 확장은 지속될 것이며, 나아가 사랑과 행복 나눔 운동을 통해 예수 그리스도의 섬김을 실천하는 교회 주님 오실 그날까지 선교하는 교회로서 사회에 본이 되고 교회 본연의 사명을 감당하도록 할 것입니다. 더불어 전 성도가 성령의 열매를 결실하고 전인적으로 성숙할 수 있도록 양육하고 인도하는 사명을 최선을 다해 감당할 것입니다.",
       "recentVideos": [
         {
-          "videoId": "-n6NiNZnuv4",
+          "videoId": "c2Bq0rqvzVQ",
           "title": "2026년 12월 20일 여의도순복음교회 이영훈 담임목사 주일예배설교 / 임마누엘로 오신 예수님",
-          "publishedAt": "2026-12-20"
+          "publishedAt": "2026-12-22"
+        },
+        {
+          "videoId": "DPiHTbKqWBE",
+          "title": "12월 22일(화) 제직 특화 새벽예배",
+          "publishedAt": "2026-12-21"
         },
         {
           "videoId": "9yyOAINxcxQ",
           "title": "2026 메시아 음악회-에벤에셀찬양대",
           "publishedAt": "2026-12-19"
-        },
-        {
-          "videoId": "iQayOiSjW-8",
-          "title": "12월 16일(수) 수요찬양예배",
-          "publishedAt": "2026-12-17"
         }
       ]
     },
@@ -672,33 +672,33 @@
       "name": "유튜브실사원김록이목사",
       "channelId": "UCai2sJn7B6rOercD9h0pUvQ",
       "subscribers": 105000,
-      "views": 26291762,
+      "views": 26320058,
       "conversionRate": 3.99,
       "rankChange": 0,
       "rankChangeViews": 0,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 0,
-      "viewsGrowth7d": 107593,
-      "conversionRateChange7d": -0.02,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2014-04-11",
-      "videoCount": 1683,
+      "videoCount": 1685,
       "description": "#유튜브실사원\n#실천사역전문연구원\n#그레이스힐링교회\n새벽6시 / 오후3시 / 밤9시와\n매주 목요일 초자연적 돌파를 가져오는 목요 밤샘 철야기도회 \n🔷공동기도문🔷\n◈그레이스힐링교회는 하나님이 풀어놓으신 생육,번성,충만,정복,다스리는 5대영으로 충만하고, \"내가 여기 있나이다\" 자원하는 영으로 순복과 예배, 기도, 전도,섬김으로 충만할지어다!\n🔥대한민국을 자유 민주주의 \n국가로 지키며 자유로운 복음증거와 교회예배가 보장되도록 나라와 민족을 위해 기도하게 될지어다!\n한국교회 7대 회복운동인\n🔥1.매일예배\n🔥2.세시간기도\n🔥3.방언기도\n🔥4.고전12장 은사운동\n🔥5.성경10장 읽기\n🔥6.금식기도\n🔥7.능력전도 \n전국교회안에 충만히  채워지게 될지어다!\n \n🌿헌금🌿 \n해외 후원계좌\r페이팔 PayPal / \nPayPal/ k7150268@gmail.com\n\n농협\n352-71570268-23\n김록이\n\n① 은행 영문명 BANK NAME : NONGHYUP  BANK\n② 은행 본점주소 BANK ADDRESS : 120, TONGIL-RO,JUNG-GU,SEOUL,KOREA\n③ 은행 SWIFT CODE: NACFKRSEXXX\n④ 수취인 계좌번호 : 351-0198-2197-73\n⑤ 수취인 성명 :  GRACE HEAELING\n⑥ 수취인 전화 번호 : 032-554-8591\n⑦ 수취인 주소 : 357,HYOSEO-RO,GYEYANG-GU,INCHEON,KOREA\n\n국내 후원계좌\n✝일본 영적 대각성 깊은치유 집중공개세미나 후원 헌금✝ \n▶️농협 351-1137-4529-63 예금주: 예사모\n\n🌿헌금🌿\n양평 힐링기도원 회복 건축후원 헌금\n✝농협 : 351-1212-3602-73\n✝예금주 : 양평힐링 기도원 교회 ✝\n\n▶그레이스힐링교회 대표전화\n    ✝1811-8574(바로실사)✝\n1번)현장예배 및 실사원인천캠퍼스 안내\n2번)현장예배 및 실사원천안캠퍼스 안내\n3번)현장예배 및 실사원양평캠퍼스, 양평힐링기도원 안내\n4번)영성테라피,미라클,패밀리힐링캠프,십자가의길 안내 및 등록",
       "recentVideos": [
         {
-          "videoId": "b85hH6ecx4U",
-          "title": "54차 영적대각성 콘퍼런스 ㅣ 2강 재물 얻을 능력을 주신 하나님(창2:15; 잠10:4) 26.12.21(월) 오전9시30분예배  김록이목사 #부를다스리는사람 #설교",
-          "publishedAt": "2026-12-20"
-        },
-        {
-          "videoId": "1ySbP4vVcwA",
-          "title": "54차 영적대각성 콘퍼런스 ㅣ 1강 돈, 종인가 다스리는 자인가(마6:24; 신8:17-18) 26.12.20(주일) 저녁7시예배  김록이목사 #부를다스리는사람 #설교",
+          "videoId": "mbkIFymoPr4",
+          "title": "54차 영적대각성 콘퍼런스 ㅣ 4강 동양 돈 공부의 원전, 사마천(화식열전) (잠11:1; 딤전6:11-12) 26.12.22(화) 오전9시30분예배  김록이목사 #부를다스리는사람",
           "publishedAt": "2026-12-21"
         },
         {
-          "videoId": "bJfRNbGxBX0",
-          "title": "김록이 목사와 함께하는 7시간 기도 #김록이목사 #양평힐링기도원 #실사원 #예광신학원",
-          "publishedAt": "2026-12-20"
+          "videoId": "b85hH6ecx4U",
+          "title": "54차 영적대각성 콘퍼런스 ㅣ 2강 재물 얻을 능력을 주신 하나님(창2:15; 잠10:4) 26.12.21(월) 오전9시30분예배  김록이목사 #부를다스리는사람 #설교",
+          "publishedAt": "2026-12-21"
+        },
+        {
+          "videoId": "UwdtBIYHk1k",
+          "title": "54차 영적대각성 콘퍼런스 ㅣ 3강 달란트, 맡기심과 남김(마25:21-23) 26.12.21(월) 저녁7시예배  김록이목사 #부를다스리는사람 #설교",
+          "publishedAt": "2026-12-21"
         }
       ]
     },
@@ -707,23 +707,23 @@
       "name": "분당벧엘교회",
       "channelId": "UCUudPcmDTnRfOitS73GdORg",
       "subscribers": 102000,
-      "views": 11562012,
-      "conversionRate": 8.82,
+      "views": 11576444,
+      "conversionRate": 8.81,
       "rankChange": 0,
       "rankChangeViews": 0,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 0,
-      "viewsGrowth7d": 31854,
-      "conversionRateChange7d": -0.03,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2013-11-24",
       "videoCount": 1217,
       "description": "교회 안내=구요셉 목사님\n성남시 분당구 장미로 86 이코노샤르망8층\n       야탑역 1 번 출구 6 분거리\n         [예배시간 안내]\n일요일1부 오전10시30분\n           2부 오후13시00분\n           [헌금안내]\n신한은행 100 036 358259분당벧엘교회\n대한 예수교 장로회 한국합동총회\n031 717 2291  010 5266 8841\n\n        [대구 지교회]\n대구시 달서구 새동네로61용산동\n     010 9268 2104\n\n      [일산 지교회]\n고향시 일산 서구 탄현동1492-6 4층\n    010 8994 7110\n\n    [동두천 지교회]\n경기도 동두천시 생연동 287-22 못골로13-3\n   010 8159 3217\n\n[구독 알림은 주님 다시오실때까지 한번만\n 좋아요 는 영상선교에 도움이 됩니다]\n              [[ 감사 합니다 ]]",
       "recentVideos": [
         {
-          "videoId": "qO1GD5PvTL0",
-          "title": "분당벧엘교회 2부 생방",
-          "publishedAt": "2026-12-20"
+          "videoId": "uXIZPo9p18s",
+          "title": "붉은 줄 온 가족을 멸망에서 구하다",
+          "publishedAt": "2026-12-21"
         },
         {
           "videoId": "w8kEqHLeoIY",
@@ -742,33 +742,33 @@
       "name": "주사랑이은미TV",
       "channelId": "UCqEjXpiA-6l6v0jdIMA0sKw",
       "subscribers": 100000,
-      "views": 28600736,
+      "views": 28604548,
       "conversionRate": 3.5,
       "rankChange": 0,
       "rankChangeViews": 0,
-      "rankChangeConversion": -1,
+      "rankChangeConversion": 1,
       "isNew": false,
-      "subscribersGrowth7d": 0,
-      "viewsGrowth7d": 28840,
-      "conversionRateChange7d": 0.0,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2013-01-24",
-      "videoCount": 5723,
+      "videoCount": 5726,
       "description": "채널운영자 이은미\n키보드 연주자\n예배 반주 Since1989 (38년)\n자유대한민국을 사랑하는 사람",
       "recentVideos": [
         {
-          "videoId": "XMd2bsG4feg",
-          "title": "성탄을 준비하자 (눅2:10-14) 설교:윤봉한목사 대구사랑제일교회 2026.12.20",
-          "publishedAt": "2026-12-20"
+          "videoId": "zLhihU31C54",
+          "title": "[2026 성탄 축하 발표회] 성탄 캐롤 메들리 - 여호수아 남전도회",
+          "publishedAt": "2026-12-21"
         },
         {
-          "videoId": "Tao5t-NETCw",
-          "title": "주일학교 어린이예배 설교:윤지명전도사 대구사랑제일교회 2026.12.20",
-          "publishedAt": "2026-12-20"
+          "videoId": "sgNlPBPeW_U",
+          "title": "참 반가운 성도여 - 할렐루야 성가대 대구사랑제일교회",
+          "publishedAt": "2026-12-21"
         },
         {
-          "videoId": "BAjru73aX8A",
-          "title": "[성탄축하찬양예배 & 성탄축하발표회] 하늘에는 영광 땅에는 평화 (눅2:14) 설교:윤봉한목사 대구사랑제일교회 2026.12.20",
-          "publishedAt": "2026-12-20"
+          "videoId": "qTPcMORFQVQ",
+          "title": "[2026 성탄 축하 발표회] 행복 - 윤봉한목사 부부",
+          "publishedAt": "2026-12-21"
         }
       ]
     },
@@ -776,20 +776,25 @@
       "rank": 23,
       "name": "수영로교회 Sooyoungro Church",
       "channelId": "UCfJqjGzxG09kzLNDkYJJegA",
-      "subscribers": 91900,
-      "views": 59788203,
+      "subscribers": 92000,
+      "views": 59882476,
       "conversionRate": 1.54,
       "rankChange": 0,
-      "rankChangeViews": 0,
+      "rankChangeViews": -1,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 800,
-      "viewsGrowth7d": 543565,
-      "conversionRateChange7d": 0.0,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2014-12-06",
-      "videoCount": 13957,
+      "videoCount": 13958,
       "description": "수영로교회 \n신주소 : 부산광역시 해운대구 해운대해변로 43 \n구주소 : 부산광역시 해운대구 우2동 1418-1 \n우편번호 48089\nTEL : 051) 740-4500 / FAX : 051) 740-4510",
       "recentVideos": [
+        {
+          "videoId": "8LqGNjdLtW0",
+          "title": "형식을 넘어 기쁨의 자리로 | 사 58:6-14 | 이화성 목사 | 화새벽 | 26.12.22",
+          "publishedAt": "2026-12-21"
+        },
         {
           "videoId": "GBsdeR8oZ9E",
           "title": "그러나 나는 | 사 57:14-21 | 김성민 목사 | 월새벽 | 26.12.21",
@@ -799,11 +804,6 @@
           "videoId": "YIsVlLl16O4",
           "title": "Divine Worship | 금철찬양 | 이민엽 목사 | 26.12.4",
           "publishedAt": "2026-12-20"
-        },
-        {
-          "videoId": "uhCSknqNJnk",
-          "title": "미래는 이렇게 준비하는 겁니다 | 눅 22:31-34 | 이현우 목사 | 주일예배 | 26.12.20",
-          "publishedAt": "2026-12-20"
         }
       ]
     },
@@ -812,19 +812,24 @@
       "name": "우리들교회",
       "channelId": "UCwA76_SKJYUSlimH_iZJGlw",
       "subscribers": 87000,
-      "views": 37859738,
+      "views": 37892972,
       "conversionRate": 2.3,
       "rankChange": 0,
       "rankChangeViews": 0,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 0,
-      "viewsGrowth7d": 184324,
-      "conversionRateChange7d": -0.01,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2013-01-18",
-      "videoCount": 3508,
+      "videoCount": 3509,
       "description": "말씀대로 믿고 살고 누리는 우리들교회 (https://woori.cc)\n\n▣ 예배 안내\n주일예배 1부 | 오전 6시 50분\n주일예배 2부 | 오전 8시 50분\n주일예배 3부 | 오전 11시 30분\n주일예배 4부 | 오후 2시\n수요예배 | 오전 10시, 저녁 7시 30분\n새벽기도회 | 오전 5시 30분(월~토)\n\n▣ 오시는 길\n- 판교채플 : 경기도 성남시 분당구 안양판교로 1219(판교동)\n- 휘문채플 : 서울시 강남구 역삼로 541(대치동) 휘문고등학교內\n- 대구채플 : 대구광역시 달서구 조암남로14길 7\n- 광주채플 : 광주광역시 북구 무등로 272",
       "recentVideos": [
+        {
+          "videoId": "2OPRJEv0JjY",
+          "title": "2026-12-22 (화) | 큐티인 | 요한일서 2:28-3:10 | 지금은 하나님의 자녀라 | 김용호 목사 | 우리들교회 새벽기도회",
+          "publishedAt": "2026-12-21"
+        },
         {
           "videoId": "W1Jktn7xrO4",
           "title": "2026-12-21 (월) | 큐티인 | 요한일서 2:18-27 | 주 안에 거하라 | 정영길 목사 | 우리들교회 새벽기도회",
@@ -834,11 +839,6 @@
           "videoId": "esut_u7yX2s",
           "title": "[주일 BRANDNEW 찬양] 휘문채플 / 26.12.20 / 우리가 주를 더욱 사랑하고 / 천사들의 노래가 / 나의 눈물을 주의 병에 / 순전한 예배",
           "publishedAt": "2026-12-20"
-        },
-        {
-          "videoId": "LpGwiIOtOsI",
-          "title": "[외부강사설교] 성탄지심(聖誕之心) / 빌립보서 2:5-8 - 진재혁 목사 (케냐 선교사)",
-          "publishedAt": "2026-12-20"
         }
       ]
     },
@@ -847,33 +847,33 @@
       "name": "SamilChurch삼일교회",
       "channelId": "UCdUkQwI7Ozo5KnTGMPhzuhw",
       "subscribers": 83200,
-      "views": 49066981,
-      "conversionRate": 1.7,
+      "views": 49086151,
+      "conversionRate": 1.69,
       "rankChange": 0,
       "rankChangeViews": 0,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 0,
-      "viewsGrowth7d": 163006,
-      "conversionRateChange7d": 0.0,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2014-03-02",
-      "videoCount": 7346,
+      "videoCount": 7347,
       "description": "http://samilchurch.com\n\n삼일교회에서 운영하는 유튜브 공식 채널입니다. \n\n삼일교회에서 제작·제공하는 모든 영상과 콘텐츠는 \n관련 법의 보호를 받고 있습니다. \n교회의 사전 동의 없이 콘텐츠를 무단 복제, 배포, \n편집방송, 전시, 판매 또는 2차 가공할 경우 \n관련 법에 따른 민·형사상의 책임이 발생할 수 있습니다.\n\nㅡ\n\n삼일교회는 한국교회저작권협회를 통해\n한국음악저작권협회(KOMCA)와 CCLI로부터 \n교회저작권 라이선스와 스트리밍 라이선스를 \n취득하였습니다.\n\n삼일교회는 한국음악저작권협회(KOMCA)와\nCCLI 교회저작권 라이선스 및 스트리밍 라이선스\n규정에 따라 비영리 예배 목적으로 이용합니다.\n\n본 영상에 광고가 재생될 경우, \n본 교회가 아닌 노래의 저작권자가 결정한 것으로 \n수익은 교회가 아닌 노래의 저작권자에게 분배됩니다.\n\n본 교회의 라이선스 취득 사실을 \n한국음악저작권협회(KOMCA)와 CCLI에서 \n확인할 수 있습니다 \n\n교회명: 삼일교회\nKCCA Membership #0010116-0004\nCCLI License #509244\nCCLI Streaming License #114711",
       "recentVideos": [
+        {
+          "videoId": "sLR3rjhnSLM",
+          "title": "삼일교회 온라인 예배",
+          "publishedAt": "2026-12-21"
+        },
+        {
+          "videoId": "YRbw3Pf0wAI",
+          "title": "2026년12월22일/화새벽/​​​이사야 58:3-11/'​​​나의 월요일이 여전히 고된 이유​​​​​​'/한준희목사",
+          "publishedAt": "2026-12-21"
+        },
         {
           "videoId": "P53LRT6Sbig",
           "title": "2026년12월21일/월새벽/​​​이사야 57:14-21/'​​​빠꾸 없습니다​​​​​​'/김동현목사",
           "publishedAt": "2026-12-20"
-        },
-        {
-          "videoId": "01UGylFJXKg",
-          "title": "2026년12월20일/주일낮예배/요한계시록21:1-8/'새 하늘 새 땅'/송태근 목사",
-          "publishedAt": "2026-12-20"
-        },
-        {
-          "videoId": "JqUmQ6csJx4",
-          "title": "토요새벽묵상/2026-1219/이사야 56:1-8/한성복목사",
-          "publishedAt": "2026-12-18"
         }
       ]
     },
@@ -881,16 +881,16 @@
       "rank": 26,
       "name": "길튼교회",
       "channelId": "UCq8aYAGVTCKkBDos4PnIwkA",
-      "subscribers": 80500,
-      "views": 22904102,
-      "conversionRate": 3.51,
+      "subscribers": 80600,
+      "views": 22925807,
+      "conversionRate": 3.52,
       "rankChange": 0,
       "rankChangeViews": 0,
-      "rankChangeConversion": -1,
+      "rankChangeConversion": 1,
       "isNew": false,
-      "subscribersGrowth7d": 0,
-      "viewsGrowth7d": 110352,
-      "conversionRateChange7d": -0.02,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2018-07-07",
       "videoCount": 847,
       "description": "기독교대한감리회 길튼교회 공식 채널입니다.\n\n[예배 시간 안내]\nㆍ주일 예배\n1부 예배 : 오전 8시 (실시간 송출)\n2부 예배 : 오전 10시 (실시간 송출)\n3부 예배 : 낮 12시 30분\n청년 예배 : 오후 2시 30분 (실시간 송출)\n\nㆍ평일 예배\n수요 예배 : 저녁 7시 30분 (실시간 송출)\n새벽 기도회 : 월-금 오전 5시 30분\n토요 중보기도회 : 저녁 7시\n\n[교회 안내]\n주소 : 인천 남동구 인주대로 664 메인프라자 5층\n전화번호 : 032-434-0191\n홈페이지 : https://www.giltonchurch.org\n카카오톡 : http://pf.kakao.com/_mwxhYb",
@@ -917,15 +917,15 @@
       "name": "새에덴교회",
       "channelId": "UCapBxZyEfCAjx0udd3DWsgQ",
       "subscribers": 73900,
-      "views": 56678205,
+      "views": 56713997,
       "conversionRate": 1.3,
       "rankChange": 0,
       "rankChangeViews": 0,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 0,
-      "viewsGrowth7d": 122819,
-      "conversionRateChange7d": -0.01,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2018-11-13",
       "videoCount": 756,
       "description": "새에덴교회에서 운영하는 유튜브 공식채널 입니다. \n소강석 담임목사님의 은혜로운 설교와 치유와 회복의 메시지, 다양한 은혜의 정보를 만나실 수 있습니다.\n\n\n\n* 본 교회/단체는 CCLI 로부터 교회 저작권 라이선스와 스트리밍 라이선스를 취득하였습니다.\n\n본 교회/단체는 CCLI 교회 저작권 라이선스 및 스트리밍 라이선스 규정에 따라 비영리 예배 목적으로 이용합니다.\n본 영상에 광고가 재생될 경우, 본 교회/단체가 아닌 노래의 저작권자가 결정한 것으로\n수익은 교회/단체가 아닌 노래의 저작권자에게 분배됩니다. \n\n\n* 본 교회/단체의 라이선스 취득 사실을 CCLI 에서 확인할 수 있습니다. \n* 교회/단체 명: 새에덴교회(용인)\n* CCLI License : 22361711\n* CCLI Streaming License: 22361728",
@@ -952,33 +952,33 @@
       "name": "한소망교회",
       "channelId": "UCCUiwnIMfFpig9Ui0u4y3Rg",
       "subscribers": 73900,
-      "views": 12885038,
-      "conversionRate": 5.74,
+      "views": 12893504,
+      "conversionRate": 5.73,
       "rankChange": 0,
       "rankChangeViews": 0,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 0,
-      "viewsGrowth7d": 58981,
-      "conversionRateChange7d": -0.02,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2014-02-23",
-      "videoCount": 6703,
+      "videoCount": 6706,
       "description": "한국의 소망 한소망교회 입니다.\n(경기도 파주시 경의로 983 / ☎031-905-1004)\n위임목사 최봉규",
       "recentVideos": [
         {
-          "videoId": "Gyhys7QzHWk",
-          "title": "[매일기도회] 영혼의 회복탄력성 | 한소망교회, 서민구 목사",
-          "publishedAt": "2026-12-20"
+          "videoId": "ajbEI2qiGqc",
+          "title": "예수님께서 오신 거룩한 밤",
+          "publishedAt": "2026-12-22"
         },
         {
-          "videoId": "_M8t1HE09J8",
-          "title": "대림절 묵상 19 “마라나타, 다시 오실 왕을 바라봄” (계 22:12-21)",
-          "publishedAt": "2026-12-20"
+          "videoId": "GLJAwDTsYwQ",
+          "title": "[매일기도회] 주님이 기뻐하시는 금식 | 한소망교회, 최봉규 목사",
+          "publishedAt": "2026-12-21"
         },
         {
-          "videoId": "p08z-1VBDcg",
-          "title": "2026년 12월 20일 한소망교회 주일 예배 찬양 - 어메이징 그레이스",
-          "publishedAt": "2026-12-20"
+          "videoId": "GcRt2zP1PN0",
+          "title": "대림절 묵상 20 “보이지 않는 영원을 바라봄” (고후 4:13-18)",
+          "publishedAt": "2026-12-21"
         }
       ]
     },
@@ -987,19 +987,24 @@
       "name": "THE CROSS CHURCH",
       "channelId": "UCRYmArL_KEIS63pDcBTra-g",
       "subscribers": 69000,
-      "views": 19039804,
+      "views": 19045419,
       "conversionRate": 3.62,
       "rankChange": 0,
       "rankChangeViews": 0,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 0,
-      "viewsGrowth7d": 29527,
-      "conversionRateChange7d": -0.01,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2014-11-18",
-      "videoCount": 2854,
+      "videoCount": 2855,
       "description": "The Cross Church Youtube Official Channel \n더크로스처치 공식 유튜브채널\n\n더크로스처치는 기독교한국침례회에 소속된 교회입니다.\n\n교회홈피: www.tcc567.kr\n페이스북: https://www.facebook.com/tcc567/\n교회주소: 경기 성남시 분당구 운중로 246",
       "recentVideos": [
+        {
+          "videoId": "AVvFF92G9qY",
+          "title": "기도하지 못하는 진짜 이유",
+          "publishedAt": "2026-12-21"
+        },
         {
           "videoId": "-vazoY2g290",
           "title": "[2026.12.20 주일예배] 기도의 결산 (느1:11)_박진혁 목사",
@@ -1009,11 +1014,6 @@
           "videoId": "pz6z7ooieMA",
           "title": "[2026.12.20 주일1부설교] 하나님이 붙이시는 싸움 (삼하5:17-25)_신동철 목사",
           "publishedAt": "2026-12-20"
-        },
-        {
-          "videoId": "HQoD47nTWEU",
-          "title": "[기도의 결산 (느1:11)] 박진혁 목사 2026.12.20 주일설교",
-          "publishedAt": "2026-12-20"
         }
       ]
     },
@@ -1022,32 +1022,32 @@
       "name": "중문교회방송",
       "channelId": "UCxftP1TNjY1lhfT-2-ESCIg",
       "subscribers": 64600,
-      "views": 14351428,
+      "views": 14363967,
       "conversionRate": 4.5,
       "rankChange": 0,
       "rankChangeViews": 0,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 0,
-      "viewsGrowth7d": 34124,
-      "conversionRateChange7d": -0.01,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2017-02-02",
-      "videoCount": 2462,
+      "videoCount": 2459,
       "description": "기독교한국침례회 중문교회(담임목사 : 장경동) 방송실에서 운영하는 동영상 퍼블리싱 채널입니다.\n중문교회는 대전광역시 서구 도산로 431번길 21 (탄방동 72-1) 에 있습니다.",
       "recentVideos": [
         {
+          "videoId": "Ys93SgNVyj4",
+          "title": "중문교회 | 새벽예배 | 장경동 담임목사 | 26.12.22(화)",
+          "publishedAt": "2026-12-21"
+        },
+        {
+          "videoId": "H9-4SZObjx4",
+          "title": "중문교회ㅣ새벽예배ㅣ장경동 담임 목사 [2026.12.22.(화)]",
+          "publishedAt": "2026-12-21"
+        },
+        {
           "videoId": "CDG2u_vvZzM",
           "title": "중문교회 | 새벽예배 | 장경동 담임목사 | 26.12.21(월)",
-          "publishedAt": "2026-12-20"
-        },
-        {
-          "videoId": "7noOab01fi4",
-          "title": "중문교회ㅣ새벽예배ㅣ장경동 담임 목사 [2026.12.21.(월)]",
-          "publishedAt": "2026-12-20"
-        },
-        {
-          "videoId": "N03j4s5CJmM",
-          "title": "중문교회ㅣ주일 5부 예배ㅣ장찬욱 목사 [2026.12.20.(일)]",
           "publishedAt": "2026-12-20"
         }
       ]
@@ -1056,20 +1056,25 @@
       "rank": 31,
       "name": "지구촌교회(Global Mission Church)",
       "channelId": "UCk9nXMCHaKKjEV3waM5327g",
-      "subscribers": 61500,
-      "views": 13219831,
+      "subscribers": 61600,
+      "views": 13242701,
       "conversionRate": 4.65,
       "rankChange": 0,
       "rankChangeViews": 0,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 0,
-      "viewsGrowth7d": 108904,
-      "conversionRateChange7d": -0.04,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2016-04-01",
-      "videoCount": 3260,
+      "videoCount": 3261,
       "description": "지구촌교회는 민족을 치유하고 세상을 변화시키는 하나님 나라의 비전을 실현하는 교회입니다.",
       "recentVideos": [
+        {
+          "videoId": "2JK9_S5uZDo",
+          "title": "[지구촌교회] 새벽예배 | 화 | 비슷하지만 너무나 다른 것 | 채정일 목사 | 2026.12.22",
+          "publishedAt": "2026-12-21"
+        },
         {
           "videoId": "cvBA2804RIU",
           "title": "[지구촌교회] 새벽예배 | 월 | 하나님 백성다운 그 길로 | 채정일 목사 | 2026.12.21",
@@ -1079,11 +1084,6 @@
           "videoId": "YY2mRqIKwvw",
           "title": "[김우준 담임목사] 주일예배 | 마음속에 어떤 그림을 그리셨나요? | 마태복음 1:20-25 | 2026.12.20 | 지구촌교회",
           "publishedAt": "2026-12-20"
-        },
-        {
-          "videoId": "oxAM37V-KYw",
-          "title": "[지구촌교회] 2026 성탄축제 | 동물농장에 찾아온 사랑의 크리스마스 | 2026.12.20",
-          "publishedAt": "2026-12-20"
         }
       ]
     },
@@ -1092,33 +1092,33 @@
       "name": "광주안디옥교회 박영우tv",
       "channelId": "UCVvFL5xHpY5qy1DORs92MaQ",
       "subscribers": 60500,
-      "views": 8921906,
+      "views": 8924007,
       "conversionRate": 6.78,
       "rankChange": 0,
       "rankChangeViews": 0,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 0,
-      "viewsGrowth7d": 22497,
-      "conversionRateChange7d": -0.02,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2018-01-03",
-      "videoCount": 7145,
+      "videoCount": 7147,
       "description": "광주안디옥교회 유튜브(메인) 채널입니다.\n\n* 교회 및 예배 관련 문의사항: 062-371-7455(교회 전화번호)\n(화-주일 9:00~17:00에 통화가 가능합니다. / 월요일 휴무)\n\n* 유튜브 문의사항: abs6232@naver.com(방송실 메일)\n꼭, 제목 제일 앞에 [유튜브 문의사항]이라고 추가하여 보내주세요.\n(단, 광고 문의는 받지 않습니다. 광고 문의시 차단합니다.)\n\n* 광주안디옥교회 예배시간 안내 *\n\n[주일예배] - 본교회 3층 대예배실\n새벽기도: 오전 5시\n1부 예배: 오전 8시 30분\n2부 예배: 오전 11시\n청  년  부: 오후 1시 20분\n오후예배: 오후 1시 40분\n\n[새벽기도] - 본교회 2층 소예배실\n월~주일 매일 오전 5시\n\n[수요밤예배] - 본교회 3층 대예배실\n매주 수요일 저녁 7:30\n\n[금요철야예배] - 본교회 3층 대예배실\n매주 금요일 저녁 8:30\n\n[안디옥 영성집회]\n월요일: 새벽 5시, 저녁 7:30\n화-토요일: 새벽 5시, 오전 10:30, 오후 2시(경복궁 지성전), 저녁 7:30\n(단, 토요일 밤은 오후 4시 / 수, 금 밤은 각각 수요예배와 금요철야 예배로 대체됩니다.)\n\n기타 다른 예배 일정은 채널 내 커뮤니티 게시판 또는 교회 홈페이지 참고 바랍니다.\n\n👉 [안디옥 지성전 안내]\n1. 경복궁 지성전(구 광화문): 조정미 간사(010-6451-9490)\n서울 종로구 사직로 127-14 다자연빌딩 지하 1층\n3호선 경복궁역 3-1번 출구 인근(36m거리): https://naver.me/FQVBLFkz",
       "recentVideos": [
         {
-          "videoId": "B5C1QdyLxck",
-          "title": "2026.12.21.[새벽기도회] 선지자의 말씀을 이루시는 하나님 / 말씀과 성령이 역사하는 성회(박영우 담임목사)",
-          "publishedAt": "2026-12-20"
+          "videoId": "PtpebqEINS4",
+          "title": "2026.12.22.[영성집회48차-오전] 주님의 다시 오심을 준비하는 자 / 말씀과 성령이 역사하는 성회(김태진 목사)",
+          "publishedAt": "2026-12-22"
         },
         {
-          "videoId": "9fRjgCCUcKs",
-          "title": "2026.12.20. 주일 2부예배/ 동방 박사의 믿음 /말씀과 성령이 역사하는 성회(박영우 담임목사)",
-          "publishedAt": "2026-12-20"
+          "videoId": "vJUcn-MOJEk",
+          "title": "2026.12.21.[영성집회48차-저녁] 축사의 중요성 / 말씀과 성령이 역사하는 성회(박영우 담임목사)",
+          "publishedAt": "2026-12-21"
         },
         {
-          "videoId": "aNvREea6ADo",
-          "title": "2026.12.20. 주일 1부예배/ 동방 박사의 믿음 /말씀과 성령이 역사하는 성회(박영우 담임목사)",
-          "publishedAt": "2026-12-20"
+          "videoId": "PdftDNIp7hw",
+          "title": "2026.12.22.[영성집회48차-새벽기도회] 거친 들로 데리고 가서 말로 위로하고(내가 너에게 장가 들리라) / 말씀과 성령이 역사하는 성회(박영우 담임목사)",
+          "publishedAt": "2026-12-21"
         }
       ]
     },
@@ -1126,16 +1126,16 @@
       "rank": 33,
       "name": "1907교회",
       "channelId": "UCDwmFYkrfMhTYcqLT-dS5OQ",
-      "subscribers": 58100,
-      "views": 11661990,
-      "conversionRate": 4.98,
+      "subscribers": 58200,
+      "views": 11669125,
+      "conversionRate": 4.99,
       "rankChange": 0,
-      "rankChangeViews": -1,
+      "rankChangeViews": 0,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 0,
-      "viewsGrowth7d": 36811,
-      "conversionRateChange7d": -0.02,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2013-12-30",
       "videoCount": 812,
       "description": "1907교회는 탈북민 개척교회입니다. 2016년 7월, 창립이래 \"성경으로 돌아가자!\"는\n비전으로 신앙의 기본기에 충실한 성도들을 세워 복음통일을 열어가는 교회입니다.\n\"1907성경공부\"와 \"북한주민 돕기사역\"에 힘쓰며 남한과 북한 성도들을 말씀과 복음으로 깨우고, \n한 공동체 안에서 함께 어우러져 통일을 살고 누리는 실제적인 통일공동체입니다.\n\n김성근목사는 1997년 탈북한 후, 중국에서 한국선교사를 통해 강도높은 '성경통독' 훈련기간동안 성경 수백독 이상을 하며, 무수한 탈북민들을 성경으로 가르치며 기독교인으로 양성하였습니다. 이 사역들이 모체가 되어, 현재  '이야기 성경'으로 탈북민뿐만 아니라, 남한 성도들에게도 쉽고 재미있는 성경이야기를 이 채널을 통해 계속 흘려 보내고 있습니다.    \n\n앞으로도 복음통일을 당기는 \"북한지하교인\"과 \"탈북민 신앙이야기\"로 북한의 기독교 실상을 널리 알리고, 갈급한 영혼들에게 말씀의 능력이 부어져 \"하나님 말씀\"으로 살아나고 하나 되는 진정한 '통일세대'를 일으키는 채널로 사명을 담당할 것입니다.\n\n사역소개\n1.북한지하성도들과 북한주민들에게 양식과 복음을 전달하고 있습니다.\n2.탈북민 신학생들을 \"1907성경학교\"를 통해 양육하고 있습니다.\n3.탈북민평신도를 제자양육하여 미래 통일시대 일꾼을 양성하고 있습니다.\n\n1.북한지하교인&북한주민돕기후원 : \n우리은행 1006 901 463 735 (1907선교센터)\n2.탈북민 신학생 및 탈북민 교회 후원 : \n농협은행 351 0909 5129 53  (1907선교센터)\n▷ 페이팔 계좌 :\nPayPal｜nowonhan@naver.com \n\n연     락   처 :  02 934 5105\n카톡아이디 :  kimchol417",
@@ -1161,33 +1161,33 @@
       "rank": 34,
       "name": "POD CHURCH(Parade of David)",
       "channelId": "UCfyiliqIR3tOvOja_idj7Cw",
-      "subscribers": 55500,
-      "views": 21608878,
+      "subscribers": 55600,
+      "views": 21645858,
       "conversionRate": 2.57,
       "rankChange": 0,
       "rankChangeViews": 0,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 200,
-      "viewsGrowth7d": 157271,
-      "conversionRateChange7d": -0.01,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2014-02-10",
-      "videoCount": 1270,
+      "videoCount": 1271,
       "description": "POD CHURCH (Parade Of David)의 알파벳 초성으로 구성된 이름으로 사무엘하 6장 말씀에 다윗이 유다 변방에 방치되었던 하나님의 법궤를 예루살렘으로 옮기는 행렬을 상징합니다. 6걸음마다 한 번씩 살찐 소를 잡아 하나님 앞에 예배했던 전심의 예배를 사모합니다.\n\n이스라엘의 중심, 예루살렘 시온산에 그 법궤를 안치함으로 하나님의 왕되심과 통치를 선포하고 24시간 예배했던 다윗의 장막을 오늘 우리의 시대 가운데 다시 성취하는 것이 이 교회의 비전입니다.",
       "recentVideos": [
         {
-          "videoId": "sI7n_2TxTPQ",
-          "title": "“여호와의 영으로 말미암아” (미가 3:1-12) 2026.12.21 POD CHURCH 선셋 메세지_백향목 목사 설교",
-          "publishedAt": "2026-12-20"
+          "videoId": "CmasDDnRDBM",
+          "title": "“회복의 주권자를 인정하고, 구원의 약속을 신뢰하라” (미가서 4:1-5:1) 2026.12.22 POD CHURCH 선셋 메세지_박은빛 목사 설교",
+          "publishedAt": "2026-12-21"
+        },
+        {
+          "videoId": "s2GtKu_Uwr4",
+          "title": "\"MYSTERY OF LOVE\"2026 POD Christmas Intro",
+          "publishedAt": "2026-12-21"
         },
         {
           "videoId": "KtBsNyxU9Bc",
           "title": "“복음을 알았다면 무엇이 달라져야 하는가 하나님 나라의 복음이 바꾸는 믿음과 삶” 2026.12.20 POD CHURCH 성탄주일예배 손기철 장로 설교(기도회 포함)",
-          "publishedAt": "2026-12-20"
-        },
-        {
-          "videoId": "dK7vLhMT0aQ",
-          "title": "\"복음을 바르게 알기 위한 다섯 가지 눈 성경을 어떻게 읽느냐가 신앙을 결정한다\" 2026.12.20 POD CHURCH 성탄주일 손기철 장로 설교(기도회 포함)",
           "publishedAt": "2026-12-20"
         }
       ]
@@ -1197,15 +1197,15 @@
       "name": "대영교회 DAEYOUNG CHURCH ",
       "channelId": "UC5xnVAFgJ-RwHXWFYnGnE2w",
       "subscribers": 54100,
-      "views": 26130870,
+      "views": 26150703,
       "conversionRate": 2.07,
       "rankChange": 0,
       "rankChangeViews": 0,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 100,
-      "viewsGrowth7d": 388159,
-      "conversionRateChange7d": -0.03,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2014-04-02",
       "videoCount": 5075,
       "description": "인생의 방황은 예수님을 만나면 끝이납니다.",
@@ -1232,15 +1232,15 @@
       "name": "더푸른교회",
       "channelId": "UCyBasF9bs6pM7G1fxKluIMA",
       "subscribers": 51600,
-      "views": 14417426,
+      "views": 14430142,
       "conversionRate": 3.58,
       "rankChange": 0,
       "rankChangeViews": 0,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 0,
-      "viewsGrowth7d": 40318,
-      "conversionRateChange7d": -0.01,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2019-12-29",
       "videoCount": 1381,
       "description": "더푸른교회 유튜브 채널에 \n방문하신 여러분을 진심으로 환영하고 축복합니다.\n\n교회 안내 및 소식은 \n아래 홈페이지를 통해 확인하실 수 있습니다.\n감사합니다.\n\n교회 홈페이지 주소: http://theevergreench.org/",
@@ -1267,15 +1267,15 @@
       "name": "BETHEL OF KOREA",
       "channelId": "UCN0GiQHs5hNYpXMk052wNdw",
       "subscribers": 51500,
-      "views": 9454342,
+      "views": 9455621,
       "conversionRate": 5.45,
       "rankChange": 0,
       "rankChangeViews": 0,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 0,
-      "viewsGrowth7d": 8284,
-      "conversionRateChange7d": 0.0,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2010-05-03",
       "videoCount": 1130,
       "description": null,
@@ -1302,33 +1302,33 @@
       "name": "수지선한목자교회",
       "channelId": "UC45l5ZSX5nl-CU9iNpSlkEA",
       "subscribers": 50100,
-      "views": 20908727,
+      "views": 20911930,
       "conversionRate": 2.4,
       "rankChange": 0,
       "rankChangeViews": 0,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 0,
-      "viewsGrowth7d": 20338,
-      "conversionRateChange7d": 0.0,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2012-11-25",
-      "videoCount": 3792,
+      "videoCount": 3794,
       "description": "수지선한목자교회 공식 유튜브 채널입니다",
       "recentVideos": [
         {
+          "videoId": "gi64wINqQg8",
+          "title": "수지선한목자교회 20261222 오병이어 성경통독 본문 새벽예배 LIVE🔴 | 로마서 1-2장 | 김주영 목사",
+          "publishedAt": "2026-12-21"
+        },
+        {
+          "videoId": "p6llnevGT4U",
+          "title": "개인기도와 임재를 위한 Anointing Praise 91 / 20261220주일예배",
+          "publishedAt": "2026-12-21"
+        },
+        {
           "videoId": "99kJyKrfiOc",
-          "title": "수지선한목자교회 20261221 오병이어 성경통독 본문 새벽예배 LIVE🔴 | 사도행전 27-28장 | 김우진 목사.",
+          "title": "수지선한목자교회 20261221 오병이어 성경통독 본문 새벽예배 | 사도행전 27-28장 | 김우진 목사",
           "publishedAt": "2026-12-20"
-        },
-        {
-          "videoId": "yp6guNPRRr0",
-          "title": "20261220 주일예배 | 성탄주일 | 위대한 낮아짐 / 마태복음 1:21-23 | 김주영 목사",
-          "publishedAt": "2026-12-20"
-        },
-        {
-          "videoId": "IjFENvwVHT0",
-          "title": "20261218 금요성령집회 | 말씀/결단찬양 | Revival 8 | 내 생각을 내려놓고 성령님을 따를 때 부흥이 일어난다 / 로마서 8:13-14 | 강대형 목사",
-          "publishedAt": "2026-12-18"
         }
       ]
     },
@@ -1337,33 +1337,33 @@
       "name": "영락교회",
       "channelId": "UCRCxmthIPRHNXxa07_4jaNg",
       "subscribers": 48100,
-      "views": 39430758,
+      "views": 39440672,
       "conversionRate": 1.22,
       "rankChange": 0,
       "rankChangeViews": 0,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 100,
-      "viewsGrowth7d": 269237,
-      "conversionRateChange7d": -0.01,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2012-05-18",
-      "videoCount": 11265,
+      "videoCount": 11271,
       "description": null,
       "recentVideos": [
         {
-          "videoId": "3nqMbHrPA5Y",
-          "title": "2026년 12월 21일 새벽기도회",
-          "publishedAt": "2026-12-20"
+          "videoId": "l3ojtWhne98",
+          "title": "2026년 12월 20일 | 국제예배찬양대 | STARLIGHT",
+          "publishedAt": "2026-12-22"
         },
         {
-          "videoId": "ddQRmzWxzMc",
-          "title": "2026년 12월 21일(월)-김운성 목사와 함께하는 말씀산책",
-          "publishedAt": "2026-12-20"
+          "videoId": "5RFyEu7av8Q",
+          "title": "2026년 12월 20일 | 찬양예배",
+          "publishedAt": "2026-12-22"
         },
         {
-          "videoId": "YXhcu9-ti_M",
-          "title": "2026년 12월 20일 | 베들레헴찬양대 | 별의 캐롤(J.Rutter)",
-          "publishedAt": "2026-12-20"
+          "videoId": "O5dhzCmk57Q",
+          "title": "2026년 12월 20일 | 봉헌송-연합회 여호수아 중창단 | 은혜",
+          "publishedAt": "2026-12-22"
         }
       ]
     },
@@ -1372,33 +1372,33 @@
       "name": "명성교회",
       "channelId": "UCnCvSPesoxJJgVtWxHuVEPQ",
       "subscribers": 44800,
-      "views": 23483338,
+      "views": 23505585,
       "conversionRate": 1.91,
       "rankChange": 0,
       "rankChangeViews": 0,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 100,
-      "viewsGrowth7d": 127281,
-      "conversionRateChange7d": 0.0,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2015-07-23",
-      "videoCount": 3855,
+      "videoCount": 3858,
       "description": "오직주님! 명성교회 공식 유튜브 채널 입니다.",
       "recentVideos": [
         {
-          "videoId": "YDDxM-IvMls",
-          "title": "[명성교회] 2026.12.20 주일 낮 예배 : 성도여 베들레헴으로 갑시다 - 김삼환 원로목사",
-          "publishedAt": "2026-12-20"
+          "videoId": "jBSC-AhvFTQ",
+          "title": "[명성교회 온라인 예배]",
+          "publishedAt": "2026-12-22"
         },
         {
-          "videoId": "hIFjx8p_mM8",
-          "title": "[명성교회] 대림절 4주 차 : 사랑을 나누다",
-          "publishedAt": "2026-12-19"
+          "videoId": "FFKQcgKyjFA",
+          "title": "[명성교회] 2026.12.22 새벽기도회 : 예수님은 환대이시다 - 김하나 담임목사",
+          "publishedAt": "2026-12-22"
         },
         {
-          "videoId": "UA1n08efY0M",
-          "title": "[명성교회] 2026.12.18 새벽기도회 : 기쁨이 은혜가 되다- 김하나 담임목사",
-          "publishedAt": "2026-12-18"
+          "videoId": "ltfdQhj6gi4",
+          "title": "[명성교회] 2026.12.19 토요 새벽을 깨우는 가정 : 비워낸 곳에서 만나는 예수님 - 김하나 담임목사",
+          "publishedAt": "2026-12-21"
         }
       ]
     },
@@ -1407,15 +1407,15 @@
       "name": "강남중앙침례교회",
       "channelId": "UCddiBkwjHEctRjt6RNoKLyQ",
       "subscribers": 43000,
-      "views": 16880838,
+      "views": 16889661,
       "conversionRate": 2.55,
       "rankChange": 0,
       "rankChangeViews": 0,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 0,
-      "viewsGrowth7d": 74007,
-      "conversionRateChange7d": -0.01,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2015-07-05",
       "videoCount": 2527,
       "description": "강남중앙침례교회의 유튜브 공식 채널입니다.\n\n- 홈페이지 : 강남중앙침례교회  http://www.kjbc.or.kr\n- 수양관.   : 양수리수양관          http://www.yangsoori.or.kr",
@@ -1441,16 +1441,16 @@
       "rank": 42,
       "name": "반야월교회",
       "channelId": "UCZbVZCb16HqvyT3RHPbveYQ",
-      "subscribers": 41500,
-      "views": 12766126,
-      "conversionRate": 3.25,
+      "subscribers": 41600,
+      "views": 12776227,
+      "conversionRate": 3.26,
       "rankChange": 0,
       "rankChangeViews": 0,
-      "rankChangeConversion": 0,
+      "rankChangeConversion": 1,
       "isNew": false,
-      "subscribersGrowth7d": 0,
-      "viewsGrowth7d": 25080,
-      "conversionRateChange7d": -0.01,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2012-11-30",
       "videoCount": 6451,
       "description": "반야월교회 공식 유튜브 계정입니다. This is an official Youtube account for Banyawol Church.\nwww.promisepeople.org",
@@ -1477,19 +1477,24 @@
       "name": "청파감리교회",
       "channelId": "UCwibCFAl4jqx5T5BueGc9ig",
       "subscribers": 38700,
-      "views": 7379707,
+      "views": 7383424,
       "conversionRate": 5.24,
       "rankChange": 0,
       "rankChangeViews": 0,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 0,
-      "viewsGrowth7d": 17081,
-      "conversionRateChange7d": -0.02,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2016-04-28",
-      "videoCount": 2063,
+      "videoCount": 2064,
       "description": "하나님께로 나아가는 한적한 오솔길\n사랑과 나눔을 배우고 실천하는 곳\n청파교회는 함께하는 공동체입니다. \n\n기독교대한감리회 서울연회 중구용산지방 청파교회\n담임목사: 김재흥\n\n\n주소: 서울시 용산구 청파로 259\n전화: 02-713-5254\n이메일: cp@chungpa.or.kr\n홈페이지: http://www.chungpa.or.kr",
       "recentVideos": [
+        {
+          "videoId": "XLIg_OekiLM",
+          "title": "261222(화) 히 8:6-10",
+          "publishedAt": "2026-12-21"
+        },
         {
           "videoId": "BaLLF5BS0Q0",
           "title": "대림절 제 4주 예배설교 (2026년 12월 20일)",
@@ -1499,11 +1504,6 @@
           "videoId": "QRaUuYVNL9I",
           "title": "261221(월) 눅 1:48-53",
           "publishedAt": "2026-12-20"
-        },
-        {
-          "videoId": "zB035df-eV4",
-          "title": "대림절 제 4주 예배 (2026년 12월 20일)",
-          "publishedAt": "2026-12-20"
         }
       ]
     },
@@ -1512,33 +1512,33 @@
       "name": "홍융희",
       "channelId": "UC3VReLD7WkrzaZjpvGaCxdQ",
       "subscribers": 38500,
-      "views": 23366402,
+      "views": 23374330,
       "conversionRate": 1.65,
       "rankChange": 0,
       "rankChangeViews": 0,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 0,
-      "viewsGrowth7d": 57571,
-      "conversionRateChange7d": 0.0,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2013-06-18",
-      "videoCount": 4499,
+      "videoCount": 4505,
       "description": "부산 성민교회 담임목사. 다음세대를 사랑하시는 \"분\"을 전하는 \"홍\"목사, \"분홍\"목사 홍융희입니다.",
       "recentVideos": [
         {
-          "videoId": "WUYSsXRSjuc",
-          "title": "하나님 눈엔 다 예쁩니다 진짜 사랑을 증명하는 법",
-          "publishedAt": "2026-12-20"
+          "videoId": "h_r17OCEYCA",
+          "title": "사람이 드러나는 순간 그 예배는 무너집니다",
+          "publishedAt": "2026-12-22"
         },
         {
-          "videoId": "-iDK8DeD2Dw",
-          "title": "베드로가 물에 빠질 때 영광을 돌린 진짜 이유",
-          "publishedAt": "2026-12-20"
+          "videoId": "9iM-L87Hui8",
+          "title": "수십 년 예배를 드렸는데 아직도 아마추어인 이유",
+          "publishedAt": "2026-12-21"
         },
         {
-          "videoId": "TrYF8dXYDj0",
-          "title": "해결되지 않는 아픔이 있다면 내 약점이 영광의 시작이다",
-          "publishedAt": "2026-12-20"
+          "videoId": "KwBmud-iIi0",
+          "title": "하나님께 영광 못 돌리는 캄캄한 어둠의 날이 옵니다",
+          "publishedAt": "2026-12-21"
         }
       ]
     },
@@ -1547,19 +1547,24 @@
       "name": "상당교회SDTV",
       "channelId": "UC7EmCHrdRg1wwuzS5VnAE3Q",
       "subscribers": 37200,
-      "views": 10089316,
-      "conversionRate": 3.69,
+      "views": 10098303,
+      "conversionRate": 3.68,
       "rankChange": 0,
       "rankChangeViews": 0,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 0,
-      "viewsGrowth7d": 64797,
-      "conversionRateChange7d": -0.02,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2012-09-09",
-      "videoCount": 9377,
+      "videoCount": 9378,
       "description": "청주상당교회\n2026 50년의 은혜를 세상의 소망으로(롬 15:13)\n핵심가치 : 복음, 문화, 선교 \n\n행복한 청주를 만들어가는 행복한 상당교회입니다.\n\n홈페이지 : https://sangdang.org/",
       "recentVideos": [
+        {
+          "videoId": "i9qMgDoBXO0",
+          "title": "온라인 말씀묵상ㅣ안세훈 목사ㅣ12월 22일 (화)",
+          "publishedAt": "2026-12-21"
+        },
         {
           "videoId": "CFbskng2wxE",
           "title": "온라인 말씀묵상ㅣ안세훈 목사ㅣ12월 21일 (월)",
@@ -1567,12 +1572,7 @@
         },
         {
           "videoId": "TE-eVzZ3LsI",
-          "title": "상당교회 교회학교 성탄 발표회ㅣ 261220",
-          "publishedAt": "2026-12-20"
-        },
-        {
-          "videoId": "-UcgNlZiIb0",
-          "title": "미션ㅣ우리는 하나입니다ㅣSD미션센터ㅣ이주민 선교",
+          "title": "상당교회 교육부 성탄발표회ㅣ261220",
           "publishedAt": "2026-12-20"
         }
       ]
@@ -1582,15 +1582,15 @@
       "name": "수원하나교회",
       "channelId": "UCX9kQaS0ZIeq7sK9tcugYFw",
       "subscribers": 36500,
-      "views": 8088149,
+      "views": 8094787,
       "conversionRate": 4.51,
       "rankChange": 0,
       "rankChangeViews": 0,
-      "rankChangeConversion": -1,
+      "rankChangeConversion": 1,
       "isNew": false,
-      "subscribersGrowth7d": 0,
-      "viewsGrowth7d": 23550,
-      "conversionRateChange7d": -0.02,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2016-01-05",
       "videoCount": 1426,
       "description": "수원하나교회 공식 유튜브 채널\n수원하나교회 예배 실황은 아래 링크에서 확인할 수 있습니다.\n https://www.youtube.com/@수원하나교회LIVE\n\n▶ 예배 안내\n금요예배 | 금요일 오후 9시 | 교회 (Live Streaming)\n주일1부예배 | 주일 오전 9시 | 교회 (Live Streaming)\n주일2부예배 | 주일 오전 11시 | 교회 (Live Streaming)\n주일3부예배 | 주일 오후 2시 30분 | 교회 (Live Streaming)\nYCM(중고등부)예배 | 주일 오후 4시 30분 | 교회 2층\nEM(English Ministry) 예배 | 주일 오전 10시 |  NGC 지하강당\n조이베이비(영아부) 예배 | 주일 오전 9시30분 | NGC 지하예배실\n조이코너(유치부) 예배 | 주일 오후 1시 | 교회 2층\n조이랜드(초등부) 화요모임 | 화요일 오후 7시 | NGC 지하강당\n\n▶ 온라인 헌금 계좌 안내 (예금주: 하나교회)\n[십일조와 감사헌금] 936801-01-014298 (국민은행)\n[선교헌금] 422001-04-084939 (국민은행)\n[건축헌금] 920301-01-563418 (국민은행)\n[난민사역후원헌금] 국민은행 920301-01-512487 (국민은행)\n→ 홈페이지 | http://suwonhana.or.kr/\n→ 인스타그램 | http://instagram.com/suwonhana_church\n→ 교회주소 | 경기도 용인시 기흥구 서그내로 16번길 11-6\n\n▶ 새가족 및 예배 참석 안내\n수원하나교회에 처음 방문하여 예배에 참석하기 원하시는 분들은 새가족부 담당 사역자에게 연락하여 주시기 바랍니다.\n → 새가족부 담당 사역자 : 신상철 목사(010-2484-0776)",
@@ -1617,33 +1617,33 @@
       "name": "백송교회백송영성수련원",
       "channelId": "UC6KqENdFZCP3amvDQSvAF2w",
       "subscribers": 34500,
-      "views": 34943226,
+      "views": 34997211,
       "conversionRate": 0.99,
       "rankChange": 0,
       "rankChangeViews": 0,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 300,
-      "viewsGrowth7d": 352373,
-      "conversionRateChange7d": 0.0,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2012-05-16",
-      "videoCount": 9492,
+      "videoCount": 9509,
       "description": "365일 예배가 끊이지 않는 백송교회입니다❤\n\n(21607) 인천광역시 남동구 장아산로205번길 16 (서창동, 백송교회)\n\n전화 : 032) 469-0191~2 / 032) 323-1291\n\n◽️백송교회 공식 홈페이지 http://www.baeksong.kr/\n◽️백송교회 블로그 https://m.blog.naver.com/claasicsh/\n◽️백송 틱톡 https://www.tiktok.com/@baeksongchurch?_t=ZS-8v97dOIioDP&_r=1\n\nCSZD43@AICOMPANY",
       "recentVideos": [
         {
-          "videoId": "fuVfoGmpEyg",
-          "title": "백송교회 실시간 온라인 월요 새벽 예배 [두려움을 넘어 순종으로 - 박찬우 전도사] 26.12.21",
-          "publishedAt": "2026-12-20"
+          "videoId": "vPqWxg5yFwk",
+          "title": "백송교회 실시간 온라인 화요 오전 예배 [내 인생의 성탄 (2) 진리의 성탄 - 배지희 목사] 26.12.22",
+          "publishedAt": "2026-12-22"
         },
         {
-          "videoId": "1e4Rcu06q-0",
-          "title": "[갈보리 십자가에 주님을 바라볼 때, 내 주의 은혜 강가로 메들리 - 찬양 이순희 목사] ✨광주한빛교회 콘서트✨",
-          "publishedAt": "2026-12-20"
+          "videoId": "t6AqMFjkQ8A",
+          "title": "[은혜 - 이만석 집사 ] ✨광주한빛교회 콘서트✨",
+          "publishedAt": "2026-12-22"
         },
         {
-          "videoId": "Bir1mYF9Bn4",
-          "title": "[내 주님 없인 난 못살아 - 찬양 이순희 목사] ✨광주한빛교회 콘서트✨",
-          "publishedAt": "2026-12-20"
+          "videoId": "7kSdybOA1NQ",
+          "title": "(찬양콘서트) 예수 안에 있는 귀한 당신 ❤️",
+          "publishedAt": "2026-12-22"
         }
       ]
     },
@@ -1652,19 +1652,24 @@
       "name": "뉴비전교회 (김온유목사)",
       "channelId": "UCfItTXw28rd2Z2DSw0UqAXg",
       "subscribers": 33900,
-      "views": 10398721,
+      "views": 10403396,
       "conversionRate": 3.26,
       "rankChange": 0,
       "rankChangeViews": 0,
-      "rankChangeConversion": 0,
+      "rankChangeConversion": -1,
       "isNew": false,
-      "subscribersGrowth7d": 0,
-      "viewsGrowth7d": 10857,
-      "conversionRateChange7d": 0.0,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2012-07-17",
-      "videoCount": 1613,
+      "videoCount": 1614,
       "description": "☑️  온라인 동역헌금계좌 안내:  국민은행 590201 04 123784(예금주 뉴비전교회)\n마지막 때 주님의 심장에서 나오는 진리만을 전하는 교회입니다. \n등대처럼 어둠 속에 빛을 비추어 진리를 회복하는 개혁의 사명을 감당하는 교회입니다. \n\n뉴비전교회 공식 홈페이지 https://nvc.or.kr/\n뉴비전교회 통합 플랫폼 https://litt.ly/new_vision_church\n클릭하시면 뉴비전교회 최신 정보와 행사에 관해 자세히 보실 수 있습니다\n\n☑️교회 오시는 방법: \n     주소: 경기도 화성시 동탄문화센터로 71-3, 거산프라자 10층 전관\n     주차: [ \"동탄복합문화센터\"에 대시고 건너편 도보 5분]\n         교회 블로그 오시는길 안내 페이지에 영상 추가하고 정보들 더 자세하게 수정했습니다. \n클릭해보세요 :  https://blog.naver.com/new_vision_chu...\n🚌 강남에서 M4403 버스로 40분소요[다은마을정류장하차후 -도보10분]\n🚌 명동에서 M4108 버스로 40분소요[다은마을정류장하차후 -도보10분]\n\n☑️뉴비전 교회에서 운영하는 \"쉐카이나 성령학교 관련 프로그램\" 은 아래 주소를 클릭하시면 보실 수 있습니다.문의 주세요 간사     번호[01048641433 성령학교 등록문의 외 신앙관련상담[예언,축사,치유 등]은 하지 않으니 양해부탁드립니다~\n\n☑️ 김온유 담임목사 소개\n      ✔️장로회신학대학원 m.div 과정 졸업\n     ✔️미국 드류신학대학원 목회학박사과정중\n      ✔️예장통합 여수노회 목사안수\n      ✔️[현] 동탄뉴비전교회 담임목사\n      ✔️쉐카이나 영광 미니스트리대표[성령학교 강사]\n             저서: 진짜 한번구원은 영원한 구원인가[쿰란출판사,2014], 성령학교 교재 다수\n                       선한말프로젝트  등",
       "recentVideos": [
+        {
+          "videoId": "BfyhBBrlBGQ",
+          "title": "물질을 사용하는 두 가지 방향성, 금송아지vs 성막!!!",
+          "publishedAt": "2026-12-21"
+        },
         {
           "videoId": "g_bduhX2IAU",
           "title": "진리의 기준이 무너져서 미혹이 판치는 유투브 속 교회들!! 김온유목사  주일예배 26.12.20",
@@ -1674,11 +1679,6 @@
           "videoId": "CQnMLndj430",
           "title": "천국 갈 줄 알았는데 착각일 수 있습니다.!!ㅜ",
           "publishedAt": "2026-12-18"
-        },
-        {
-          "videoId": "CxAYgnwGgk8",
-          "title": "당신은 재림 전 마지막 사명을 감당하기 위해 어떤 동역자 준비되고 있습니까? 김온유목사 수요설교 26.12.16",
-          "publishedAt": "2026-12-16"
         }
       ]
     },
@@ -1687,32 +1687,32 @@
       "name": "포도원교회(포도원TV)",
       "channelId": "UC27RSfE21eJq27lQ7p84TaQ",
       "subscribers": 33500,
-      "views": 20075719,
+      "views": 20096817,
       "conversionRate": 1.67,
       "rankChange": 0,
       "rankChangeViews": 0,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 0,
-      "viewsGrowth7d": 69585,
-      "conversionRateChange7d": 0.0,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2015-09-02",
-      "videoCount": 7924,
+      "videoCount": 7926,
       "description": "생기와 소망이 넘치는 부산 포도원교회입니다.\n\n원로목사 : 김문훈\n담임목사 : 전남수",
       "recentVideos": [
         {
+          "videoId": "Y3AIGMOhfsw",
+          "title": "2026.12.22 포도원교회 새벽기도회ㅣ전남수목사",
+          "publishedAt": "2026-12-21"
+        },
+        {
+          "videoId": "zhyp1remWYQ",
+          "title": "2026.12.22 | 포도원교회 | 새벽말씀 | 너희는 나를 누구라 하느냐 | 마가복음 8:27~38 | 전남수 담임목사",
+          "publishedAt": "2026-12-21"
+        },
+        {
           "videoId": "cButMF8dHEE",
           "title": "2026.12.21 포도원교회 새벽기도회ㅣ전남수목사",
-          "publishedAt": "2026-12-20"
-        },
-        {
-          "videoId": "CscrKND2WaA",
-          "title": "2026.12.21 | 포도원교회 | 새벽말씀 | 다시 안수하시는 하나님 | 마가복음 8:22~26 | 전남수 담임목사",
-          "publishedAt": "2026-12-20"
-        },
-        {
-          "videoId": "gsczZz1nLTk",
-          "title": "2026.12.20 포도원교회 주일저녁예배ㅣ성탄축하발표",
           "publishedAt": "2026-12-20"
         }
       ]
@@ -1722,15 +1722,15 @@
       "name": "새로운교회",
       "channelId": "UCleQy_Mav1ywNYA41o4pRwQ",
       "subscribers": 32600,
-      "views": 5805976,
+      "views": 5813568,
       "conversionRate": 5.61,
       "rankChange": 0,
       "rankChangeViews": 0,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 100,
-      "viewsGrowth7d": 23932,
-      "conversionRateChange7d": -0.01,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2017-06-11",
       "videoCount": 2274,
       "description": "새로운교회 온라인 공식 채널입니다 새로운교회의 말씀과 찬양을 통해 하나님의 사랑이 흘러가길 소망합니다",
@@ -1757,19 +1757,24 @@
       "name": "소망교회",
       "channelId": "UCIItIEnZPjKo0eqvq9qIJAg",
       "subscribers": 32200,
-      "views": 5775286,
-      "conversionRate": 5.58,
+      "views": 5782108,
+      "conversionRate": 5.57,
       "rankChange": 0,
       "rankChangeViews": 0,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 0,
-      "viewsGrowth7d": 86668,
-      "conversionRateChange7d": -0.08,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2019-08-01",
-      "videoCount": 3407,
+      "videoCount": 3408,
       "description": "서울특별시 강남구 신사동에 위치한 소망교회입니다.(담임목사 김경진)\n\n\n◈ 교회 안내 ◈\n* 소망교회 홈페이지 : https://www.somang.net\n* 소망교회 카카오톡 채널 : https://pf.kakao.com/_jxlxhuK\n  (카카오톡 채널을 추가하시면 주보와 소망말씀나눔 등 관련 소식을 받으실 수 있습니다.)\n* 주소 : 서울특별시 강남구 압구정로 36길 55 (신사동)\n* 전화 : 02-512-9191\n\n\n◈ 헌금 안내 ◈\n[ 모바일 헌금 ]\n* 토스 : http://tinyurl.com/4b68m9z4\n* 하나원큐 : https://biz.hanabank.com/ros/index.do?mnufCoCd=219\n\n[ 온라인 헌금 ]\n* 기업은행 059-046297-01-915\n* 국민은행 730637-04-005030\n* 우리은행 1005-902-945145\n* 신한은행 100-031-375120\n* 하나은행 378-890361-95405\n\n☞ 예금주\n대한예수교장로회 소망교회\n\n☞ 받는통장 표기 \n성명+생년월일(6자리)+헌금명(주, 십, 감)\n예) 김소망770101주\n\n☞ 헌금명 기재\n주:주일헌금\n부:부활절헌금\n십:십일조헌금\n추:추수감사헌금\n감:감사헌금\n성:성탄헌금\n\n\n◈ CCLI License ◈\n* 본 교회는 CCLI로부터 교회 저작권 라이선스와 스트리밍 라이선스를 취득하였습니다.\n* 본 교회는 CCLI 교회 저작권 라이선스 및 스트리밍 라이선스 규정에 따라 비영리 예배 목적으로 이용합니다.\n* 본 영상에 광고가 재생될 경우, 본 교회가 아닌 노래의 저작권자가 결정한 것으로 수익은 교회가 아닌 노래의 저작권자에게 분배됩니다.\n* 본 교회의 라이선스 취득 사실을 CCLI에서 확인할 수 있습니다.\n\n[ 소망교회 CCLI License ]\n* CCLI License #380119\n* CCLI Streaming License #12566",
       "recentVideos": [
+        {
+          "videoId": "_FGpbxRP_bg",
+          "title": "[소망교회] 마태복음 강해(25) / 마 8:23~34 / 새벽기도회 / 김경진 목사 / 20261222",
+          "publishedAt": "2026-12-21"
+        },
         {
           "videoId": "S-VaNcYa0U8",
           "title": "[소망교회] 민수기 강해(63) / 민 25:1~9 / 새벽기도회 / 추상현 목사 / 20261221",
@@ -1779,11 +1784,6 @@
           "videoId": "ULP88B6HCB0",
           "title": "[소망교회] 참회기도 / 김경진 목사 / 20261220",
           "publishedAt": "2026-12-20"
-        },
-        {
-          "videoId": "ztihq0EmQM0",
-          "title": "[소망교회] 해피 크리스마스 메들리 / 특송 / 20261220",
-          "publishedAt": "2026-12-20"
         }
       ]
     },
@@ -1792,32 +1792,32 @@
       "name": "인천방주교회",
       "channelId": "UCS1ckxOAZOAbaWPQboOwZRw",
       "subscribers": 28500,
-      "views": 7417640,
+      "views": 7421960,
       "conversionRate": 3.84,
       "rankChange": 0,
       "rankChangeViews": 0,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 0,
-      "viewsGrowth7d": 17962,
-      "conversionRateChange7d": -0.01,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2015-12-26",
-      "videoCount": 3650,
+      "videoCount": 3651,
       "description": "기독교대한감리회 인천방주교회\n\n담임 목사 : 임철\n\n주소 : 인천광역시 제물포구 화도진로 124\n\n예배 안내\n주일 1부 : 주일 오전 8시 / 본당\n주일 2부 : 주일 오전 10시 / 본당\n주일 3부 : 주일 정오 12시 / 본당\n주일 4부 : 주일 오후 2시 30분 / 본당\n* 4부 예배는 ICC 청년 예배입니다.\n\n화요중보기도회 : 화요일 오후 7시 30분 / 본당\n수요예배 : 수요일 오후 7시 30분 / 본당\n새벽예배 : 월-토요일 오전 5시 30분 / 본당\n토요기도회: 토요일 오전 11시 / 본당\n\n청년부 : 주일 오후 2시 30분 / 본당\n청소년부 : 주일 정오 12시 / 지하예배당\n초등부 : 주일 오전 10시 / 교육관3층 초등부실\n유치부 : 주일 정오 12시 / 교육관3층 유치부실\n영유아부 : 주일 정오 12시 / 교육관3층 영유아부실",
       "recentVideos": [
         {
+          "videoId": "Ym9BgdAljx8",
+          "title": "[새벽예배 | 하은민 간사] 미가 4장 6절 - 5장 1절 | 2026. 12. 22",
+          "publishedAt": "2026-12-21"
+        },
+        {
           "videoId": "fL6-hsoHjR4",
           "title": "[새벽예배 | 강신규 목사] 미가 4장 1-5절 | 2026. 12. 21",
-          "publishedAt": "2026-12-20"
+          "publishedAt": "2026-12-21"
         },
         {
           "videoId": "pmYY2odaH_g",
           "title": "[방주ICC | 김승진 목사] 첫 번째 고별: 사랑 누가복음 2장 10-11절 | 2026.12.20",
-          "publishedAt": "2026-12-20"
-        },
-        {
-          "videoId": "7FK_77KQbfs",
-          "title": "[주일예배 | 강신규 목사] \"절반에서 전부로 맞이하라\" 누가복음 2장 1-7절 | 2026. 12. 20",
           "publishedAt": "2026-12-20"
         }
       ]
@@ -1827,33 +1827,33 @@
       "name": "강남중앙교회",
       "channelId": "UCiNarmdxvjYmkpmnt8yRYsg",
       "subscribers": 28400,
-      "views": 18731791,
+      "views": 18740256,
       "conversionRate": 1.52,
       "rankChange": 0,
       "rankChangeViews": 0,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 100,
-      "viewsGrowth7d": 38272,
-      "conversionRateChange7d": 0.01,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2019-02-04",
-      "videoCount": 7704,
+      "videoCount": 7706,
       "description": "서울 송파구 석촌호수로 162에 위치한 우리 강남중앙교회는 기독교대한감리회 소속이며, 장찬영 담임목사님께서 시무하고 계신 교회입니다. '아름다운 교회, 행복한 동행'을 이루는 우리 강남중앙교회. 제자 훈련과 양육, 말씀 묵상을 통해, 한 명의 성도가 진정한 그리스도인, 소통,관계 그리고 영성의 전도자로 세워지며 살아가기를 소망하는 교회입니다.\n\n 매주 담임목사님의 설교 말씀, 설교 하이라이트 영상, 새벽QT영상, 제자 훈련 양육 영상 등을 통해 여러분들과 이 시대에 빛과 소금의 되는 그리스도의 제자가 되기를 소망해봅니다.",
       "recentVideos": [
         {
-          "videoId": "MuP7aCdqKIo",
-          "title": "믿음은 하나님 안에서 온전한 나를 찾아가는 여정 #위로 #고난 #잠실 #삼전동 #서울 #강남 #장찬영목사 #shorts #명언 #live #축복된삶 #잠언 #뜻",
-          "publishedAt": "2026-12-20"
+          "videoId": "LnnpproLoNo",
+          "title": "성탄은 발표회가 다가 아니라 | 복음이 이 땅에 왔고 복음에 대한 반응 |  #위로 #고난 #잠실 #삼전동 #서울 #강남 #장찬영목사 #shorts #명언 #live #축복된삶",
+          "publishedAt": "2026-12-21"
+        },
+        {
+          "videoId": "amaea0t5u8Y",
+          "title": "26.12.22_새벽큐티_『참된 금식, 참된 경건』_(사 58:1-8)_최원재 목사",
+          "publishedAt": "2026-12-21"
         },
         {
           "videoId": "6Fj8qXTl9TM",
           "title": "26.12.21_새벽큐티_『돋우고 돋우어 내주신 길』_(사 57:14-21)_조한민 목사",
-          "publishedAt": "2026-12-19"
-        },
-        {
-          "videoId": "VfjZ35Dz9vE",
-          "title": "26.12.20_대강절 넷째 주일 예배 _ 12월 셋째 주 교회소식 #장찬영목사  @kjmchurch ​",
-          "publishedAt": "2026-12-20"
+          "publishedAt": "2026-12-21"
         }
       ]
     },
@@ -1862,32 +1862,32 @@
       "name": "은평제일교회",
       "channelId": "UCA8etK81vjiCBn63UYABRpg",
       "subscribers": 27900,
-      "views": 6692727,
+      "views": 6693627,
       "conversionRate": 4.17,
       "rankChange": 0,
       "rankChangeViews": 0,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 0,
-      "viewsGrowth7d": 6338,
-      "conversionRateChange7d": 0.0,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2019-10-27",
-      "videoCount": 2781,
+      "videoCount": 2782,
       "description": "은평제일교회 (유튜브채널) 검색해보세요! \n\n#예배\n#새벽예배\n#주일저녁예배\n#주일예배",
       "recentVideos": [
         {
+          "videoId": "nidvw3wnqGA",
+          "title": "[새벽예배] 정의를 사랑하는 지도자 (시99:1~5) | 심하보 목사 설교 | 2026.12.22 예배",
+          "publishedAt": "2026-12-21"
+        },
+        {
           "videoId": "5Fp-GefUhTA",
           "title": "[새벽예배] 그의 이름은 임마누엘  (마1:18~23) | 원성욱 목사 설교 | 2026.12.21예배",
-          "publishedAt": "2026-12-20"
+          "publishedAt": "2026-12-21"
         },
         {
           "videoId": "Njrj89_9_n8",
           "title": "[주일오후예배] 세계적인 교회가 되기까지(행11:1~18) | 심하보 목사 설교 | 2026.12.20 예배",
-          "publishedAt": "2026-12-20"
-        },
-        {
-          "videoId": "2S4g273sXjI",
-          "title": "[주일오전예배] 성탄을 맞을 준비를 어떻게 할까 (마2:5~12) | 심하보 목사 설교 | 2026.12.20 예배",
           "publishedAt": "2026-12-20"
         }
       ]
@@ -1897,17 +1897,17 @@
       "name": "호산나교회 공식 유튜브 채널",
       "channelId": "UCjms0bjEtU_me52S5Y-su_w",
       "subscribers": 27700,
-      "views": 7444870,
+      "views": 7453433,
       "conversionRate": 3.72,
       "rankChange": 0,
       "rankChangeViews": 0,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 0,
-      "viewsGrowth7d": 26276,
-      "conversionRateChange7d": -0.01,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2016-04-09",
-      "videoCount": 5331,
+      "videoCount": 5325,
       "description": "[주일예배 시간]\n1부 : 7시\n2부 : 9시\n3부 : 11시 30분\n4부 : 14시\n\n[호산나교회 주소]\n명지 | 부산광역시 강서구 명지오션시티6로 2 (명지동)\n하단 | 부산광역시 사하구 낙동남로1405번길 26 (하단동)",
       "recentVideos": [
         {
@@ -1932,19 +1932,24 @@
       "name": "은혜와진리교회- 조용목 목사 전용채널",
       "channelId": "UCKEiqXHJlap3vKkAyaVgqsg",
       "subscribers": 27400,
-      "views": 14895677,
+      "views": 14906675,
       "conversionRate": 1.84,
       "rankChange": 0,
       "rankChangeViews": 0,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 0,
-      "viewsGrowth7d": 51953,
-      "conversionRateChange7d": -0.01,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2012-11-29",
-      "videoCount": 2189,
+      "videoCount": 2190,
       "description": null,
       "recentVideos": [
+        {
+          "videoId": "nABKqERfe0A",
+          "title": "Luke 11:33-54 Expository Sermon(Grace and Truth Church)",
+          "publishedAt": "2026-12-21"
+        },
         {
           "videoId": "RMmFBCw13zU",
           "title": "2026년 12월 21일 - 월요기도회",
@@ -1954,11 +1959,6 @@
           "videoId": "tt03c3IIEg4",
           "title": "2026년 12월 20일 주일예배 - 히브리서 5장",
           "publishedAt": "2026-12-19"
-        },
-        {
-          "videoId": "Hg8-BWWDaZQ",
-          "title": "2026년 12월 18일 금요기도회 - 시편 150편 강해",
-          "publishedAt": "2026-12-18"
         }
       ]
     },
@@ -1967,22 +1967,22 @@
       "name": "빛의자녀교회 김형민 목사",
       "channelId": "UC7lDjJEb3IZrB9tDVr2ZQ6w",
       "subscribers": 26700,
-      "views": 653197,
-      "conversionRate": 40.88,
+      "views": 652651,
+      "conversionRate": 40.91,
       "rankChange": 0,
       "rankChangeViews": 0,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 0,
-      "viewsGrowth7d": 902,
-      "conversionRateChange7d": -0.05,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2012-10-03",
       "videoCount": 104,
       "description": "빛의자녀교회(Shine Church Korea)\nwww.shinechurch.kr",
       "recentVideos": [
         {
-          "videoId": "a5zE-9ss1jY",
-          "title": "[빛의자녀교회] 2026년 12월 21일 (월) 새벽 예배 원본",
+          "videoId": "1he-oASKoNA",
+          "title": "[빛의자녀교회] 2026년 12월 22일 (화) 새벽 예배 원본",
           "publishedAt": "2026-12-20"
         },
         {
@@ -2002,15 +2002,15 @@
       "name": "양결 목사의 바이블레시피",
       "channelId": "UCKUmSKfbdohL39Ib3f9g42Q",
       "subscribers": 26100,
-      "views": 10446332,
+      "views": 10457238,
       "conversionRate": 2.5,
       "rankChange": 0,
       "rankChangeViews": 0,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 0,
-      "viewsGrowth7d": 59554,
-      "conversionRateChange7d": -0.01,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2011-05-28",
       "videoCount": 977,
       "description": "부산생명수교회 양 결 목사님의 \n강해설교 채널입니다.\n\n오직 믿음, 오직 말씀, 오직 하나님의 영광!\nSola Fide, Sola Scriptura! Soli Deo Gratia!\n신앙생활에 도움이 필요하신 분들은\n아래의 정보를 참고하시기 바랍니다.\n\n고신대학교 B.A.\n고려신학대학원 M.div.\n독립교단(ISAAC) 소속 생명수교회 담임목사\n\n전화: 051_515-9247 \n주소 : 부산광역시 금정구 중앙대로2001번길(남산동) 11",
@@ -2037,19 +2037,24 @@
       "name": "주안장로교회",
       "channelId": "UCKyWMO4rjYpDBCD7VBgSKTQ",
       "subscribers": 26000,
-      "views": 14742686,
+      "views": 14759313,
       "conversionRate": 1.76,
-      "rankChange": 1,
+      "rankChange": 0,
       "rankChangeViews": 0,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 100,
-      "viewsGrowth7d": 68657,
-      "conversionRateChange7d": -0.01,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2016-05-10",
-      "videoCount": 6655,
+      "videoCount": 6656,
       "description": "Enchristo 2026 '선교적 삶으로 복음의 빛을 비추는 교회'  주안장로교회(주승중 위임목사) 공식계정 채널입니다.\n부평성전: 인천광역시 부평구 부흥로 213 (산곡동)  전화: 032-527-1009\n주안성전:인천광역시 미추홀구 석바위로 74번길 20 (주안동) 전화:032-429-7071~5 \n송도성전: 인천광역시 연수구 하모니로 124 송도타운 602호",
       "recentVideos": [
+        {
+          "videoId": "WlAkE3b3WV8",
+          "title": "2026.12.22(화) I 새벽기도회 I 수단이 될 수 없는 하나님 I 사무엘상 4:1b-11 I 박종광 목사",
+          "publishedAt": "2026-12-21"
+        },
         {
           "videoId": "k_P46hPvcMw",
           "title": "[주일설교] 여호와의 길을 예비하라 I 이사야 40:1-5 I 주승중 목사 I 2026.12.20",
@@ -2059,11 +2064,6 @@
           "videoId": "7cnUT_Z6ICs",
           "title": "2026.12.21(월) I 새벽기도회 I 말씀이 다시 들리는 사람 I 사무엘상 3:15-4:1a I 지장규 목사",
           "publishedAt": "2026-12-20"
-        },
-        {
-          "videoId": "Xa12lhKpIa4",
-          "title": "[주일청년예배] 빈 방 있습니까? I 누가복음 2:1-7 I 김경민 목사 I 2026.12.20",
-          "publishedAt": "2026-12-20"
         }
       ]
     },
@@ -2072,19 +2072,24 @@
       "name": "필그림선교교회",
       "channelId": "UCJdG2TNRGVbBNZEzzhnv6uA",
       "subscribers": 26000,
-      "views": 6836979,
+      "views": 6842572,
       "conversionRate": 3.8,
-      "rankChange": -1,
-      "rankChangeViews": 0,
+      "rankChange": 0,
+      "rankChangeViews": -1,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 0,
-      "viewsGrowth7d": 17851,
-      "conversionRateChange7d": -0.01,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2019-08-06",
-      "videoCount": 1623,
+      "videoCount": 1624,
       "description": "예배시간\n1부 | 주일 오전 8시 20분\n2부 | 주일 오전 10시\n3부 | 주일 낮 12시\nICC 젊은이 예배 | 주일 오후 2시 30분\n금향로 예배 | 수요일 저녁 7시 30분",
       "recentVideos": [
+        {
+          "videoId": "F2UxJqQf_4k",
+          "title": "🎄 성탄절 메들리 / 기뻐하며 경배하세 / 기쁘다 구주 오셨네 / 이 땅 위에 오신 / 당신은 영광의 왕 / ICCXPMC LIVE WORSHIP 26.12.20",
+          "publishedAt": "2026-12-22"
+        },
         {
           "videoId": "gXZSZP_jI9c",
           "title": "김광운 목사 I \"우리의 두려움에 대한 하나님의 대답\"  마태복음 1장 18-25절 I ICC 젊은이예배 I 26.12.20",
@@ -2094,11 +2099,6 @@
           "videoId": "PqdYXDhuSug",
           "title": "성탄주일예배 | 이광진 목사 | 18 | 주일 3부예배 | 26.12.20",
           "publishedAt": "2026-12-20"
-        },
-        {
-          "videoId": "i-Dw4pX9_Vs",
-          "title": "어린이부 | 조재환 전도사 | 그 얘기 들어봤니? | 2026.12.20",
-          "publishedAt": "2026-12-20"
         }
       ]
     },
@@ -2106,27 +2106,27 @@
       "rank": 61,
       "name": "대구순종교회",
       "channelId": "UC07DeHgfY6GKAxTXc0PxFqQ",
-      "subscribers": 25200,
-      "views": 6916246,
-      "conversionRate": 3.64,
+      "subscribers": 25300,
+      "views": 6918321,
+      "conversionRate": 3.66,
       "rankChange": 0,
       "rankChangeViews": 0,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 0,
-      "viewsGrowth7d": 9384,
-      "conversionRateChange7d": -0.01,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2013-02-12",
-      "videoCount": 6902,
+      "videoCount": 6901,
       "description": "* 대구순종교회 실시간 방송시간표\n- 매일새벽예배 ( 05 : 20 ~ 07 : 30 )\n- 주일 1부 예배 ( 08 : 00 ~ 09 : 30 )\n- 주일 2부 예배 ( 11 : 00 ~ 12 : 40 )\n- 주일 3부 예배 ( 14 : 00 ~ 15 : 40 )\n- 주일저녁예배 ( 19 : 30 ~ 21 : 40 )\n- 수요저녁예배 ( 19 : 30 ~ 21 : 40 )\n- 금요성령집회 ( 19 : 30 ~ 21 : 40 )\n\n*대한예수교장로회 대구순종교회는 \n성경 말씀 중심의 교회로서 하나님을 섬기며, \n성령의 역사를 통하여 \n주님의 명령을 순종으로 이루어가는 교회입니다.\n\n-주소: 대구시 달서구 도원로서길 3-12\n-전화: 053-631-3387\n※교회계좌: 대구순종교회(대한예수교장로회) 063-12-007049 im뱅크(대구은행)",
       "recentVideos": [
         {
-          "videoId": "Qf2yFwGybrY",
-          "title": "2026 12  21  월요일 새벽예배 대구순종교회",
-          "publishedAt": "2026-12-20"
+          "videoId": "JxPfuSDNbRg",
+          "title": "2026 12  22  화요일 새벽예배 대구순종교회",
+          "publishedAt": "2026-12-21"
         },
         {
-          "videoId": "Uy3muVyOvRw",
+          "videoId": "Qf2yFwGybrY",
           "title": "2026 12  21  월요일 새벽예배 대구순종교회",
           "publishedAt": "2026-12-20"
         },
@@ -2142,33 +2142,33 @@
       "name": "새문안교회",
       "channelId": "UCM1lj8Gqmiw_aqTKqYNXcSQ",
       "subscribers": 25100,
-      "views": 8829365,
+      "views": 8844898,
       "conversionRate": 2.84,
       "rankChange": 0,
       "rankChangeViews": 0,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 100,
-      "viewsGrowth7d": 29946,
-      "conversionRateChange7d": 0.0,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2012-05-16",
-      "videoCount": 5148,
+      "videoCount": 5155,
       "description": "\"한국 기독교 140여년의 맥락을 지켜온 산증인, 뿌리 깊은 나무, 어머님의 마음, 맑고 시원하게 흐르는 물\"\n \n지난 140여년동안 새문안교회는 한국의 어머니 교회로서 뿌리깊은 신앙과 뜨거운 선교정신, 교회 연합의 선구적 역할, 민족역사 발전에 책임지는 교회로서 그 역할을 다해 왔습니다.\n새문안교회는 흔들리지 않는 뿌리깊은 나무, 조화와 포용력을 지닌 어머니의 마음, 맑고 시원하게 흐르는 물과 같은 역할을 해왔습니다. 그만큼 새문안교회는 한국 기독교 140여년의 역사를 지켜온 산증인이며 신앙의 표준이 되어왔습니다.\n이제 새문안교회는 한국인 모두의 교회요, 인류를 위한 하나님의 교회입니다.\n앞서 세워진 교회로서 민족과 한국교회 전체를 위해 복음의 횃불을 높이 들고 앞서 나가는 교회가 되고자 합니다.\n\n#새문안교회 #SAEMOONAN #CHURCH",
       "recentVideos": [
         {
-          "videoId": "Dk6PrnmpN8w",
-          "title": "[새문안교회 이상학목사 설교] “하나님이 세상을 이처럼 사랑하사…” (요한복음 3:16~17)",
-          "publishedAt": "2026-12-20"
+          "videoId": "6QmvsXUZ5uU",
+          "title": "오 거룩한 밤 | 4중창",
+          "publishedAt": "2026-12-22"
         },
         {
-          "videoId": "027aUZDE7CI",
-          "title": "2026년 12월 21일 (월) / 이른아침예배 / 나형빈 목사",
-          "publishedAt": "2026-12-20"
+          "videoId": "Zv5Yek1LTU8",
+          "title": "고요한 밤 | 박수진, Piano. 장윤선",
+          "publishedAt": "2026-12-22"
         },
         {
-          "videoId": "DWaKlE7jne0",
-          "title": "2026년 12월 21일 (월) / 이른아침예배 / 나형빈 목사",
-          "publishedAt": "2026-12-20"
+          "videoId": "SKkHIrvCU4g",
+          "title": "Concerto in D minor, RV 541 중 2악장 Grave | Oran. 구상길",
+          "publishedAt": "2026-12-22"
         }
       ]
     },
@@ -2177,33 +2177,33 @@
       "name": "김재헌목사 - 깊은은혜교회",
       "channelId": "UCFaiHkF3RVMFRgm4jxI9qSg",
       "subscribers": 24100,
-      "views": 6305682,
+      "views": 6307931,
       "conversionRate": 3.82,
       "rankChange": 0,
       "rankChangeViews": 0,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 0,
-      "viewsGrowth7d": 16370,
-      "conversionRateChange7d": -0.01,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2013-11-01",
-      "videoCount": 1499,
+      "videoCount": 1501,
       "description": "예수님 재림의 마지막 시대 전세계 교회 가운데 대부흥이 일어날 것입니다\n깊은은혜교회는 마지막 시대  과거부터 지금까지 한 번도 경험하지 못한 세대를 세우고 \n순결하고 정결한 신부들을 세우는 교회입니다\n\n* 교단은 대한예수교장로회 합동측 동대전제일노회 소속된 건전한 교회입니다.\n\n* 학력 : 총신대학교 신학대학원졸(M.div)\n\n* 주소:대전시 동구 성남동 19-7 2층\n  우편번호 34589\n\n*  touchojc@naver.com\n\n * 개척 : 2020년 3월 22일 \n * 설립일 : 2022년 2월 26일\n\n\n* 국내 자발적 후원계좌 \n   우체국 613976-02-072265\n   예금주 : 김재헌\n\n\n* 해외 자발적후원계좌 \n* 우체국 스위프트코드 (SWIFT CODE) : SHBKKRSEKPO\n* 은행코드 : 071\n* 우체국영문이름 (BANK NAME) : KOREA POST OFFICE\n* 은행주소 (BANK ADDRESS) : SEOUL, SOUTH KOREA\n* 우체국 613976-02-072265\n* 예금주 : KIM JAE HEON\n\n* 해외후원 : https://paypal.me/Deepgrace\n\n*  후원에 감사드립니다 \n\n* 본 영상의 모든 저작권은 ‘깊은은혜교회’에 있습니다.\n  무단으로 퍼가기, 수정, 게시를 금합니다.\n* 깊은은혜교회는 광고로 수익을  내지 않습니다. \n  영상에 나오는 광고는 유튜브 자체에서 설정해 놓았거나\n  저작권이 설정된 찬양이나 이미지를 통하여 생성된 것입니다. \n  깊은은혜교회와는 아무런 관계가  없음을 알려 드립니다.",
       "recentVideos": [
+        {
+          "videoId": "Wk4Jha-vRfc",
+          "title": "Were the Magi Really Three Why the Bible Never Says 'Three'",
+          "publishedAt": "2026-12-21"
+        },
+        {
+          "videoId": "DDeEBxMU8k0",
+          "title": "동방박사는 3명이 아니었다 성경 원문 어디에도 '세 명'이라는 숫자가 없는 이유",
+          "publishedAt": "2026-12-21"
+        },
         {
           "videoId": "BxVzR7unIgU",
           "title": "신앙의 혹독한 겨울 어떻게 보내야 하는가? ( 영혼이 메마르고 하나님이 침묵하시는 것처럼 느껴질 때 )",
           "publishedAt": "2026-12-20"
-        },
-        {
-          "videoId": "kBWGbLz_e64",
-          "title": "하나님을 깊이 경험한 신자에게 반드시 나타나는 영적인 변화",
-          "publishedAt": "2026-12-20"
-        },
-        {
-          "videoId": "1I7oQQLwPBE",
-          "title": "The Shocking Reason Myrrh Was Given as a Birth Gift to Baby Jesus",
-          "publishedAt": "2026-12-19"
         }
       ]
     },
@@ -2212,15 +2212,15 @@
       "name": "인터넷한가족교회",
       "channelId": "UCea2oJh3vd5iQ0nNWgDW1ag",
       "subscribers": 23800,
-      "views": 17645078,
+      "views": 17653262,
       "conversionRate": 1.35,
       "rankChange": 0,
       "rankChangeViews": 0,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 100,
-      "viewsGrowth7d": 67506,
-      "conversionRateChange7d": 0.0,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2015-02-22",
       "videoCount": 3707,
       "description": "인터넷한가족교회 (Internet World Family Church)\n\n생방송진행 시간\nㆍ월~금 새벽예배 : 6:00AM\nㆍ금요일 성령예배 : 8:00PM\nㆍ주일 오전예배 : 10:30 AM\nㆍ주일 오후예배 : 2:00 PM\n\n이메일 주소 : wfm@wfmtv.net\n교회주소 : 경기 수원시 권선구 권중로50번길 26-3 가림프라자 7층\n\n교회 연락처\nㆍ군사훈련 / 상담문의 전화 : 010-4879-0125 \nㆍ그리스도의 군사훈련 과정 책 문의 전화 : 010-8733-7400\n\n온라인 헌금 계좌 \nㆍ기업은행 : 353-112344-01-010 인터넷한가족교회\nㆍ손선미 선교사 지목헌금 : (농협) 351-0689-195263\n\n외화 헌금\n계좌명 : 인터넷한가족교회 Internet World Family Church\n계좌번호 : 299-910008-00638\nSWIFT CODE : KOEXKRSE\n은행영문명 : KEB Hana Bank Suwon banking center Branch\n은행영문주소 : 170 GWONGWANG-RO PALDAL-GU SUWON-SI GYUNGGI-DO KOREA\n페이팔헌금 계정 : wfm@wfmtv.net",
@@ -2247,32 +2247,32 @@
       "name": "100주년기념교회",
       "channelId": "UCSkjujMSzrh6nghHWTSvIJg",
       "subscribers": 23700,
-      "views": 8995345,
+      "views": 9002943,
       "conversionRate": 2.63,
       "rankChange": 0,
       "rankChangeViews": 0,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 0,
-      "viewsGrowth7d": 30933,
-      "conversionRateChange7d": -0.01,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2019-06-08",
-      "videoCount": 6325,
+      "videoCount": 6327,
       "description": "100주년기념교회는 한국기독교100주년기념재단 소유의 양화진외국인선교사묘원(마포)과 한국기독교순교자기념관(용인), 이 양 성지가 사유화되는 것을 막고, 한국 기독교 100년의 신앙과 정신을 잇고, 한국 기독교 200년을 향한 바른 길닦이의 사명을 다하기 위해서 창립되었습니다.",
       "recentVideos": [
         {
+          "videoId": "MZc8J9TfArE",
+          "title": "[ 찬양 | 주일 4부청년예배 | 2026.12.20 ]  온더힐 찬양팀",
+          "publishedAt": "2026-12-22"
+        },
+        {
+          "videoId": "m83LS1F8xN8",
+          "title": "[ 설교 | 새벽기도회 | 2026.12.22(화) ] 에스겔 39:1-10 | 인도 김호현",
+          "publishedAt": "2026-12-21"
+        },
+        {
           "videoId": "uSXx8OHTCyE",
           "title": "[ 설교 | 새벽기도회 | 2026.12.21(월) ] 에스겔 38:14-23 | 인도 정요셉",
-          "publishedAt": "2026-12-20"
-        },
-        {
-          "videoId": "ZR8gS-_nTIs",
-          "title": "[ 설교 | 대림절 넷째주일4부예배 | 2026.12.20 ] 〈마태복음 1:1-17 〉 \"아브라함과 다윗의 자손(Ⅱ)” ∥ 설교 정한조",
-          "publishedAt": "2026-12-20"
-        },
-        {
-          "videoId": "HdeGL9ozgpw",
-          "title": "[ 예배 | 대림절 넷째주일1부예배 | 2026.12.20 ] 〈마태복음 1:1-17 〉 \"아브라함과 다윗의 자손(Ⅱ)” ∥ 설교 정한조",
           "publishedAt": "2026-12-20"
         }
       ]
@@ -2282,15 +2282,15 @@
       "name": "경산중앙교회",
       "channelId": "UCK3Q4MGiowIcDX8Y0vPI5HQ",
       "subscribers": 23100,
-      "views": 10288083,
-      "conversionRate": 2.25,
+      "views": 10302377,
+      "conversionRate": 2.24,
       "rankChange": 0,
       "rankChangeViews": 0,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 100,
-      "viewsGrowth7d": 57952,
-      "conversionRateChange7d": 0.0,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2017-02-21",
       "videoCount": 6333,
       "description": "부흥을 꿈꾸며, 한 영혼을 제자삼아, 세상을 변혁하는, 3대가 행복한 경산중앙교회\n\n우리 경산중앙교회는 교회 저작권 라이센스에 가입했으며, \n올바르게 저작권을 준수하고 기독문화 후원하기 위해 노력하고 있습니다.\nOur Gyeongsan Jungang Presbyterian church is registered to th CCLI program, \nand is committed to abiding by copyright laws and supporting Christian culture and arts.\n\nCCLI 라이선스 안내\n경산중앙교회\nCCL License #576363\nCSPL License #132412",
@@ -2314,71 +2314,71 @@
     },
     {
       "rank": 67,
-      "name": "할렐루야교회Hallelujah Community Church",
-      "channelId": "UCjHPrYoxZnPlYohdMQYEL7A",
+      "name": "광림교회",
+      "channelId": "UCV1aWMg0Q5sXmpLiK4Rih6A",
       "subscribers": 22500,
-      "views": 10633827,
+      "views": 10638110,
       "conversionRate": 2.12,
-      "rankChange": 0,
+      "rankChange": 1,
       "rankChangeViews": 0,
-      "rankChangeConversion": 0,
+      "rankChangeConversion": 1,
       "isNew": false,
-      "subscribersGrowth7d": 0,
-      "viewsGrowth7d": 44220,
-      "conversionRateChange7d": 0.0,
-      "publishedAt": "2018-02-03",
-      "videoCount": 4858,
-      "description": "할렐루야교회(official)ㅣhttps://hcc.or.kr",
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
+      "publishedAt": "2019-02-22",
+      "videoCount": 12875,
+      "description": "기독교 대한감리회 광림교회",
       "recentVideos": [
         {
-          "videoId": "4yR3JOxSjlM",
-          "title": "[12월 21일 월요일] 매일의 묵상ㅣ하나님이 일하시는 방법ㅣ윤석우 전도사",
-          "publishedAt": "2026-12-20"
+          "videoId": "LDRdBsvXRWg",
+          "title": "출애굽기 40장 2  말씀대로 세우고 임재를 따라 걷다",
+          "publishedAt": "2026-12-21"
         },
         {
-          "videoId": "LJLwoocdaxU",
-          "title": "[2026.12.20] (다시보기)할렐루야교회 주일 4부 뉴웨이브예배",
-          "publishedAt": "2026-12-20"
+          "videoId": "t-jTUKEYiZQ",
+          "title": "광림교회 새벽기도회 2부 실시간 방송(2026.12.22)",
+          "publishedAt": "2026-12-21"
         },
         {
-          "videoId": "hrjFtESOan8",
-          "title": "디모데후서 강해 14 : 서신을 끝내며 | 김승욱 목사 | 2026.12.20",
-          "publishedAt": "2026-12-20"
+          "videoId": "lbsTG2VOwrc",
+          "title": "광림교회 새벽기도회 1부 실시간 방송(2026.12.22)",
+          "publishedAt": "2026-12-21"
         }
       ]
     },
     {
       "rank": 68,
-      "name": "광림교회",
-      "channelId": "UCV1aWMg0Q5sXmpLiK4Rih6A",
+      "name": "할렐루야교회Hallelujah Community Church",
+      "channelId": "UCjHPrYoxZnPlYohdMQYEL7A",
       "subscribers": 22500,
-      "views": 10619324,
-      "conversionRate": 2.12,
-      "rankChange": 0,
+      "views": 10639237,
+      "conversionRate": 2.11,
+      "rankChange": -1,
       "rankChangeViews": 0,
-      "rankChangeConversion": 0,
+      "rankChangeConversion": -1,
       "isNew": false,
-      "subscribersGrowth7d": 100,
-      "viewsGrowth7d": 52320,
-      "conversionRateChange7d": 0.0,
-      "publishedAt": "2019-02-22",
-      "videoCount": 12869,
-      "description": "기독교 대한감리회 광림교회",
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
+      "publishedAt": "2018-02-03",
+      "videoCount": 4862,
+      "description": "할렐루야교회(official)ㅣhttps://hcc.or.kr",
       "recentVideos": [
         {
-          "videoId": "jWfF9BRP9U4",
-          "title": "[주일예배] 빛난 별을 보고 기뻐하며 경배한 사람들 마 2:6-12 김정석 감독회장 2026.12.20",
-          "publishedAt": "2026-12-21"
+          "videoId": "vSdAzokzA28",
+          "title": "Hallelujah Worshipㅣ주일예배 찬양ㅣ2026.12.20",
+          "publishedAt": "2026-12-22"
         },
         {
-          "videoId": "oQwe0PnfY1w",
-          "title": "[주일예배말씀] 빛난 별을 보고 기뻐하며 경배한 사람들 마 2:6-12 김정석 감독회장 2026.12.20",
-          "publishedAt": "2026-12-21"
+          "videoId": "XAt29jD6PJ4",
+          "title": "New Wave Worshipㅣ주일4부예배 찬양ㅣ2026.12.20",
+          "publishedAt": "2026-12-22"
         },
         {
-          "videoId": "yn03yGqPwz4",
-          "title": "[헌금송] Rejoice 허진아 2026.12.20",
-          "publishedAt": "2026-12-20"
+          "videoId": "e7Hyu5g-BnQ",
+          "title": "[12월 22일 화요일] 매일의 묵상ㅣ그리스도 안에서 나누는 기쁨ㅣ전현규 목사",
+          "publishedAt": "2026-12-21"
         }
       ]
     },
@@ -2387,15 +2387,15 @@
       "name": "필그림교회",
       "channelId": "UC9Wx2U_xoSlqJihdyQEO2Nw",
       "subscribers": 22100,
-      "views": 5362728,
+      "views": 5365101,
       "conversionRate": 4.12,
       "rankChange": 0,
       "rankChangeViews": 0,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 0,
-      "viewsGrowth7d": 19404,
-      "conversionRateChange7d": -0.02,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2016-03-20",
       "videoCount": 2982,
       "description": "# Pilgrim Church = 필그림교회\r\r\n필그림교회는 한 지역에 건강한 교회가 세워져 하나님께 영광을 돌리고자 분립 개척을 통해 세워졌습니다.\r\n이에 필그림교회는 초대교회의 신앙을 이어 받아 주님의 몸으로서의 역할을 감당하려고 합니다.\r\n-\n\r# Pilgrim = 순례자\n\r우리 믿음의 선배들은 신앙의 여정이 순례자들의 걸음과 같다고 생각했습니다. \r\n한 번의 뜨거운 감정으로 끝나는 것이 아니라, 날마다 좁은 길을 추구하며 걸어가는 순례자들의 걸음.\r\n그 한 걸음, 한 걸음 십자가를 붙잡으며 천성을 향해 걸어가는 성도들과 목회자가 되는 것이 우리의 소망입니다.\n-\n# Information = 정보\n-\n[ 기독교대한감리회 필그림교회 ]\n담임목사 : 김형석\n주소 : 인천광역시 미추홀구 경원대로 825 필그림교회 5,6,7층\n문의: 032-227-9100\n홈페이지 : https://pilchurch.kr",
@@ -2422,33 +2422,33 @@
       "name": "낮은담교회",
       "channelId": "UCm2kV3p3f2Es2XOohDCrcnA",
       "subscribers": 21300,
-      "views": 6942917,
-      "conversionRate": 3.07,
+      "views": 6960375,
+      "conversionRate": 3.06,
       "rankChange": 0,
       "rankChangeViews": 0,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 100,
-      "viewsGrowth7d": 110232,
-      "conversionRateChange7d": -0.03,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2022-07-12",
-      "videoCount": 1591,
+      "videoCount": 1592,
       "description": "2022년 8월 7일 울산에서 새롭게 시작하는 낮은담침례교회입니다.\n낮은담침례교회는 기독교한국침례회(라이트하우스울산)에 소속된 교회입니다.\n\n사람을 섬김으로 하나님을 섬기는 교회, \n사람을 사랑함으로 하나님을 사랑하는 교회를 세워 나가길 소망합니다. \n많은 관심과 기도 부탁드립니다.\n\n\n주소 : 울산광역시 남구 돋질로 374번길 9\n후원계좌 : 농협 351-1238-5776-83 낮은담침례교회\n페이팔 : PayPal.Me/lowwallchurch\n홈페이지 : http://www.lowwall.org\n인스타그램 : https://www.instagram.com/lowwallchurch\n페이스북 : https://www.facebook.com/lowwallchurch",
       "recentVideos": [
+        {
+          "videoId": "lsGToAXiX3o",
+          "title": "김현우 전도사 낮은담교회 새벽만나 2026. 12. 22 \"가장 늦은 부탁, 가장 빠른 대답\" 누가복음 23:39-43",
+          "publishedAt": "2026-12-21"
+        },
+        {
+          "videoId": "oXPEOPtAsNM",
+          "title": "김현우 전도사 낮은담교회 새벽만나 2026. 12. 22 \"가장 늦은 부탁, 가장 빠른 대답\" 누가복음 23:39-43",
+          "publishedAt": "2026-12-21"
+        },
         {
           "videoId": "6rJ9E-fAcZE",
           "title": "서민욱 목사 낮은담교회 새벽만나 2026. 12. 21 \"자기를 구원치 않으신 왕\" 누가복음 23:32-38",
           "publishedAt": "2026-12-20"
-        },
-        {
-          "videoId": "etCn5fUbQm4",
-          "title": "김관성 목사 낮은담교회 주일예배 2026.12.20 \"드라마도 이런 드라마가 없습니다.\" 창세기 45:1-28",
-          "publishedAt": "2026-12-20"
-        },
-        {
-          "videoId": "DLOo2uK-sy4",
-          "title": "김관성 목사  낮은담교회 새벽만나   2026. 12. 18 “억지로 진 십자가” 누가복음 23:26-31",
-          "publishedAt": "2026-12-17"
         }
       ]
     },
@@ -2457,33 +2457,33 @@
       "name": "예원교회(Yewon Church)",
       "channelId": "UCoh8p0DIWKEpUufD1Fh7EOQ",
       "subscribers": 21100,
-      "views": 7005534,
-      "conversionRate": 3.01,
+      "views": 7023923,
+      "conversionRate": 3.0,
       "rankChange": 0,
       "rankChangeViews": 0,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 100,
-      "viewsGrowth7d": 91673,
-      "conversionRateChange7d": -0.03,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2012-04-15",
-      "videoCount": 2060,
+      "videoCount": 2064,
       "description": "서울시 강서구 화곡로 63길 65 예원교회\n정은주 담임목사\n\n예원교회는 다섯가지 공동체를 이루어 예수님께서 마28:19-20, 행1:8, 막16:15, 요21:15-17에서 말씀하신 지역, 민족, 세계를 살리는 시대적 미션을 실현하는 교회입니다. \n \n[Y]oung - 예원교회는 복음의 생명력으로 젋고 생동감이 넘치는 언약 공동체 입니다!\n[E]vangelism - 예원교회는 예수 그리스도의 십자가 복음만을 증거하는 전도 공동체 입니다!\n[W]orld Mission - 예원교회는 세계선교의 시대적 미션 실현에 올인하는 선교 공동체 입니다!\n[O]neness - 예원교회는 전 성도가 복음과 미션으로 하나되는 치유 공동체 입니다!\n[N]ext Generation - 예원교회는 다음 세대를 책임지는 다음세대 공동체 입니다!",
       "recentVideos": [
         {
-          "videoId": "fIIxY87Wmvc",
-          "title": "[예원교회] 새벽예배 - 하나님의 비밀을 맡은 자!(고전4:1~2) - 나혜영목사 - 2026.12.21",
-          "publishedAt": "2026-12-20"
+          "videoId": "pJXxSDmZpLo",
+          "title": "[예원교회] 새벽예배 - 두려워하지 말라 내가 너와 함께 함이라(사41:8~16) - 김영순목사 - 2026.12.22",
+          "publishedAt": "2026-12-21"
         },
         {
-          "videoId": "L3BAc5HjgiE",
-          "title": "금요기도회 찬양 (성탄 페스티발) | Light House Worship (2026.12.18) #예원교회",
-          "publishedAt": "2026-12-20"
+          "videoId": "oAGU5rLyLNk",
+          "title": "[새가족4주교육] (3과) 하나님의 자녀 된 축복을 누려요 - 나혜영 목사 2026.12.20 예원교회 새가족위원회",
+          "publishedAt": "2026-12-21"
         },
         {
-          "videoId": "ii6a6AVV3vs",
-          "title": "[예원교회] 주일전체예배 (3부) - 하나님의 비밀을 맡은 자! (고전4:1-2) - 정은주목사 - 2026.12.20.",
-          "publishedAt": "2026-12-20"
+          "videoId": "IUufDeh3R4Q",
+          "title": "주일3부 갈렙 찬양대 | 천사들의 노래가 (2026.12.20) #예원교회",
+          "publishedAt": "2026-12-21"
         }
       ]
     },
@@ -2492,31 +2492,31 @@
       "name": "Joyful Church",
       "channelId": "UC5PzG8kd8lyo7BbHFLxAbig",
       "subscribers": 20800,
-      "views": 3772154,
+      "views": 3777277,
       "conversionRate": 5.51,
       "rankChange": 0,
       "rankChangeViews": 0,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 0,
-      "viewsGrowth7d": 16938,
-      "conversionRateChange7d": -0.03,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2013-07-15",
       "videoCount": 1088,
       "description": "기쁨이있는 교회(Joyful Church) 공식 유튜브 채널입니다.\nhttp://www.joyfulchurch.or.kr/",
       "recentVideos": [
         {
-          "videoId": "RQ3PQE0P2Xg",
+          "videoId": "B0RUZVyCEjU",
           "title": "안개와 같은 하나님의 뜻이 선명해지는 시간 (붙들고 인도하심)",
-          "publishedAt": "2026-12-20"
+          "publishedAt": "2026-12-21"
         },
         {
-          "videoId": "XKfekR391Jk",
+          "videoId": "PaqXHbGlxHk",
           "title": "삶의 질서가 회복될 때 인생의 집이 제대로 세워집니다! (첫 태생의 영적 원리)",
-          "publishedAt": "2026-12-20"
+          "publishedAt": "2026-12-21"
         },
         {
-          "videoId": "FpeC8gAZpHY",
+          "videoId": "NqaelJz8EPI",
           "title": "안개와 같은 하나님의 뜻이 선명해지는 시간 (붙들고 인도하심)",
           "publishedAt": "2026-12-20"
         }
@@ -2527,33 +2527,33 @@
       "name": "대구동신교회",
       "channelId": "UCuWebi6hqVRFsvb6UmWr9Qg",
       "subscribers": 20700,
-      "views": 10743557,
+      "views": 10752917,
       "conversionRate": 1.93,
       "rankChange": 0,
       "rankChangeViews": 0,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 0,
-      "viewsGrowth7d": 64290,
-      "conversionRateChange7d": -0.01,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2016-09-11",
-      "videoCount": 5634,
+      "videoCount": 5637,
       "description": "복음으로 사람을 살리고 키우고 고치는 생명사역\n\n예수께서 모든 도시와 마을에 두루다니사 그들의 회당에서 가르치시며 천국 복음을 전파하시며 모든 병과 모든 약한 것을 고치시니라\n\n· 우리는 하나님의 영광을 위하여 21세기 지구촌에서 복음으로 사람을 살리고 키우고 고치는 생명공동체입니다.\n· 우리는 선교(전도), 예배, 교제, 교육(훈련), 봉사(사역)등 5대 분야에서 생명사역을 감당하는 사역공동체입니다.\n· 우리는 공동체로 모여 생명을 공급받고(가정) 생명을 나눠주며(사명) 소그룹으로 흩어져 생명을 공급받고(가정) 생명을 나눠주는(사명) ‘공가사(共家使) 소가사(小家使)’ 공동체입니다.",
       "recentVideos": [
         {
+          "videoId": "V4MHVg79_yI",
+          "title": "2026-12-22 (화)ㅣ대구동신교회 새벽기도회ㅣ이사야 58:1-14ㅣ김성일 목사",
+          "publishedAt": "2026-12-21"
+        },
+        {
           "videoId": "C-a9UZv0Ntg",
           "title": "2026-12-21 (월)ㅣ대구동신교회 새벽기도회ㅣ이사야 57:14-21ㅣ이범수 목사",
-          "publishedAt": "2026-12-20"
+          "publishedAt": "2026-12-21"
         },
         {
-          "videoId": "AlkJaeSZYEo",
-          "title": "2026-12- 20(주일)ㅣ대구동신교회 청년아포슬예배ㅣ작은 베들레헴에서 시작된 큰 구원 ㅣ미가 5:1-15ㅣ이재선 목사",
-          "publishedAt": "2026-12-20"
-        },
-        {
-          "videoId": "-KYGc8OkYR0",
-          "title": "2026-12-20 (주일)ㅣ대구동신교회 새벽기도회ㅣ이사야 57:1-13ㅣ박호진 목사",
-          "publishedAt": "2026-12-20"
+          "videoId": "8fvS8luGcno",
+          "title": "동신뉴스 | 2026년 12월 셋째주",
+          "publishedAt": "2026-12-21"
         }
       ]
     },
@@ -2562,15 +2562,15 @@
       "name": "안호성 목사의 설교 TV",
       "channelId": "UCewDv6NIq_4aJ8F9PdY1HDA",
       "subscribers": 20100,
-      "views": 6530872,
+      "views": 6534391,
       "conversionRate": 3.08,
       "rankChange": 0,
       "rankChangeViews": 0,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 0,
-      "viewsGrowth7d": 14393,
-      "conversionRateChange7d": 0.0,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2012-07-23",
       "videoCount": 1780,
       "description": "물맷돌울산교회",
@@ -2597,24 +2597,19 @@
       "name": "열린교회",
       "channelId": "UCpjCseYRqBXGLdOXWw8K1pg",
       "subscribers": 19900,
-      "views": 924859,
-      "conversionRate": 21.52,
+      "views": 927053,
+      "conversionRate": 21.47,
       "rankChange": 0,
       "rankChangeViews": 0,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 0,
-      "viewsGrowth7d": 6215,
-      "conversionRateChange7d": -0.14,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2014-12-02",
       "videoCount": 714,
       "description": "예배의 감격이 있는 교회 _ 삶의 감동이 있는 성도\n대한예수교장로회 열린교회\n김성진 담임목사",
       "recentVideos": [
-        {
-          "videoId": "_kqS_0jhrgQ",
-          "title": "열린교회의 생방송",
-          "publishedAt": "2026-12-19"
-        },
         {
           "videoId": "6DR4Yh6plx8",
           "title": "5. 오직 예수를 믿는 믿음으로 (롬 4:16~25) | 열린교회 | 김성진 목사",
@@ -2624,6 +2619,11 @@
           "videoId": "BO-klPLfuME",
           "title": "2026년 12월 셋째 주일 열린뉴스",
           "publishedAt": "2026-12-20"
+        },
+        {
+          "videoId": "sPgH2ExV5Bs",
+          "title": "큰 솥을 걸라 (왕하 4:38~44) | 열린교회 | 김성진 목사",
+          "publishedAt": "2026-12-19"
         }
       ]
     },
@@ -2632,19 +2632,24 @@
       "name": "공감 예수마을교회",
       "channelId": "UCE-G5xSeqM-OhxTOHH2Eg4w",
       "subscribers": 19400,
-      "views": 4705280,
+      "views": 4706748,
       "conversionRate": 4.12,
       "rankChange": 0,
       "rankChangeViews": 0,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 0,
-      "viewsGrowth7d": 10073,
-      "conversionRateChange7d": -0.01,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2011-10-06",
       "videoCount": 7819,
       "description": "기독교 대한감리회 예수마을교회(서울 중구 신당동) \n공식 유투브 채널입니다.\n주일예배(1-3부, 아동부), 새벽예배, 수요예배, 금요심야예배는 \n현장예배와 함께 온라인으로 실시간중계가 있습니다.\n\n\n주일 예배 :   1부 오전  8:30 / 2부 오전 11:00 / \n                      3부 (청년비전) 오후 2:00\n중고등부예배     오전 11:00\n아  동  부예배     오전 11:00\n유  치  부예배     오전 11:00\n\n\n새벽예배(월-금)  오전 5:30 \n수요예배              오후 7:30\n금요심야예배      오후 8:30\n\n금요별빛예배(유초등부) 오후 8:30\n\n\n서브채널 : https://www.youtube.com/channel/UCjSKie7ApwLo0VC5TaCCf1Q\n\n주소 : 서울시 중구 퇴계로88길38(신당동)  \n           지하철 신당역 2호선 3번출구,  6호선 6번출구\n전화 : 02-2237-5211",
       "recentVideos": [
+        {
+          "videoId": "fB1JGBLWODE",
+          "title": "26/12/22  새벽예배 온라인 중계",
+          "publishedAt": "2026-12-21"
+        },
         {
           "videoId": "IvjKshLhHjA",
           "title": "26/12/21  새벽예배 온라인 중계",
@@ -2654,11 +2659,6 @@
           "videoId": "HMc392h27Pc",
           "title": "26/12/20   RT바이블 비전예배",
           "publishedAt": "2026-12-20"
-        },
-        {
-          "videoId": "4V-pBvD-YG0",
-          "title": "26/12/20   RT바이블 주일2부예배",
-          "publishedAt": "2026-12-20"
         }
       ]
     },
@@ -2667,15 +2667,15 @@
       "name": "순복음대구교회",
       "channelId": "UCWc2bf2SabfFF9UelS03gTQ",
       "subscribers": 18600,
-      "views": 9148459,
+      "views": 9158741,
       "conversionRate": 2.03,
       "rankChange": 0,
       "rankChangeViews": 0,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 0,
-      "viewsGrowth7d": 40589,
-      "conversionRateChange7d": -0.01,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2016-08-20",
       "videoCount": 1551,
       "description": "순복음대구교회\n(42471) 대구광역시 남구 성당로 56-3 (대명동)\nTEL : 053-652-0800　FAX : 053-652-0556",
@@ -2701,18 +2701,18 @@
       "rank": 78,
       "name": "서울홍성교회",
       "channelId": "UCP3Ei5YNdf3iM5zYLKTkWfg",
-      "subscribers": 18100,
-      "views": 4307493,
-      "conversionRate": 4.2,
+      "subscribers": 18200,
+      "views": 4310880,
+      "conversionRate": 4.22,
       "rankChange": 0,
       "rankChangeViews": 0,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 0,
-      "viewsGrowth7d": 17120,
-      "conversionRateChange7d": -0.02,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2016-01-30",
-      "videoCount": 7729,
+      "videoCount": 7730,
       "description": "비전 및 사명 선언문\n\n주 예수 그리스도의 건강한 교회를 말씀과 성령으로 세우고\n사랑방교회와 가정의 회복을 통해서\n위대한 명령(the Great Commission)과 위대한 계명(the Great Commandment)에 헌신된\n훈련된 평신도 선교사들을 세워\n한 영혼(One Soul)을 품고 만민을 위해 중보기도하며,\n가정과 일터를 새롭게 하고 다음 세대를 하나님의 세대로 세워가고\n고아와 과부 및 사회적 약자를 책임 있게 돌보며\n민족 복음화와 열방을 제자 삼음으로 하나님의 나라를 이 땅에 이뤄간다",
       "recentVideos": [
         {
@@ -2723,7 +2723,7 @@
         {
           "videoId": "b-80WtpPAZo",
           "title": "서울홍성교회 새벽예배ㅣ새벽예배 LIVEㅣ요한계시록 12장ㅣ박재욱 목사ㅣ2026.12.21",
-          "publishedAt": "2026-12-20"
+          "publishedAt": "2026-12-21"
         },
         {
           "videoId": "SeY8lAaHuiU",
@@ -2737,21 +2737,21 @@
       "name": "안산동산교회",
       "channelId": "UCFJrKLtMEjhibI6gJav6F3g",
       "subscribers": 16600,
-      "views": 3291078,
+      "views": 3293783,
       "conversionRate": 5.04,
       "rankChange": 0,
       "rankChangeViews": 0,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 0,
-      "viewsGrowth7d": 7257,
-      "conversionRateChange7d": -0.02,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2020-02-25",
-      "videoCount": 2490,
+      "videoCount": 2491,
       "description": "\"살아 잇다 사랑 잇다 예수님으로 빛나는 사람들\"\n\n하나님을 경험하는 교회,\n세상을 축복하는 교회,\n미래를 열어가는 교회",
       "recentVideos": [
         {
-          "videoId": "runjlmsLAWg",
+          "videoId": "zW6FRtVwMY0",
           "title": "[안산동산교회] 월요중보기도회| 2026-12-21",
           "publishedAt": "2026-12-21"
         },
@@ -2772,33 +2772,33 @@
       "name": "한밭제일장로교회Hanbatjeil Church",
       "channelId": "UCCdvnLv6Pw6Kz26R_uwrcJg",
       "subscribers": 16300,
-      "views": 7621655,
+      "views": 7628775,
       "conversionRate": 2.14,
       "rankChange": 0,
       "rankChangeViews": 0,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 0,
-      "viewsGrowth7d": 24837,
-      "conversionRateChange7d": -0.01,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2012-08-05",
-      "videoCount": 10681,
+      "videoCount": 10684,
       "description": "한밭제일교회 Youtube 채널입니다.",
       "recentVideos": [
         {
-          "videoId": "ncZhgLgceys",
-          "title": "[261220] 한밭제일교회 성탄절칸타타(캐럴의 축제) 생방송",
-          "publishedAt": "2026-12-20"
+          "videoId": "tANE8ORzHb8",
+          "title": "[261222] 한밭제일교회 444 온가족 특별새벽기도회 생방송",
+          "publishedAt": "2026-12-21"
         },
         {
           "videoId": "IFl8qeAivpc",
-          "title": "[261221] 한밭제일교회 444 온가족 특별새벽기도회 생방송",
+          "title": "[261222] 한밭제일교회 444 온가족 특별새벽기도회 생방송",
           "publishedAt": "2026-12-20"
         },
         {
-          "videoId": "kuD44kpwOZI",
-          "title": "[261221] 한밭제일교회 444 온가족 특별새벽기도회 생방송",
-          "publishedAt": "2026-12-20"
+          "videoId": "vGf_BwukoLE",
+          "title": "길을 찾지 말고, 길을 만나는 것 (요한복음 14장 1-6절, 한밭제일교회 김종진 담임목사, 261222)",
+          "publishedAt": "2026-12-21"
         }
       ]
     },
@@ -2807,19 +2807,24 @@
       "name": "서울광염교회 Official Channel",
       "channelId": "UCdysNhgE7XTGuMXaBBg41bA",
       "subscribers": 16000,
-      "views": 4751861,
-      "conversionRate": 3.37,
+      "views": 4757635,
+      "conversionRate": 3.36,
       "rankChange": 0,
       "rankChangeViews": 0,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 0,
-      "viewsGrowth7d": 28138,
-      "conversionRateChange7d": -0.02,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2020-02-22",
-      "videoCount": 3210,
+      "videoCount": 3211,
       "description": "서울광염교회 공식 채널",
       "recentVideos": [
+        {
+          "videoId": "7rCTuksdE5o",
+          "title": "이석진 목사의 요한계시록 강해(13) 개봉을 기다렸어요",
+          "publishedAt": "2026-12-22"
+        },
         {
           "videoId": "jHokVZXU9j8",
           "title": "조현삼 목사의 『로마서 강해』 (7) 율법 앞에 서서",
@@ -2829,11 +2834,6 @@
           "videoId": "7KDnzVD4Ap0",
           "title": "그 길에 함께하시는 예수님 (눅 24:13~35)) | 이인수 목사 (26.12.16)",
           "publishedAt": "2026-12-20"
-        },
-        {
-          "videoId": "4BKFbzLhxMc",
-          "title": "2026 서울광염교회 교육부서 성탄발표회",
-          "publishedAt": "2026-12-19"
         }
       ]
     },
@@ -2842,33 +2842,33 @@
       "name": "거룩한빛광성교회",
       "channelId": "UCpRPXBwj33S73e3SFDD9_-Q",
       "subscribers": 15900,
-      "views": 6831845,
-      "conversionRate": 2.33,
+      "views": 6846939,
+      "conversionRate": 2.32,
       "rankChange": 0,
-      "rankChangeViews": 0,
+      "rankChangeViews": 1,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 0,
-      "viewsGrowth7d": 59544,
-      "conversionRateChange7d": -0.02,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2015-02-27",
-      "videoCount": 5576,
+      "videoCount": 5579,
       "description": "거룩한빛 광성교회 공식 유튜브입니다\n\n-\n\n본 교회는 CCLI로부터 교회 저작권 라이선스를 취득했습니다.\n\nKCCA ID no. 0020114-0027\n교회 저작권 라이선스(CCL) : #585907\n교회 스트리밍 라이선스(CSPL) : #13778\n\n-\n\n경기도 고양시 일산서구 경의로 956",
       "recentVideos": [
         {
-          "videoId": "tw4p5Zwh2yg",
-          "title": "2026.12.20 거룩한빛광성교회 주일저녁예배 꿈담성탄발표회",
-          "publishedAt": "2026-12-20"
+          "videoId": "MbYH1imbRa8",
+          "title": "2026.12.22 거룩한빛광성교회 전교인 40일 올리브특별새벽기도회 곽승현 위임목사",
+          "publishedAt": "2026-12-21"
         },
         {
-          "videoId": "TQRrBppH1TE",
-          "title": "2026.12.21 거룩한빛광성교회 전교인 40일 올리브특별새벽기도회 곽승현 위임목사",
-          "publishedAt": "2026-12-20"
+          "videoId": "VsGM0vtEvw0",
+          "title": "2026.12.22 거룩한빛광성교회 전교인 40일 올리브특별새벽기도회",
+          "publishedAt": "2026-12-21"
         },
         {
-          "videoId": "vIH_9oF3sio",
-          "title": "2026.12.21 거룩한빛광성교회 전교인 40일 올리브특별새벽기도회",
-          "publishedAt": "2026-12-20"
+          "videoId": "Z2OXrlmJBz4",
+          "title": "261222 올리브특새 40일 묵상 Day 22",
+          "publishedAt": "2026-12-21"
         }
       ]
     },
@@ -2877,19 +2877,24 @@
       "name": "새중앙교회",
       "channelId": "UC2-SL5ohy5WjcfxGnocU8aA",
       "subscribers": 15800,
-      "views": 4777972,
-      "conversionRate": 3.31,
+      "views": 4783900,
+      "conversionRate": 3.3,
       "rankChange": 0,
       "rankChangeViews": 0,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 0,
-      "viewsGrowth7d": 36199,
-      "conversionRateChange7d": -0.02,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2020-02-27",
-      "videoCount": 3595,
+      "videoCount": 3596,
       "description": "[온라인 예배 안내]\n\n주일 1부 예배 : 오전 8시\n주일 2부 예배 : 오전 10시 30분\n주일 3부 예배 : 오후 1시\n주일 4부 예배 : 오후 3시 30분\n비전(청년)예배 : 오후 3시 30분\n\n수요오전 예배 : 오전 10시\n수요저녁 예배 : 오후 7시 30분\n금요성령집회  : 오후 9시",
       "recentVideos": [
+        {
+          "videoId": "9-_q1g6ZFKM",
+          "title": "MISSION 영상QT | 2026년 12월 22일",
+          "publishedAt": "2026-12-21"
+        },
         {
           "videoId": "KxviJDri6_0",
           "title": "MISSION 영상QT | 2026년 12월 21일",
@@ -2899,11 +2904,6 @@
           "videoId": "rm-MhwCC6f4",
           "title": "[새중앙교회] 나를 구원하기 위해 이 땅에 오신 예수님_2026년 12월 20일",
           "publishedAt": "2026-12-20"
-        },
-        {
-          "videoId": "CntiGAiRqmw",
-          "title": "MISSION 영상QT | 2026년 12월 20일",
-          "publishedAt": "2026-12-19"
         }
       ]
     },
@@ -2912,32 +2912,32 @@
       "name": "수원삼일교회",
       "channelId": "UC9Rzd-bAdxTcDNOmgeOBCTg",
       "subscribers": 15400,
-      "views": 101809,
-      "conversionRate": 151.26,
+      "views": 102244,
+      "conversionRate": 150.62,
       "rankChange": 0,
       "rankChangeViews": 0,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 0,
-      "viewsGrowth7d": 2117,
-      "conversionRateChange7d": -3.22,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2012-06-30",
-      "videoCount": 642,
+      "videoCount": 643,
       "description": null,
       "recentVideos": [
         {
+          "videoId": "5R5UABFo9VI",
+          "title": "수원삼일교회ㅣ2026.12.22 | 새벽기도회 | 연승철 담임목사",
+          "publishedAt": "2026-12-21"
+        },
+        {
           "videoId": "tQuSRQflJXk",
           "title": "수원삼일교회ㅣ2026.12.21 | 새벽기도회 | 신다윗 전도사",
-          "publishedAt": "2026-12-20"
+          "publishedAt": "2026-12-21"
         },
         {
           "videoId": "tOtftFjmnuQ",
           "title": "수원삼일교회ㅣ2026.12.20 | 주일4부 예배 | 김수현 목사",
-          "publishedAt": "2026-12-20"
-        },
-        {
-          "videoId": "rQmeTXkNPNc",
-          "title": "수원삼일교회ㅣ2026.12.20 | 주일3부 예배 | 연승철 담임목사",
           "publishedAt": "2026-12-20"
         }
       ]
@@ -2947,33 +2947,33 @@
       "name": "중앙성결교회",
       "channelId": "UCx1JYOy9Y4MujQyy5qwZKtw",
       "subscribers": 14900,
-      "views": 6597558,
+      "views": 6599776,
       "conversionRate": 2.26,
       "rankChange": 0,
       "rankChangeViews": 0,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 100,
-      "viewsGrowth7d": 16613,
-      "conversionRateChange7d": 0.01,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2010-02-06",
-      "videoCount": 11236,
+      "videoCount": 11238,
       "description": "기독교 대한성결교회  중앙성결교회 유튜브 채널 입니다.\n\n한기채 목사님을 비롯한 목사님들의 예배때의 말씀과\n찬양, 중앙교회 행사에 대한 영상을 시청하실수 있습니다",
       "recentVideos": [
         {
-          "videoId": "qlN2UkPfvCg",
-          "title": "[중앙성결교회] 2026년 12월 21일 온라인 새벽기도회 I 허태일 목사",
-          "publishedAt": "2026-12-20"
+          "videoId": "5qbUcO8WBCc",
+          "title": "[중앙성결교회] 쇼츠 메시지 #shorts  I 세상에 영향력을 미치는 사람이 전해야 할 소식 I 한기채 목사",
+          "publishedAt": "2026-12-22"
         },
         {
-          "videoId": "2UwzbCWWtX4",
-          "title": "[중앙성결교회] 2026 꿈의 정원 발표회 \"세상을 바꾸는 작은 빛'",
-          "publishedAt": "2026-12-20"
+          "videoId": "ksSCBKSsRS8",
+          "title": "[중앙성결교회] 2026년 12월 23일 온라인 새벽기도회 I 허태일 목사",
+          "publishedAt": "2026-12-22"
         },
         {
-          "videoId": "4T5YrF_hc8k",
-          "title": "[중앙성결교회] \"영광의 왕이 오신다\" 한기채 목사 - 2026년 12월 13일 주일예배",
-          "publishedAt": "2026-12-20"
+          "videoId": "Iev73onHbOg",
+          "title": "[중앙성결교회] 2026년 12월 22일 온라인 새벽기도회 I 신광섭 목사",
+          "publishedAt": "2026-12-21"
         }
       ]
     },
@@ -2982,102 +2982,102 @@
       "name": "기쁨의교회",
       "channelId": "UCDrtkGynzAMwdryP_pA1xNA",
       "subscribers": 14600,
-      "views": 11684192,
-      "conversionRate": 1.25,
-      "rankChange": 1,
-      "rankChangeViews": 1,
+      "views": 11734149,
+      "conversionRate": 1.24,
+      "rankChange": 0,
+      "rankChangeViews": 0,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 200,
-      "viewsGrowth7d": 236393,
-      "conversionRateChange7d": -0.01,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2008-11-26",
-      "videoCount": 4518,
+      "videoCount": 4521,
       "description": null,
       "recentVideos": [
         {
+          "videoId": "_JbfjrZ2Z3I",
+          "title": "[용인기쁨의교회] 2026년 12월 22일 새벽예배/정희준 전도사/누가복음 1장 39-45절/가장 복 있는 인생을 살라",
+          "publishedAt": "2026-12-20"
+        },
+        {
           "videoId": "X3hk9w8ZlU0",
           "title": "[용인기쁨의교회] 2026년 12월21일 새벽예배/이현미 전도사/누가복음 1장 34절~38절/부르시고 이루시는 하나님을 믿으라",
-          "publishedAt": "2026-12-20"
+          "publishedAt": "2026-12-21"
         },
         {
-          "videoId": "_JbfjrZ2Z3I",
-          "title": "[용인기쁨의교회] 2026년 12월 20일 성탄행사",
-          "publishedAt": "2026-12-20"
-        },
-        {
-          "videoId": "k0DmyF3X4sg",
-          "title": "[용인기쁨의교회] 2026년 12월 20일/주일예배 2부/ 손인규 목사/마태복음 2장 1-12절/기뻐하고 기뻐하라",
-          "publishedAt": "2026-12-20"
+          "videoId": "_gbYtaWNVy8",
+          "title": "2026년 12월 20일 용인 기쁨의교회 주일예배찬양(기쁘다 구주 오셨네,참 반가운 성도여,그 어린 주 예수,그가 오신 이유)",
+          "publishedAt": "2026-12-21"
         }
       ]
     },
     {
       "rank": 87,
-      "name": "하늘비전교회",
-      "channelId": "UCutZ0BY-hJHq6bKV2a6SuqQ",
+      "name": "높은뜻푸른교회",
+      "channelId": "UCaQGk2guxAG3VxsNbv77w2Q",
       "subscribers": 14500,
-      "views": 7990956,
-      "conversionRate": 1.81,
+      "views": 2452200,
+      "conversionRate": 5.91,
       "rankChange": 1,
       "rankChangeViews": 0,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 0,
-      "viewsGrowth7d": 18249,
-      "conversionRateChange7d": -0.01,
-      "publishedAt": "2016-01-09",
-      "videoCount": 9924,
-      "description": "[하늘비전교회]\n주소 : 서울특별시 송파구 백제고분로 12길 30 (잠실동 302-5)\nTEL: 02.414.2311~9\n담임목사: 장충만 | 원담목사: 오영택 | 원로목사: 오관석\n\n[하늘비전교회 예배 안내]\n   - 주일1부 오전 7시\n   - 주일2부 오전 10시 - 전통적 예배 형식 \"거룩의 예배\"\n   - 주일3부 오후 12시 - 현대적 예배 형식 \"축제의 예배\" / 전세대 통합예배\n \n이 외에도\n   - 월 - 금 오전 5시 15분 - 새벽기도회\n   - 월, 화, 목 오후 8시 - 저녁기도회\n   - 수요일 오후 8시  -  수요 찬양예배\n   - 금요일 오후 8시  - 금요철야예배 \n   - 교회학교 (영아팀, 유치팀, 유년팀, 초등팀, 청소년팀) 예배가 주일 오전 10시에 있으며\n   - 장애인을 위한 \"행복한 예배\"가 매주 주일 오전 10시\n   - 외국인을 위한 \"영어예배\"(English Worship Service)가 주일 오전 10시에 있습니다. \n\n예배 헌금은 현장에서 드리시거나 온라인 계좌로 입금하시면 됩니다.\n입금계좌 : 국민은행 644837-04-000576\n입금자명 : 이름 + 헌금 내용 (예시 : 김요한B 감사)\n\n하늘비전교회 홈페이지\nhttp://www.hvbc.kr/",
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
+      "publishedAt": "2019-12-12",
+      "videoCount": 3545,
+      "description": "하나님이 주인되시는 교회, 높은뜻푸른교회 유튜브 공식채널 입니다.",
       "recentVideos": [
         {
-          "videoId": "V3KTi3f54II",
-          "title": "[26/12/21] 하늘비전교회 새벽예배 - 주 안에 거하라(요일 2:18-27) 장충만 담임 목사",
-          "publishedAt": "2026-12-20"
+          "videoId": "OQqFzneZD0U",
+          "title": "2026 청년부 연말 특별새벽기도회 3일차",
+          "publishedAt": "2026-12-21"
         },
         {
-          "videoId": "ZIyKZ9aEap8",
-          "title": "[26/12/20] 하늘비전교회 주일 3부예배 x 성탄창작연극",
-          "publishedAt": "2026-12-20"
+          "videoId": "EeE2OtPOKp4",
+          "title": "2026년 12월 22일 화요일 하세나하시조",
+          "publishedAt": "2026-12-21"
         },
         {
-          "videoId": "EJKPQEoxYCE",
-          "title": "[26/12/20] 하늘비전교회 주일 2부예배 - 기쁘다! 구주! 오셨네!(눅 2:8-14) 장충만 담임목사",
+          "videoId": "ibpHNXdSsQw",
+          "title": "2026년 12월 21일 월요일 하세나하시조",
           "publishedAt": "2026-12-20"
         }
       ]
     },
     {
       "rank": 88,
-      "name": "높은뜻푸른교회",
-      "channelId": "UCaQGk2guxAG3VxsNbv77w2Q",
+      "name": "하늘비전교회",
+      "channelId": "UCutZ0BY-hJHq6bKV2a6SuqQ",
       "subscribers": 14500,
-      "views": 2447793,
-      "conversionRate": 5.92,
-      "rankChange": -2,
+      "views": 7993836,
+      "conversionRate": 1.81,
+      "rankChange": -1,
       "rankChangeViews": 0,
-      "rankChangeConversion": 0,
+      "rankChangeConversion": -1,
       "isNew": false,
-      "subscribersGrowth7d": 0,
-      "viewsGrowth7d": 12594,
-      "conversionRateChange7d": -0.03,
-      "publishedAt": "2019-12-12",
-      "videoCount": 3544,
-      "description": "하나님이 주인되시는 교회, 높은뜻푸른교회 유튜브 공식채널 입니다.",
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
+      "publishedAt": "2016-01-09",
+      "videoCount": 9926,
+      "description": "[하늘비전교회]\n주소 : 서울특별시 송파구 백제고분로 12길 30 (잠실동 302-5)\nTEL: 02.414.2311~9\n담임목사: 장충만 | 원담목사: 오영택 | 원로목사: 오관석\n\n[하늘비전교회 예배 안내]\n   - 주일1부 오전 7시\n   - 주일2부 오전 10시 - 전통적 예배 형식 \"거룩의 예배\"\n   - 주일3부 오후 12시 - 현대적 예배 형식 \"축제의 예배\" / 전세대 통합예배\n \n이 외에도\n   - 월 - 금 오전 5시 15분 - 새벽기도회\n   - 월, 화, 목 오후 8시 - 저녁기도회\n   - 수요일 오후 8시  -  수요 찬양예배\n   - 금요일 오후 8시  - 금요철야예배 \n   - 교회학교 (영아팀, 유치팀, 유년팀, 초등팀, 청소년팀) 예배가 주일 오전 10시에 있으며\n   - 장애인을 위한 \"행복한 예배\"가 매주 주일 오전 10시\n   - 외국인을 위한 \"영어예배\"(English Worship Service)가 주일 오전 10시에 있습니다. \n\n예배 헌금은 현장에서 드리시거나 온라인 계좌로 입금하시면 됩니다.\n입금계좌 : 국민은행 644837-04-000576\n입금자명 : 이름 + 헌금 내용 (예시 : 김요한B 감사)\n\n하늘비전교회 홈페이지\nhttp://www.hvbc.kr/",
       "recentVideos": [
         {
-          "videoId": "QMIOCQN-zZQ",
-          "title": "2026 청년부 연말 특별새벽기도회 2일차",
-          "publishedAt": "2026-12-20"
+          "videoId": "t_cEvtMK2DM",
+          "title": "[26/12/22] 하늘비전교회 새벽예배 - 지금은 하나님의 자녀라(요일 2:28-3:10) 장충만 담임 목사",
+          "publishedAt": "2026-12-21"
         },
         {
-          "videoId": "ibpHNXdSsQw",
-          "title": "2026년 12월 21일 월요일 하세나하시조",
-          "publishedAt": "2026-12-20"
+          "videoId": "V3KTi3f54II",
+          "title": "[26/12/21] 하늘비전교회 새벽예배 - 주 안에 거하라(요일 2:18-27) 장충만 담임 목사",
+          "publishedAt": "2026-12-21"
         },
         {
-          "videoId": "-c0GHmLLq1c",
-          "title": "자유케 하는 멍에 | 김동호 목사",
+          "videoId": "ZIyKZ9aEap8",
+          "title": "[26/12/20] 하늘비전교회 주일 3부예배 x 성탄창작연극",
           "publishedAt": "2026-12-20"
         }
       ]
@@ -3087,15 +3087,15 @@
       "name": "DREAMCHURCH",
       "channelId": "UCm5j0XT6NKD8-GHSDhrWOQw",
       "subscribers": 14400,
-      "views": 4662503,
+      "views": 4663389,
       "conversionRate": 3.09,
       "rankChange": 0,
       "rankChangeViews": 0,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 0,
-      "viewsGrowth7d": 4275,
-      "conversionRateChange7d": 0.0,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2013-12-30",
       "videoCount": 2670,
       "description": "꿈이 생기고 꿈이 이루어지는 교회",
@@ -3122,15 +3122,15 @@
       "name": "남포교회",
       "channelId": "UCMTIup8Qw7JmPbPwUnb32sw",
       "subscribers": 14400,
-      "views": 3383314,
-      "conversionRate": 4.26,
+      "views": 3384903,
+      "conversionRate": 4.25,
       "rankChange": 0,
       "rankChangeViews": 0,
-      "rankChangeConversion": 0,
+      "rankChangeConversion": -1,
       "isNew": false,
-      "subscribersGrowth7d": 0,
-      "viewsGrowth7d": 8750,
-      "conversionRateChange7d": -0.01,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2019-12-04",
       "videoCount": 3677,
       "description": "남포교회 설교 영상의 저작권은 설교자와 남포교회에 있습니다. \n\n영상을 사용하실 때에는 사전에 교회의 허락을 받으셔야 하며, 출처(남포교회)를 밝히고 원본 그대로(영상, 썸네일, 제목 등) 사용하여 주시기 바랍니다.\n\n또한, 이 영상을 영리적 목적으로 사용하거나 임의로 편집 또는 수정하는 행위는 저작권 위반임을 알립니다.",
@@ -3157,33 +3157,33 @@
       "name": "오메가교회 OMEGA CHURCH",
       "channelId": "UC0Fyj1tRNBDoS5oIcDyOYBg",
       "subscribers": 14300,
-      "views": 2390995,
+      "views": 2392780,
       "conversionRate": 5.98,
       "rankChange": 0,
       "rankChangeViews": 0,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 0,
-      "viewsGrowth7d": 13299,
-      "conversionRateChange7d": -0.03,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2011-09-07",
-      "videoCount": 2105,
+      "videoCount": 2108,
       "description": "오메가교회는 대한예수교장로회 통합측교단에 캠퍼스 복음화를 향한 전략적인 교회입니다.\n\n오메가교회는 '하나님은 모든 사람이 구원을 받으며 진리를 아는데 이르기를 원하신다.'(딤전 2:4)는 말씀에 헌신된\n황성은 목사와 동역자들에 의해 설립된 교회입니다.\n\n우리는 특별히 청년들과 젊은이들이 오직 예수그리스도 한분만을 향하여 불타오르길 소원하고 있습니다.",
       "recentVideos": [
         {
-          "videoId": "WVNCWZqqliA",
-          "title": "주일 3부(젊은이예배) | Passion 27. 리얼 크리스천, 그리스도에 속한 사람! | 사도행전 11:19-30 | 황성은 목사 | 26.12.20",
-          "publishedAt": "2026-12-20"
+          "videoId": "38aucKdu26o",
+          "title": "[새벽예배] 민수기 16장 | 권원주 목사 | 12월 22일 | 오메가교회",
+          "publishedAt": "2026-12-21"
         },
         {
-          "videoId": "N4R94iCcNb0",
-          "title": "주일 2부 | Passion 27. 리얼 크리스천, 그리스도에 속한 사람! | 사도행전 11:19-30 | 황성은 목사 | 26.12.20",
-          "publishedAt": "2026-12-20"
+          "videoId": "fly0zOUgPn0",
+          "title": "리얼 크리스천, 나의 신념보다 앞선 하나님의 말씀",
+          "publishedAt": "2026-12-21"
         },
         {
-          "videoId": "j5bsGNWSh5A",
-          "title": "온세대금요성령집회 | 황성은 담임목사 | 26.12.18",
-          "publishedAt": "2026-12-18"
+          "videoId": "Ly8_MoTv45I",
+          "title": "[새벽예배] 민수기 15장 | 김동녘 목사 | 12월 21일 | 오메가교회",
+          "publishedAt": "2026-12-21"
         }
       ]
     },
@@ -3192,33 +3192,33 @@
       "name": "오병이어TV",
       "channelId": "UCyvVAfga39e9YYaRYdSxuhA",
       "subscribers": 14300,
-      "views": 8672792,
+      "views": 8679084,
       "conversionRate": 1.65,
       "rankChange": 0,
       "rankChangeViews": 0,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 0,
-      "viewsGrowth7d": 39293,
-      "conversionRateChange7d": -0.01,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2014-02-23",
-      "videoCount": 8606,
+      "videoCount": 8607,
       "description": "사람을 살리고 행복한 오병이어교회 TV채널입니다.\n오병이어교회는 소하성전(경기도 광명시 소하로 144)과 광명성전(광명로887번길 22) 나누어져 있습니다.\n이 채널로 하나님께 많은 영광 올려드리길 기도드립니다.\n감사합니다.",
       "recentVideos": [
         {
-          "videoId": "j8yMP3Kmkpg",
+          "videoId": "7wAAgzeiUz0",
           "title": "오병이어교회  새벽기도회 실시간",
+          "publishedAt": "2026-12-21"
+        },
+        {
+          "videoId": "j8yMP3Kmkpg",
+          "title": "오병이어교회 새벽기도회/잠언 25장",
           "publishedAt": "2026-12-20"
         },
         {
           "videoId": "l5tJP7cc28A",
           "title": "오병이어교회 새벽기도회/잠언 24장",
-          "publishedAt": "2026-12-20"
-        },
-        {
-          "videoId": "wOuVFL_MHYc",
-          "title": "오병이어교회 주일예배 설교/죄에서 구원할 자",
-          "publishedAt": "2026-12-20"
+          "publishedAt": "2026-12-21"
         }
       ]
     },
@@ -3227,19 +3227,24 @@
       "name": "주님의교회PCL",
       "channelId": "UCrXxb9SuKW0SnV9QEuOuIpA",
       "subscribers": 14100,
-      "views": 3637147,
-      "conversionRate": 3.88,
+      "views": 3639971,
+      "conversionRate": 3.87,
       "rankChange": 0,
       "rankChangeViews": 0,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 100,
-      "viewsGrowth7d": 12913,
-      "conversionRateChange7d": 0.02,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2019-01-16",
       "videoCount": 3670,
       "description": "[주님이 주인 되시는 교회]\n\n잠실에 있는 주님의교회 공식 채널입니다. \n1988년 주님의 뜻으로 창립된 후 선교와 구제를 교회 창립정신의 근간으로 삼으며, 무기명헌금, 담임목사와 시무장로의 임기제를 시행하고, 예산의 50% 이상을 대외 경비로 사용하는 등 교회의 본질을 생각하는 교회가 되기 위해 노력해왔습니다.  \n\n주님의교회 유아숲\nhttps://www.youtube.com/channel/UCPLvIqEE9RMSqx7iXQkvgUQ\n\n주님의교회 유소년숲\nhttps://www.youtube.com/channel/UC5ufUG34WqPPuFpG-TYXrzA\n\n주님의교회 청소년숲\nhttps://www.youtube.com/channel/UCE8UUrzQcOU6o9AjBeJzb4Q\n\n주님의교회 청년숲\nhttps://www.youtube.com/channel/UClGGONwHXt_zzx0IQhBg98A\n\nPCL English Ministry\nhttps://www.youtube.com/user/pclenglish\n\n▷찬양 라이선스 관련 안내◁\n\n⦿ 주님의교회는 CCLI(기독교 저작권 라이선싱 인터네셔널)로부터 교회 저작권 라이선스와 스트리밍 라이선스를 취득하였습니다.\n⦿ 주님의교회는 CCLI 교회 저작권 라이선스 및 스트리밍 라이선스 규정에 따라 비영리 예배 목적으로 이용합니다.\n⦿ 영상에 광고가 재생될 경우, 찬양의 저작권자가 수익활동을 정한 것임으로 해당 광고 수익은 찬양 저작권자가 취득합니다.\n\n-주님의교회 CCLI 라이선스번호-\nCCLI License #614294 \n\n이곳을 방문하시는 모든 분들께 하나님의 평화가 함께 하시기를 기도합니다. \n\n주님의교회 미디어관리위원회\n\n[영상 시청에 어려움이 있는 분들께서는 담당자(pcl19880626@gmail.com)에게 연락을 부탁드립니다]\n\n[영상 업로드 정보]\nㅇ주일예배 : 당일 편집 및 업로드\nㅇ수요예배 : 익일 편집 및 업로드\nㅇ특별영상 : 익일 편집 및 업로드",
       "recentVideos": [
+        {
+          "videoId": "IOdDuYxomC0",
+          "title": "2026년 12월 22일 새벽예배",
+          "publishedAt": "2026-12-21"
+        },
         {
           "videoId": "nsmCc-I6KbQ",
           "title": "2026년 12월 21일 새벽예배",
@@ -3249,11 +3254,6 @@
           "videoId": "etiP0OwtYXU",
           "title": "2026년 12월 20일 주님의교회 성탄가족예배",
           "publishedAt": "2026-12-20"
-        },
-        {
-          "videoId": "v1wST5A35_E",
-          "title": "파워풀한 복음의 능력 - 김화수 담임목사 [2026년 12월 20일 주일예배]",
-          "publishedAt": "2026-12-20"
         }
       ]
     },
@@ -3262,32 +3262,32 @@
       "name": "새로남교회",
       "channelId": "UCiTVak4zXwou9IDXacjFl7w",
       "subscribers": 14000,
-      "views": 8785056,
+      "views": 8793101,
       "conversionRate": 1.59,
       "rankChange": 0,
       "rankChangeViews": 0,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 0,
-      "viewsGrowth7d": 98872,
-      "conversionRateChange7d": -0.02,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2010-08-22",
-      "videoCount": 7190,
+      "videoCount": 7192,
       "description": "새로남교회는 평신도를 깨우는 제자훈련의 목회철학과 차세대 교회교육을 통한 대전과 중부권 복음화의 비전을 하나님의 은총속에 실천하고 있는 사랑과 믿음의 공동체입니다.",
       "recentVideos": [
         {
+          "videoId": "MEKdsYd43Wc",
+          "title": "26.12.22 (화) 온전한 100%를 향해!ㅣ출애굽기 4:18-26ㅣ양혁승 목사 [부산 동부교회 담임]",
+          "publishedAt": "2026-12-21"
+        },
+        {
+          "videoId": "xPQkPluYSi0",
+          "title": "26.12.22 (화) 온전한 100%를 향해!ㅣ출애굽기 4:18-26ㅣ양혁승 목사 [부산 동부교회 담임]",
+          "publishedAt": "2026-12-21"
+        },
+        {
           "videoId": "VTucIl_Leog",
-          "title": "20261220 18 주일저녁 성탄발표",
-          "publishedAt": "2026-12-21"
-        },
-        {
-          "videoId": "feRW6UFf6Ds",
-          "title": "26.12.20 주일저녁ㅣ새로남에 심겨진 트리ㅣ시편 92:12~15ㅣ최남수 목사 [새로남교회]",
-          "publishedAt": "2026-12-21"
-        },
-        {
-          "videoId": "WP8mCze8R4M",
-          "title": "주일학교 성탄축하발표회ㅣ브릿싱 워십(소년부 찬양팀)ㅣ26.12.20(주)",
+          "title": "2026 성탄축하발표회 l 성탄의 별이 빛나는 밤에ㅣ26.12.20(주)",
           "publishedAt": "2026-12-21"
         }
       ]
@@ -3297,17 +3297,17 @@
       "name": "임마누엘교회 Immanuel Church",
       "channelId": "UCfvFcOYIQSVyL8Hl16V0uCQ",
       "subscribers": 14000,
-      "views": 7968958,
+      "views": 7973036,
       "conversionRate": 1.76,
       "rankChange": 0,
       "rankChangeViews": 0,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 0,
-      "viewsGrowth7d": 16899,
-      "conversionRateChange7d": 0.0,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2018-01-28",
-      "videoCount": 4606,
+      "videoCount": 4607,
       "description": "임마누엘교회",
       "recentVideos": [
         {
@@ -3318,7 +3318,7 @@
         {
           "videoId": "-KEGe8XmV0o",
           "title": "2026. 12. 21. (월) 새벽기도",
-          "publishedAt": "2026-12-20"
+          "publishedAt": "2026-12-21"
         },
         {
           "videoId": "ZnU_W13npI0",
@@ -3329,71 +3329,71 @@
     },
     {
       "rank": 96,
-      "name": "더사랑의교회",
-      "channelId": "UCEW0ELXuAt7gVCJSCkYl2Iw",
-      "subscribers": 13900,
-      "views": 7836411,
-      "conversionRate": 1.77,
-      "rankChange": 0,
+      "name": "남서울교회",
+      "channelId": "UCf6aFty8iRRUz1eirg2w00g",
+      "subscribers": 14000,
+      "views": 4120077,
+      "conversionRate": 3.4,
+      "rankChange": 1,
       "rankChangeViews": 0,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 0,
-      "viewsGrowth7d": 42731,
-      "conversionRateChange7d": -0.01,
-      "publishedAt": "2017-05-22",
-      "videoCount": 9021,
-      "description": "수원 광교에 위치한 대한예수교장로회(합동) 더사랑의교회 입니다.",
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
+      "publishedAt": "2019-01-31",
+      "videoCount": 4829,
+      "description": "서초구 반포동에 위치한 남서울교회의 유튜브 채널",
       "recentVideos": [
         {
-          "videoId": "90670PG4Klk",
-          "title": "[더사랑의교회] 공동체 성경읽기(26/12/21)",
+          "videoId": "m4gE2Ol3C8s",
+          "title": "[LIVE] 남서울교회 새벽기도회 (2026.12.23)",
+          "publishedAt": "2026-12-21"
+        },
+        {
+          "videoId": "DQpDWCHbGG4",
+          "title": "[새벽기도회/다시보기] 참된 금식, 참된 경건 / 이사야 58:1-14",
           "publishedAt": "2026-12-20"
         },
         {
-          "videoId": "pl7cWfFV_30",
-          "title": "| 더사랑의교회 | 새벽예배 | 정광식 목사 (26/12/21) | 누가복음 2:1-7",
-          "publishedAt": "2026-12-20"
-        },
-        {
-          "videoId": "COzAUzEUyFs",
-          "title": "| 더사랑의교회 | 성탄축하의밤 실황 | 26.12.20 |",
-          "publishedAt": "2026-12-20"
+          "videoId": "DjrO-tO0mw0",
+          "title": "[새벽기도회/다시보기] 돋우고 돋우어 내주신 길 / 이사야 57:14-21",
+          "publishedAt": "2026-12-21"
         }
       ]
     },
     {
       "rank": 97,
-      "name": "남서울교회",
-      "channelId": "UCf6aFty8iRRUz1eirg2w00g",
+      "name": "더사랑의교회",
+      "channelId": "UCEW0ELXuAt7gVCJSCkYl2Iw",
       "subscribers": 13900,
-      "views": 4117616,
-      "conversionRate": 3.38,
-      "rankChange": 0,
+      "views": 7848063,
+      "conversionRate": 1.77,
+      "rankChange": -1,
       "rankChangeViews": 0,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 0,
-      "viewsGrowth7d": 26619,
-      "conversionRateChange7d": -0.02,
-      "publishedAt": "2019-01-31",
-      "videoCount": 4827,
-      "description": "서초구 반포동에 위치한 남서울교회의 유튜브 채널",
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
+      "publishedAt": "2017-05-22",
+      "videoCount": 9026,
+      "description": "수원 광교에 위치한 대한예수교장로회(합동) 더사랑의교회 입니다.",
       "recentVideos": [
         {
-          "videoId": "G8r6LvKZu50",
-          "title": "[주일 낮 예배/말씀선포] 고작, 기꺼이, 심지어 / 누가복음 2:4-12",
-          "publishedAt": "2026-12-20"
+          "videoId": "aJg6V05lUQg",
+          "title": "| 더사랑의교회 | 기쁨 찬양대 | 영광을 높이 계신 주께 | 26/12/20 |",
+          "publishedAt": "2026-12-22"
         },
         {
-          "videoId": "-0-kaPOi_Bw",
-          "title": "[주일 저녁 예배/말씀선포] 예수님 생일 축하드려요 / 히브리서 2:14-15",
-          "publishedAt": "2026-12-20"
+          "videoId": "b32cz0NU8L4",
+          "title": "| 더사랑의교회 | 임마누엘 찬양대 | 크고 놀라운 평화가  | 26/12/20 |",
+          "publishedAt": "2026-12-22"
         },
         {
-          "videoId": "DQpDWCHbGG4",
-          "title": "[LIVE] 남서울교회 새벽기도회 (2026.12.22)",
-          "publishedAt": "2026-12-20"
+          "videoId": "Z2l5_qzmFAA",
+          "title": "| 더사랑의교회 | 할렐루야찬양대 | 사랑이 예 오셨네 | 26/12/20 |",
+          "publishedAt": "2026-12-22"
         }
       ]
     },
@@ -3402,19 +3402,24 @@
       "name": "세종꿈의교회",
       "channelId": "UC9QCApw5sHlKY3e5B7RSkXw",
       "subscribers": 13700,
-      "views": 7565313,
-      "conversionRate": 1.81,
+      "views": 7482558,
+      "conversionRate": 1.83,
       "rankChange": 0,
       "rankChangeViews": 0,
-      "rankChangeConversion": 0,
+      "rankChangeConversion": 1,
       "isNew": false,
-      "subscribersGrowth7d": 0,
-      "viewsGrowth7d": 37416,
-      "conversionRateChange7d": -0.01,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2017-04-18",
-      "videoCount": 5135,
+      "videoCount": 5086,
       "description": "1896년 설립된 꿈의교회는 공주꿈의교회, 대전꿈의교회, 세종꿈의교회, 글로리채플, 글로벌꿈의교회, 새로운꿈의교회 에서 1만 2천여명의 성도들이 하나의 비전과 사명으로 지역을 넘어 함께 예배하는 멀티교회입니다. \"하나님이 꿈꾸시던 바로 그 교회\", \"성도들이 꿈꾸는 바로 그 교회\", \"시민들이 기대하던 바로 그 교회\"가 되기를 소망하며 열방에 거룩한 복음의 영향력을 끼치는 건강한 교회를 꿈꾸며 나아가는 교회입니다.\n\n홈페이지 : www.sjcod.co.kr\n주소 : 세종특별자치시 노을3로 70번지(한솔동 영마트 옆) \n전화번호 : 044-715-7755(7766)\n담임목사 : 안희묵\n\n장년 예배\n주일 1부 8시 / 1F 드림채플\n주일 2부 9:30 / 3F 본당\n주일 3부 11:30 / 3F 본당\n주일 4부(젊은 예배) 오후 2:00 / 3F 본당\n주일 5부 오후 7:30 / 온라인\n\n수요생수예배 수요일 오후 7:50 / 3F 본당\n금요기도회 금요일 오후 8:00 / 1F 드림채플\n새벽예배 매주 월~토 오전 5:30 / 1F 드림채플\n\n글로벌꿈의교회 (GDC) 예배\n주일 오후 2:30 / 1F 드림채플\n\n교회학교 1부  9:30\n통합유아처(4-7세) / 2F 유치부예배실 \n유년1부(초1-2) / 2F 조이랜드 \n초등1부(초3-4) /  B1 행복한 예배실\n소년1부(초5-6) / 별관3F 키즈채플\n중등부(중1-3) / 별관2F 리더스채플 \n고등부(고1-3) / 1F 드림채플\n\n교회학교 2부 11:30 \n유아부(4-5세) / 2F 유아부예배실 \n유치부(6-7세) / 2F 유치부예배실\n유년2부(초1-2) / 2F 조이랜드 \n초등2부(초3-4) / 1F 드림채플  \n소년2부(초5-6) / 별관3F 키즈채플\n\n교회학교 3부 오후 2:30\n그로잉 252 / 2F 조이랜드\n\n어와나 \nSparks(7세-초2) 수요일 오후 7:30  / 별관2F 리더스채플\nT&T(초3-6) 수요일 오후 7:30 / 별관3F 키즈채플\n어와나 YM 주일 오전 11:20 / 별관2F 리더스채플",
       "recentVideos": [
+        {
+          "videoId": "YqOt9rBMhnQ",
+          "title": "261222(화)-멀티꿈의교회-오늘의 아침묵상-정임엘 목사(The Day 그 날 / 미가 4:6-5:1)",
+          "publishedAt": "2026-12-21"
+        },
         {
           "videoId": "CjyzTuNfsic",
           "title": "261221(월)-멀티꿈의교회-오늘의 아침묵상-배창효 목사(미리 살아보는 하나님 나라 / 미가 4:1-5)",
@@ -3424,11 +3429,6 @@
           "videoId": "RwcK_ZgNJ0g",
           "title": "261220-세종꿈의교회 주일4부 젊은예배-현승원 전도사",
           "publishedAt": "2026-12-20"
-        },
-        {
-          "videoId": "fJXanHRG_m8",
-          "title": "261220-세종꿈의교회 주일 3부예배 드림찬양대-저 높은 곳을 향하여",
-          "publishedAt": "2026-12-20"
         }
       ]
     },
@@ -3437,33 +3437,33 @@
       "name": "서울드림교회",
       "channelId": "UCqiK2ueYzLrH-7TlxM9kQ2Q",
       "subscribers": 13600,
-      "views": 2796276,
-      "conversionRate": 4.86,
+      "views": 2792211,
+      "conversionRate": 4.87,
       "rankChange": 0,
       "rankChangeViews": 0,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 100,
-      "viewsGrowth7d": 15088,
-      "conversionRateChange7d": 0.01,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2013-01-16",
-      "videoCount": 2226,
+      "videoCount": 2227,
       "description": "* 본 교회/단체는 CCLI 로부터 교회 저작권 라이선스와 스트리밍 라이선스를 취득하였습니다.\n\n* 본 교회/단체는 CCLI 교회 저작권 라이선스 및 스트리밍 라이선스 규정에 따라 비영리 예배 목적으로 이용합니다. 본 영상에 광고가 재생될 경우, 본 교회/단체가 아닌 노래의 저작권자가 결정한 것으로 수익은 교회/단체가 아닌 노래의 저작권자에게 분배됩니다. \n\n\n\n* 본 교회/단체의 라이선스 취득 사실을 CCLI 에서 확인할 수 있습니다. \n\n* 교회/단체 명: 서울드림교회\n\n* CCLI License : 614304\n\n* CCLI Streaming License: 15439",
       "recentVideos": [
+        {
+          "videoId": "4pgxrjzyR-4",
+          "title": "[서울드림교회]성탄이 기쁜 소식이 되는 이유_이사야 7:14_김여호수아 목사_20261220",
+          "publishedAt": "2026-12-21"
+        },
+        {
+          "videoId": "wI6PfN2xe7w",
+          "title": "[서울드림교회]경계를 넘어 우리에게 오신 하나님_요한복음 1:14, 마태복음 1 2:3_신도배 목사_20261220",
+          "publishedAt": "2026-12-21"
+        },
         {
           "videoId": "R7rP4exCNo0",
           "title": "인생극장 #2. 누구에게나 편집하고 싶은 장면들이 있습니다ㅣ 20261216ㅣ이상호목사",
           "publishedAt": "2026-12-18"
-        },
-        {
-          "videoId": "0nXK0CuY80M",
-          "title": "분주함에 휘둘리지 않고 주님과 동행하는 능력은 주님의 발치에 앉는 것에서부터 시작합니다 #말씀요약 #서울드림교회 #주일설교",
-          "publishedAt": "2026-12-17"
-        },
-        {
-          "videoId": "FA8WaGz78Kg",
-          "title": "분주함으로 마음이 흩어질 때마다, 하나님께 다시 모을 수 있는 영적 습관을 기르십시오 #말씀요약 #서울드림교회 #주일설교",
-          "publishedAt": "2026-12-17"
         }
       ]
     },
@@ -3472,32 +3472,32 @@
       "name": "한국중앙교회",
       "channelId": "UCcOX2caD--585rxDQcXfsdQ",
       "subscribers": 13600,
-      "views": 6650785,
+      "views": 6654948,
       "conversionRate": 2.04,
       "rankChange": 0,
       "rankChangeViews": 0,
       "rankChangeConversion": 0,
       "isNew": false,
-      "subscribersGrowth7d": 0,
-      "viewsGrowth7d": 17072,
-      "conversionRateChange7d": -0.01,
+      "subscribersGrowth7d": null,
+      "viewsGrowth7d": null,
+      "conversionRateChange7d": null,
       "publishedAt": "2014-01-18",
-      "videoCount": 10613,
+      "videoCount": 10614,
       "description": "서울시 광진구 중곡3동에 위치한 한국중앙교회 입니다.\n담임목사 임석순 목사님, 원로목사 최복규 목사님이 사역하시는 교회입니다.",
       "recentVideos": [
         {
+          "videoId": "sLxPjjunLdw",
+          "title": "2026년 12월 22일 새벽예배",
+          "publishedAt": "2026-12-21"
+        },
+        {
           "videoId": "iB_cgVxnHxM",
           "title": "2026년 12월 21일 새벽예배",
-          "publishedAt": "2026-12-20"
+          "publishedAt": "2026-12-21"
         },
         {
           "videoId": "3M2wRmpAgpY",
           "title": "2026년 12월 20일 주일4부예배",
-          "publishedAt": "2026-12-20"
-        },
-        {
-          "videoId": "t-a4wXUl0ME",
-          "title": "2026년 12월 20일 주일3부예배",
           "publishedAt": "2026-12-20"
         }
       ]
